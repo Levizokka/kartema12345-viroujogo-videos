@@ -3,13 +3,29 @@
 Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/ARQUIVO.mp4
 
 ## Postados
-- 2026-12-18 virou_o_jogo_marmita.mp4 | IG 17918655741565315 | FB 1784576522608163 | YT FGSziPMS1GM
+- 2026-12-18 virou_o_jogo_marmita.mp4 (2D, demitida/marmita) | IG 17918655741565315 | FB 1784576522608163 | YT FGSziPMS1GM | TT 7720900297349975302 (19/12 ~03:36)
+- 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT Buffer 6b26621ea35e6e409dbad6ae
+
+## O que o público gosta
+Atualizado 19/12 07:55 (pouco dado, só 1 vídeo com >24 h; não tirar conclusão forte ainda)
+| # | Vídeo | YT views | IG views/alcance | FB views | TT views | Curtidas (YT/IG/TT) |
+|---|---|---|---|---|---|---|
+| 1 | marmita (2D, demitida que vira dona de marmitaria) | 959 | 189 / 149 | 233 | 4 | 12 / 4 / 1 |
+| 2 | morango_sogra (3D) | recém-postado | - | - | - | - |
+- Retenção: IG tempo médio 27,7 s no marmita; FB 14 views completas de 208 (~7%) -> gancho segura no início mas perde no meio.
+- YouTube Shorts é de longe a rede que mais entrega (959 views em <1 dia). TikTok quase nada (4 views): conta nova, precisa de vídeos >1 min e constância.
+- Comentários e compartilhamentos = 0 em tudo: reforçar pergunta polêmica no final ("você daria...?") e CTA de comentar.
+- Ainda sem dados de temas/frutas 3D.
+
+## Horários
+Views nas primeiras 24 h, por horário de postagem (BRT):
+| Data/hora | Vídeo | YT | IG | FB | TT |
+|---|---|---|---|---|---|
+| 18/12 (hora não registrada) | marmita | 959 | 189 | 233 | 4 (postado 19/12 ~03:36) |
+| 19/12 07:53 | morango_sogra | ? | ? | ? | ? |
 
 ## Próximos (em ordem)
-1. virou_o_jogo_morango_sogra.mp4 (3D frutas)
-   - Título YT: A sogra disse que ela não sabia nem fazer um bolo... 🍓😳 #shorts
-   - Legenda: A sogra humilhou ela na frente de todo mundo 😳 Seis meses depois... olha quem fez o bolo de aniversário dela 🍓🎂 Você daria o bolo de cortesia? 👇 #novelinha #frutasfalantes #historias #superação #virouojogo
-2. virou_o_jogo_uva_garconete.mp4 (3D frutas, 66 s)
+1. virou_o_jogo_uva_garconete.mp4 (3D frutas, 66 s)
    - Título YT: Ele terminou com ela no aniversário porque ela era "só garçonete"... 😱🍇 #shorts
    - Duração: 66 s
    - Legenda: Ele largou ela no dia do aniversário e nem abriu o presente 😢 Um ano depois, ele entrou no café dela pedindo emprego... e descobriu o que tinha na caixa 🍇☕ Você dava a vaga pra ele? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #ex #superação
