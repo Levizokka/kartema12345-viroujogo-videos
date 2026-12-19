@@ -1,0 +1,589 @@
+{
+ "titulo_topo": "O CHEFE RASGOU O PROJETO 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "SEGUE PRA MAIS!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.05
+ },
+ "cenarios": {
+  "fachada": {
+   "placa": "TROPICAL SUCOS"
+  },
+  "loja": {
+   "placa": "TROPICAL SUCOS"
+  }
+ },
+ "elenco": {
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#5a5f6b",
+   "calca_cor": "#222222",
+   "terno": true,
+   "gravata": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "sobrancelha": "#3a2a10",
+   "voz": "pm_santa",
+   "vel": 1.0
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "calca",
+   "roupa_cor": "#9fd0f0",
+   "calca_cor": "#2b3a55",
+   "gravata": true,
+   "manga_curta": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.03
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#f28c3a",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#5a2a1a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "vovo": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#8a6a4a",
+   "calca_cor": "#4a4a4a",
+   "bigode": true,
+   "oculos": true,
+   "chapeu": "bone",
+   "chapeu_cor": "#6a8a4a",
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 0.9
+  },
+  "dono": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#1f2a44",
+   "calca_cor": "#1a1a1a",
+   "terno": true,
+   "gravata": true,
+   "bigode": true,
+   "oculos": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 0.9
+  }
+ },
+ "cenas": [
+  {
+   "texto": "O chefe rasgou o projeto do estagiário na frente de todo mundo... mal sabia ele quem ia aparecer no dia seguinte.",
+   "cenario": "escritorio",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.7,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "morango",
+     "x": 0.6,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "triste"
+    },
+    {
+     "id": "uva",
+     "x": 1.7,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Isso aqui é lixo, Morango! Estagiário não tem ideia. Estagiário serve café!",
+   "cenario": "escritorio",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.3,
+     "z": 0.0,
+     "vira": 0.35,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "morango",
+     "x": 1.3,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Mas chefe... eu passei a noite inteira fazendo esse projeto.",
+   "cenario": "escritorio",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Então perdeu o sono à toa! Hahaha! Vai buscar o meu café, vai.",
+   "cenario": "escritorio",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.0,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Na saída, um senhorzinho tentava carregar umas sacolas pesadas na porta da empresa.",
+   "cenario": "fachada",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "vovo",
+     "x": -0.5,
+     "z": 0.3,
+     "vira": 0.3,
+     "pose": "segurar",
+     "expr": "triste"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "vovo:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Sai da frente, vovô! Aqui não é lugar de ficar parado, não!",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.9,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "vovo",
+     "x": -0.8,
+     "z": 0.3,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "abacaxi",
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "vovo:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "vovo"
+    }
+   ]
+  },
+  {
+   "texto": "Deixa que eu ajudo o senhor! Pode me dar essas sacolas.",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "feliz"
+    },
+    {
+     "id": "vovo",
+     "x": -0.8,
+     "z": 0.3,
+     "vira": 0.5,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "morango",
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "morango:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Obrigado, meu filho. Mas me diz... por que essa carinha tão triste?",
+   "cenario": "rua",
+   "cam": "medio:vovo",
+   "atores": [
+    {
+     "id": "vovo",
+     "x": -0.4,
+     "z": 0.1,
+     "vira": 0.35,
+     "pose": "pensar",
+     "expr": "neutra"
+    },
+    {
+     "id": "morango",
+     "x": 1.1,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "triste"
+    }
+   ],
+   "fala": "vovo",
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "morango:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Meu chefe rasgou o meu projeto... mas eu guardei uma cópia escondida.",
+   "cenario": "rua",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "morango",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "morango:dir"
+    }
+   ]
+  },
+  {
+   "texto": "No dia seguinte, o chefe chegou todo animado. O dono da empresa ia visitar o escritório.",
+   "cenario": "escritorio",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "NO DIA SEGUINTE",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Hoje eu apresento o MEU projeto... e viro diretor!",
+   "cenario": "escritorio",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "abacaxi",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Só que o projeto dele... era a ideia do Morango, colada com fita!",
+   "cenario": "escritorio",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "Mas quando a porta abriu... o chefe gelou.",
+   "cenario": "escritorio",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "Bom dia a todos. Eu sou o dono da Tropical Sucos.",
+   "cenario": "escritorio",
+   "cam": "medio:dono",
+   "atores": [
+    {
+     "id": "dono",
+     "x": -0.5,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.05,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "dono",
+   "selo": "DONO DA EMPRESA",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "dono"
+    }
+   ]
+  },
+  {
+   "texto": "O... o senhor é o vovô da porta?!",
+   "cenario": "escritorio",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": -0.1,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Sou eu mesmo. E esse projeto eu já conheço. O Morango me mostrou ontem, inteirinho.",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "dono",
+     "x": -0.8,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.9,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "dono"
+  },
+  {
+   "texto": "Morango, a partir de hoje, você é o novo gerente de projetos!",
+   "cenario": "escritorio",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "dono",
+     "x": -0.7,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "morango",
+     "x": 0.6,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "comemorar",
+     "expr": "rindo"
+    },
+    {
+     "id": "uva",
+     "x": 1.7,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "dono",
+   "selo": "PROMOVIDO",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    },
+    {
+     "tipo": "coracoes",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "E o Abacaxi? Virou o estagiário do Morango... e agora é ele quem busca o café!",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.9,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "NOVO ESTAGIÁRIO",
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Ah, Abacaxi... o meu café é sem açúcar, tá bom?",
+   "cenario": "escritorio",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "morango"
+    }
+   ]
+  }
+ ]
+}

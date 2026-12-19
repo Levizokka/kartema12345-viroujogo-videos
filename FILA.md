@@ -45,6 +45,10 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
    - Título YT: A sogra humilhou a nora no noivado... 3 anos depois precisou de um empréstimo 😱🍋 #shorts
    - Duração: 71 s
    - Legenda: "Você vende salgado no ônibus!" 😱 A sogra riu da nora na frente de todo mundo... mas no banco, a gerente era ela 🍋🏦 Você aprovava o empréstimo da sogra? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
+2. virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s)
+   - Título YT: O chefe rasgou o projeto do estagiário... no dia seguinte o dono da empresa apareceu 😱🍓 #shorts
+   - Duração: 82 s
+   - Legenda: "Estagiário não tem ideia, estagiário serve café!" 😱 O chefe humilhou o Morango... mas não sabia quem era o vovô da porta 🍓☕ Você ajudaria o vovô ou passava reto? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #trabalho #chefe
 
 ## Reserva (2D antigo - postar só se não houver vídeo 3D pronto)
 1. virou_o_jogo_videogame.mp4
