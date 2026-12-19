@@ -7,6 +7,7 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 - 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
 - 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT h46sIe35ZzM via Buffer 19/12 14:34 (post 6b26c017ba690c34a1ea7b74; atrasado pelo limite do Windsor) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
 - 2026-12-19 17:51 virou_o_jogo_heranca_horta.mp4 (3D frutas, herança/horta, 71 s) | IG 18102511616669021 | FB 1465540023315570_122103024411585538 (vídeo 1899218514541047) | TT 7721120791886187828 (Buffer 6b26ee7ccdca2b4c2a3a2b9f) | YT AGENDADO no Buffer p/ 20/12 06:30 BRT (post 6b2704ebc7a6e541bdf36bf3) - Buffer e Windsor deram limite em 19/12 19:27
+- 2026-12-19 19:53 virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s) | IG 17924478447536944 | FB 1465540023315570_122103104403585538 (vídeo 2761568164262924) | TT Buffer 6b270af58853afb10bf090a9 (status "sending" às 19:56; próxima execução: confirmar sent e anotar id TT) | YT PENDENTE (Buffer e Windsor no limite diário)
 
 ## Pendentes YouTube
 ATENÇÃO 19/12 17:51: o Buffer TAMBÉM limita YouTube a 1 post por dia ("maximum number of posts YouTube allows in a day (1)"). Então hoje o máximo é 2 YouTube/dia (1 Buffer + 1 Windsor). Em cada execução, tente Buffer e depois Windsor para o mais antigo pendente; se os dois derem limite, deixe aqui. Levi avisado (verificar canal em youtube.com/verify ou plano pago).
@@ -14,15 +15,18 @@ Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífi
 (heranca_horta AGENDADO no Buffer para 20/12 06:30 BRT, post 6b2704ebc7a6e541bdf36bf3: NÃO reenviar. O slot do Buffer de 20/12 já está usado; em 20/12 use o Windsor (zera 05:00 BRT) para o YouTube do 1º vídeo e acumule o resto aqui.)
 0. virou_o_jogo_heranca_horta.mp4 (postado IG/FB/TT 19/12 17:51) | Título: O vovô deu a mansão pros netos e só uma horta velha pro Laranja... 😱🍊 #shorts | descrição = legenda abaixo + "\n\nNarração e animação feitas com IA. Inscreva-se para mais novelinhas! #shorts"
    - Legenda: Os irmãos riram: "ele herdou mato!" 😂 Mas a carta do vovô escondia um segredo... e o final ninguém esperava 🍊👴 Você dividia a herança com os irmãos? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #heranca #familia
+1. virou_o_jogo_sogra_gerente.mp4 (postado IG/FB/TT 19/12 19:53) | Título: A sogra humilhou a nora no noivado... 3 anos depois precisou de um empréstimo 😱🍋 #shorts | descrição = legenda abaixo + "\n\nNarração e animação feitas com IA. Inscreva-se para mais novelinhas! #shorts"
+   - Legenda: "Você vende salgado no ônibus!" 😱 A sogra riu da nora na frente de todo mundo... mas no banco, a gerente era ela 🍋🏦 Você aprovava o empréstimo da sogra? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
 
 ## O que o público gosta
-Atualizado 19/12 17:55 (ainda <24 h para quase tudo; não tirar conclusão forte)
+Atualizado 19/12 19:55 (YT do Windsor veio vazio do cache; IG heranca 118 views em 2 h, tempo médio 14,8 s/71 s = 21%; IG seguidores 3) (ainda <24 h para quase tudo; não tirar conclusão forte)
 | # | Vídeo | YT views | IG views/alcance | FB views | TT views | Curtidas (YT/IG) |
 |---|---|---|---|---|---|---|
 | 1 | morango_sogra (3D, sogra/bolo, 33 s) | 1255 | 1345 / 1107 | 222 | ? (Buffer) | 20 / 31 (1 coment. YT) |
 | 2 | marmita (2D, demitida/marmitaria) | 968 | 213 / 164 | 209 | 4 | 13 / 4 |
 | 3 | uva_garconete (3D, ex/café, 66 s) | 637 (em ~3 h, YT via Buffer 14:34) | 134 / 110 | 196 | ? | 23 / 4 |
-| 4 | heranca_horta (3D, 71 s) | pendente | recém | recém | recém | - |
+| 4 | heranca_horta (3D, 71 s) | agendado | 118 / 108 (2 h) | ? | ? | - / 3 |
+| 5 | sogra_gerente (3D, 71 s) | pendente | recém | recém | recém | - |
 - uva_garconete: YT forte (637 em 3 h, 23 curtidas = melhor taxa de curtida), IG fraco (134 em 2 h, tempo médio 17,5 s de 66 s = 27%).
 - IG tempo médio: morango 12,6 s/33 s (38%), uva 17,5 s/66 s (27%), marmita 27,8 s.
 - 3D de frutas já bate o 2D: morango_sogra igualou o YT do marmita em 5 h e fez 6x mais views no IG. Continuar no 3D de frutas.
@@ -39,14 +43,11 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 | 18/12 20:47 | marmita | 959 | 205 | 209 | 4 (TT postado 19/12 ~03:36) |
 | 19/12 07:53 | morango_sogra | 1255 (parcial, 10 h) | 1345 (parcial) | 222 (parcial) | ? |
 | 19/12 12:52 | uva_garconete | 637 (YT postado 14:34; 3 h) | 134 (5 h) | 196 (5 h) | ? |
-| 19/12 17:51 | heranca_horta | pendente | recém | recém | recém |
+| 19/12 17:51 | heranca_horta | agendado 20/12 06:30 | 118 (2 h) | ? | ? |
+| 19/12 19:53 | sogra_gerente | pendente | recém | recém | recém |
 
 ## Próximos (em ordem)
-1. virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s)
-   - Título YT: A sogra humilhou a nora no noivado... 3 anos depois precisou de um empréstimo 😱🍋 #shorts
-   - Duração: 71 s
-   - Legenda: "Você vende salgado no ônibus!" 😱 A sogra riu da nora na frente de todo mundo... mas no banco, a gerente era ela 🍋🏦 Você aprovava o empréstimo da sogra? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
-2. virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s)
+1. virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s)
    - Título YT: O chefe rasgou o projeto do estagiário... no dia seguinte o dono da empresa apareceu 😱🍓 #shorts
    - Duração: 82 s
    - Legenda: "Estagiário não tem ideia, estagiário serve café!" 😱 O chefe humilhou o Morango... mas não sabia quem era o vovô da porta 🍓☕ Você ajudaria o vovô ou passava reto? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #trabalho #chefe
