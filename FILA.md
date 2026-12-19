@@ -5,25 +5,30 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 ## Postados
 - 2026-12-18 virou_o_jogo_marmita.mp4 (2D, demitida/marmita) | IG 17918655741565315 | FB 1784576522608163 | YT FGSziPMS1GM | TT 7720900297349975302 (19/12 ~03:36)
 - 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
-- 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT via Buffer 19/12 14:34 (post 6b26c017ba690c34a1ea7b74; atrasado pelo limite do Windsor) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
+- 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT h46sIe35ZzM via Buffer 19/12 14:34 (post 6b26c017ba690c34a1ea7b74; atrasado pelo limite do Windsor) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
+- 2026-12-19 17:51 virou_o_jogo_heranca_horta.mp4 (3D frutas, herança/horta, 71 s) | IG 18102511616669021 | FB 1465540023315570_122103024411585538 (vídeo 1899218514541047) | TT via Buffer post 6b26ee7ccdca2b4c2a3a2b9f | YT PENDENTE (limite diário: Buffer 1/dia e Windsor 1/dia já usados hoje)
 
 ## Pendentes YouTube
+ATENÇÃO 19/12 17:51: o Buffer TAMBÉM limita YouTube a 1 post por dia ("maximum number of posts YouTube allows in a day (1)"). Então hoje o máximo é 2 YouTube/dia (1 Buffer + 1 Windsor). Em cada execução, tente Buffer e depois Windsor para o mais antigo pendente; se os dois derem limite, deixe aqui. Levi avisado (verificar canal em youtube.com/verify ou plano pago).
 Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Canal YouTube conectado no Buffer em 19/12 (id 6b26bfcbb77058c040275b53): YouTube agora vai SEMPRE pelo Buffer, use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
-(nenhum)
+1. virou_o_jogo_heranca_horta.mp4 (postado IG/FB/TT 19/12 17:51) | Título: O vovô deu a mansão pros netos e só uma horta velha pro Laranja... 😱🍊 #shorts | descrição = legenda abaixo + "\n\nNarração e animação feitas com IA. Inscreva-se para mais novelinhas! #shorts"
+   - Legenda: Os irmãos riram: "ele herdou mato!" 😂 Mas a carta do vovô escondia um segredo... e o final ninguém esperava 🍊👴 Você dividia a herança com os irmãos? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #heranca #familia
 
 ## O que o público gosta
-Atualizado 19/12 12:55 (ainda pouco dado; morango_sogra só tem ~5 h no ar; não tirar conclusão forte)
-| # | Vídeo | YT views | IG views/alcance | FB views | TT views | Curtidas (YT/IG/TT) |
+Atualizado 19/12 17:55 (ainda <24 h para quase tudo; não tirar conclusão forte)
+| # | Vídeo | YT views | IG views/alcance | FB views | TT views | Curtidas (YT/IG) |
 |---|---|---|---|---|---|---|
-| 1 | morango_sogra (3D, sogra/bolo, 33 s) | 961 (em ~5 h) | 1337 / 1103 | 210 | 0 (Buffer ainda sem métrica) | 20 / 31 / 0 |
-| 2 | marmita (2D, demitida/marmitaria) | 959 | 205 / 158 | 209 | 4 | 13 / 4 / 1 |
-| 3 | uva_garconete (3D, 66 s) | não postado | recém-postado | recém-postado | recém-postado | - |
+| 1 | morango_sogra (3D, sogra/bolo, 33 s) | 1255 | 1345 / 1107 | 222 | ? (Buffer) | 20 / 31 (1 coment. YT) |
+| 2 | marmita (2D, demitida/marmitaria) | 968 | 213 / 164 | 209 | 4 | 13 / 4 |
+| 3 | uva_garconete (3D, ex/café, 66 s) | 637 (em ~3 h, YT via Buffer 14:34) | 134 / 110 | 196 | ? | 23 / 4 |
+| 4 | heranca_horta (3D, 71 s) | pendente | recém | recém | recém | - |
+- uva_garconete: YT forte (637 em 3 h, 23 curtidas = melhor taxa de curtida), IG fraco (134 em 2 h, tempo médio 17,5 s de 66 s = 27%).
+- IG tempo médio: morango 12,6 s/33 s (38%), uva 17,5 s/66 s (27%), marmita 27,8 s.
 - 3D de frutas já bate o 2D: morango_sogra igualou o YT do marmita em 5 h e fez 6x mais views no IG. Continuar no 3D de frutas.
-- IG tempo médio: marmita 28 s; morango_sogra 12,7 s (vídeo de 33 s -> ~38% de retenção). FB views completas: marmita 14/209, morango 7/210.
 - Retenção baixa no meio do vídeo (FB ~3-7% veem até o fim): gancho segura o início, mas precisa de virada/suspense a cada ~15 s.
 - YouTube Shorts e agora Instagram Reels são as redes que mais entregam. TikTok quase nada (4 views): conta nova, precisa de vídeos >1 min e constância.
 - Comentários e compartilhamentos = 0 em tudo: reforçar pergunta polêmica no final ("você daria...?") e CTA de comentar.
-- Seguidores 19/12 12:55: IG 3, YT 1 inscrito. Ganho de seguidor ainda quase zero: reforçar "Segue pra parte 2" / séries com personagens fixos.
+- Seguidores 19/12 17:55: IG 3, YT 2 inscritos, FB 0. Ganho de seguidor ainda quase zero: reforçar "Segue pra parte 2" / séries com personagens fixos.
 - REGRA: todo vídeo novo com 61 s ou mais (TikTok Creator Rewards só conta >1 min; morango_sogra de 33 s não conta).
 
 ## Horários
@@ -31,15 +36,12 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 | Data/hora | Vídeo | YT | IG | FB | TT |
 |---|---|---|---|---|---|
 | 18/12 20:47 | marmita | 959 | 205 | 209 | 4 (TT postado 19/12 ~03:36) |
-| 19/12 07:53 | morango_sogra | 961 (parcial, 5 h) | 1337 (parcial) | 210 (parcial) | 0? |
-| 19/12 12:52 | uva_garconete | não postado | ? | ? | ? |
+| 19/12 07:53 | morango_sogra | 1255 (parcial, 10 h) | 1345 (parcial) | 222 (parcial) | ? |
+| 19/12 12:52 | uva_garconete | 637 (YT postado 14:34; 3 h) | 134 (5 h) | 196 (5 h) | ? |
+| 19/12 17:51 | heranca_horta | pendente | recém | recém | recém |
 
 ## Próximos (em ordem)
-1. virou_o_jogo_heranca_horta.mp4 (3D frutas, 71 s)
-   - Título YT: O vovô deu a mansão pros netos e só uma horta velha pro Laranja... 😱🍊 #shorts
-   - Duração: 71 s
-   - Legenda: Os irmãos riram: "ele herdou mato!" 😂 Mas a carta do vovô escondia um segredo... e o final ninguém esperava 🍊👴 Você dividia a herança com os irmãos? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #heranca #familia
-2. virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s)
+1. virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s)
    - Título YT: A sogra humilhou a nora no noivado... 3 anos depois precisou de um empréstimo 😱🍋 #shorts
    - Duração: 71 s
    - Legenda: "Você vende salgado no ônibus!" 😱 A sogra riu da nora na frente de todo mundo... mas no banco, a gerente era ela 🍋🏦 Você aprovava o empréstimo da sogra? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
