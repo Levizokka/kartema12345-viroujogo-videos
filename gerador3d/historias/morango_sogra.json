@@ -1,0 +1,49 @@
+{
+  "titulo_topo": "A SOGRA HUMILHOU ELA... 😳",
+  "canal": "@viroujogo.historias",
+  "narrador": {"voz": "pf_dora", "vel": 1.0},
+  "cenarios": {
+    "loja": {"placa": "DOCES DA MORANGO"},
+    "fachada": {"placa": "DOCES DA MORANGO"},
+    "sala": {"parede": "#e8d5f0"}
+  },
+  "elenco": {
+    "morango": {"nome": "Morango", "fruta": "morango", "roupa": "vestido", "roupa_cor": "#ff9ec4", "avental": true, "cilios": true, "batom": true, "sapato": "#e84a7f", "olho": "#3a2418", "voz": "pf_dora", "vel": 1.08},
+    "sogra": {"nome": "Sogra", "fruta": "abacaxi", "roupa": "vestido", "roupa_cor": "#7d4fa8", "colar": true, "oculos": true, "cilios": true, "batom": true, "sapato": "#3a2a22", "olho": "#2a1a14", "voz": "pf_dora", "vel": 0.9}
+  },
+  "cenas": [
+    {"texto": "A sogra disse que ela nunca seria boa o bastante pro filho dela.", "cenario": "sala", "cam": "geral",
+     "atores": [{"id": "sogra", "x": 1.1, "z": 0.2, "vira": -0.5, "pose": "apontar", "expr": "brava"},
+                {"id": "morango", "x": -1.0, "z": 0.3, "vira": 0.45, "pose": "parada", "expr": "triste"}],
+     "efeitos": [{"tipo": "raiva", "ator": "sogra"}]},
+    {"texto": "Você não sabe nem fazer um bolo!", "fala": "sogra", "cenario": "sala", "cam": "medio:sogra",
+     "atores": [{"id": "sogra", "x": 1.1, "z": 0.2, "vira": -0.5, "pose": "maos_cintura", "expr": "brava"},
+                {"id": "morango", "x": -1.0, "z": 0.3, "vira": 0.45, "pose": "segurar", "expr": "envergonhada"}],
+     "props": [{"tipo": "bolo_feio", "mao": "morango:dir", "off": [-0.3, 0.05, 0.15]}]},
+    {"texto": "Naquela noite, a Morango chorou sozinha... mas não desistiu.", "cenario": "quarto", "cam": "medio:morango",
+     "atores": [{"id": "morango", "x": 0.4, "z": 0.2, "vira": 0, "pose": "chorar", "expr": "chorando"}],
+     "efeitos": [{"tipo": "lagrimas", "ator": "morango"}]},
+    {"texto": "Ela treinou uma receita por noite, durante seis meses.", "cenario": "cozinha", "cam": "medio:morango", "selo": "6 MESES DEPOIS", "selo_cor": "#7b5cd6",
+     "atores": [{"id": "morango", "x": -0.3, "z": 0.2, "vira": 0.15, "pose": "misturar", "expr": "determinada"}],
+     "props": [{"tipo": "tigela", "mao": "morango:esq", "off": [0.15, -0.2, 0.1]}]},
+    {"texto": "Postou o vídeo de um bolo... e acordou com um milhão de visualizações!", "cenario": "cozinha", "cam": "close:morango", "selo": "1 MILHÃO DE VIEWS", "tremer": true,
+     "atores": [{"id": "morango", "x": -0.3, "z": 0.2, "vira": 0.15, "pose": "celular", "expr": "choque"}],
+     "props": [{"tipo": "celular", "mao": "morango:dir", "off": [0, 0.12, 0.05], "rot": [-0.3, 0.6, 0]}],
+     "efeitos": [{"tipo": "coracoes", "ator": "morango"}]},
+    {"texto": "Com esse dinheiro, ela abriu a própria confeitaria.", "cenario": "fachada", "cam": "aberta",
+     "atores": [{"id": "morango", "x": 0, "z": 0.6, "vira": 0, "pose": "comemorar", "expr": "rindo", "pulo": true}],
+     "efeitos": [{"tipo": "confete"}]},
+    {"texto": "No aniversário da sogra, adivinha quem ela foi procurar pra fazer o bolo?", "cenario": "loja", "cam": "geral",
+     "atores": [{"id": "sogra", "x": 3.8, "x_fim": 1.3, "anda_ini": 0.2, "anda_dur": 2.2, "z": 0.3, "vira": -0.6, "pose": "parada", "expr": "convencida"},
+                {"id": "morango", "x": -1.2, "z": -0.6, "vira": 0.4, "pose": "acenar", "expr": "feliz"}]},
+    {"texto": "Esse bolo... é seu?!", "fala": "sogra", "cenario": "loja", "cam": "close:sogra", "tremer": true,
+     "atores": [{"id": "sogra", "x": 1.3, "z": 0.3, "vira": -0.6, "pose": "surpresa", "expr": "choque"},
+                {"id": "morango", "x": -1.2, "z": -0.6, "vira": 0.4, "pose": "parada", "expr": "convencida"}],
+     "efeitos": [{"tipo": "exclamacao", "ator": "sogra"}]},
+    {"texto": "É sim, sogrinha. E pra senhora... é cortesia.", "fala": "morango", "cenario": "loja", "cam": "dupla",
+     "atores": [{"id": "morango", "x": -0.9, "z": 0.1, "vira": 0.5, "pose": "oferecer", "expr": "convencida"},
+                {"id": "sogra", "x": 1.2, "z": 0.3, "vira": -0.55, "pose": "parada", "expr": "envergonhada"}],
+     "props": [{"tipo": "bolo", "mao": "morango:dir", "off": [0, 0.08, 0.05], "rot": [0, 0, 0]}],
+     "efeitos": [{"tipo": "brilhos", "ator": "morango"}]}
+  ]
+}
