@@ -1,5 +1,7 @@
 # Gerador 3D (estilo novelinha de frutas)
 
+REGRA DE MONETIZAÇÃO: todo vídeo precisa ter MAIS DE 1 MINUTO (alvo 65-80 s), porque o TikTok só paga vídeos com mais de 1 minuto. Use 13-17 cenas. Depois de gerar, confira a duração com ffprobe; se ficar abaixo de 62 s, acrescente cenas ou falas e gere de novo (as cenas prontas são reaproveitadas). No YouTube continua sendo Shorts (limite de 3 min).
+
 ## Como rodar
 1. `cd gerador3d && npm i` (instala o three.js)
 2. `pip install --break-system-packages kokoro-onnx soundfile numpy pillow playwright` e ffmpeg; precisa de google-chrome (ou `python3 -m playwright install chromium`).
