@@ -1,0 +1,636 @@
+{
+ "titulo_topo": "TERMINOU NO NIVER DELA 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "SEGUE PRA MAIS!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.02
+ },
+ "cenarios": {
+  "loja": {
+   "placa": "CAFÉ DA UVA"
+  },
+  "fachada": {
+   "placa": "CAFÉ DA UVA"
+  },
+  "sala": {
+   "parede": "#d9ecf7"
+  }
+ },
+ "elenco": {
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#b48ce8",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ff6fa5",
+   "sapato": "#6a3fb0",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "coco": {
+   "nome": "Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#2e3a59",
+   "calca_cor": "#23293b",
+   "terno": true,
+   "gravata": true,
+   "oculos": true,
+   "sapato": "#1a1a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 0.98
+  },
+  "pera": {
+   "nome": "Jurada",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#ffffff",
+   "avental": true,
+   "avental_cor": "#e84a4a",
+   "chapeu": "chef",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#333333",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.92
+  }
+ },
+ "cenas": [
+  {
+   "texto": "No dia do aniversário dela, o namorado marcou um encontro... só pra terminar.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 1.1,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.3,
+     "vira": 0.45,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "uva:dir",
+     "off": [
+      -0.25,
+      0.05,
+      0.15
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "Você é só uma garçonete. Eu mereço coisa melhor.",
+   "fala": "coco",
+   "cenario": "rua",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 1.1,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.3,
+     "vira": 0.45,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "uva:dir",
+     "off": [
+      -0.25,
+      0.05,
+      0.15
+     ]
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Mas... eu trouxe uma surpresa pra você.",
+   "fala": "uva",
+   "cenario": "rua",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.3,
+     "vira": 0.45,
+     "pose": "oferecer",
+     "expr": "chorando"
+    },
+    {
+     "id": "coco",
+     "x": 1.1,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "uva:dir",
+     "off": [
+      0,
+      0.08,
+      0.05
+     ]
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Ele riu, nem abriu o presente... e foi embora.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 1.1,
+     "x_fim": 4.2,
+     "anda_ini": 0.6,
+     "anda_dur": 2.4,
+     "z": 0.2,
+     "vira": 1.2,
+     "pose": "parada",
+     "expr": "rindo"
+    },
+    {
+     "id": "uva",
+     "x": -0.6,
+     "z": 0.3,
+     "vira": 0.3,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Naquela noite, ela guardou o presente na gaveta... e prometeu que ia realizar o sonho sozinha.",
+   "cenario": "quarto",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0.4,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "uva:dir",
+     "off": [
+      -0.25,
+      0.05,
+      0.15
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "De dia, ela servia mesas. De noite, cozinhava até de madrugada.",
+   "cenario": "cozinha",
+   "cam": "medio:uva",
+   "selo": "TODA NOITE",
+   "selo_cor": "#7b5cd6",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.3,
+     "z": 0.2,
+     "vira": 0.15,
+     "pose": "misturar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "uva:esq",
+     "off": [
+      0.15,
+      -0.2,
+      0.1
+     ]
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "zzz",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Cada gorjeta ia pro cofrinho. Um ano inteiro sem gastar com nada.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "selo": "1 ANO DEPOIS",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0.2,
+     "z": 0.2,
+     "vira": 0.1,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "mao": "uva:dir",
+     "off": [
+      -0.2,
+      0.05,
+      0.15
+     ]
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Até que ela se inscreveu no maior concurso de culinária da cidade.",
+   "cenario": "cozinha",
+   "cam": "geral",
+   "selo": "GRANDE CONCURSO",
+   "selo_cor": "#e8892a",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.3,
+     "vira": 0.45,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "uva:dir",
+     "off": [
+      -0.2,
+      -0.15,
+      0.15
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "Uma garçonete querendo ser chef? Boa sorte, querida.",
+   "fala": "pera",
+   "cenario": "cozinha",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.3,
+     "vira": 0.45,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "uva:dir",
+     "off": [
+      -0.2,
+      -0.15,
+      0.15
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "Mas quando a jurada provou o prato dela...",
+   "cenario": "cozinha",
+   "cam": "close:pera",
+   "pausa": 0.4,
+   "atores": [
+    {
+     "id": "pera",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.4,
+     "pose": "comer",
+     "expr": "neutra"
+    },
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.3,
+     "vira": 0.45,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "pera:esq",
+     "off": [
+      0.1,
+      -0.2,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "É o melhor prato que eu já comi na minha vida!",
+   "fala": "pera",
+   "cenario": "cozinha",
+   "cam": "close:pera",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "pera",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.3,
+     "vira": 0.45,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pera"
+    },
+    {
+     "tipo": "coracoes",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Ela ganhou o prêmio... e abriu o próprio café.",
+   "cenario": "fachada",
+   "cam": "aberta",
+   "selo": "CAMPEÃ!",
+   "selo_cor": "#e8b52a",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.6,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo",
+     "pulo": true
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ],
+   "selo_y": 600
+  },
+  {
+   "texto": "Na inauguração, adivinha quem entrou pela porta... procurando emprego?",
+   "cenario": "loja",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 3.8,
+     "x_fim": 1.3,
+     "anda_ini": 0.2,
+     "anda_dur": 2.2,
+     "z": 0.3,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": -0.6,
+     "vira": 0.4,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "coco:dir",
+     "off": [
+      -0.15,
+      0.05,
+      0.12
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "Uva?! Esse café... é seu?",
+   "fala": "coco",
+   "cenario": "loja",
+   "cam": "close:coco",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "coco",
+     "x": 1.3,
+     "z": 0.3,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uva",
+     "x": -1.2,
+     "z": -0.6,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "É sim. E a única vaga é de garçom. Não era isso que você achava pouco?",
+   "fala": "uva",
+   "cenario": "loja",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "coco",
+     "x": 1.2,
+     "z": 0.3,
+     "vira": -0.55,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "E aquele presente que eu nunca abri... o que era?",
+   "fala": "coco",
+   "cenario": "loja",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 1.2,
+     "z": 0.3,
+     "vira": -0.55,
+     "pose": "pensar",
+     "expr": "triste"
+    },
+    {
+     "id": "uva",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Era um convite pra ser meu sócio neste café. Agora... pega o avental.",
+   "fala": "uva",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "convencida"
+    },
+    {
+     "id": "coco",
+     "x": 1.0,
+     "z": 0.3,
+     "vira": -0.55,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "uva:dir",
+     "off": [
+      0,
+      0.08,
+      0.05
+     ]
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "coco"
+    }
+   ]
+  }
+ ]
+}

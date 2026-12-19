@@ -9,6 +9,10 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 1. virou_o_jogo_morango_sogra.mp4 (3D frutas)
    - Título YT: A sogra disse que ela não sabia nem fazer um bolo... 🍓😳 #shorts
    - Legenda: A sogra humilhou ela na frente de todo mundo 😳 Seis meses depois... olha quem fez o bolo de aniversário dela 🍓🎂 Você daria o bolo de cortesia? 👇 #novelinha #frutasfalantes #historias #superação #virouojogo
+2. virou_o_jogo_uva_garconete.mp4 (3D frutas, 66 s)
+   - Título YT: Ele terminou com ela no aniversário porque ela era "só garçonete"... 😱🍇 #shorts
+   - Duração: 66 s
+   - Legenda: Ele largou ela no dia do aniversário e nem abriu o presente 😢 Um ano depois, ele entrou no café dela pedindo emprego... e descobriu o que tinha na caixa 🍇☕ Você dava a vaga pra ele? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #ex #superação
 
 ## Reserva (2D antigo - postar só se não houver vídeo 3D pronto)
 1. virou_o_jogo_videogame.mp4
