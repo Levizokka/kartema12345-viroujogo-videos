@@ -1,0 +1,702 @@
+{
+ "titulo_topo": "HERANÇA INJUSTA? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "SEGUE PRA MAIS!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.05
+ },
+ "cenarios": {
+  "loja": {
+   "placa": "SUCOS DO VOVÔ"
+  },
+  "fachada": {
+   "placa": "SUCOS DO VOVÔ"
+  },
+  "sala": {
+   "parede": "#f3e2c7"
+  }
+ },
+ "elenco": {
+  "vovo": {
+   "nome": "Vovô Melancia",
+   "fruta": "melancia",
+   "roupa": "calca",
+   "roupa_cor": "#7a4e2d",
+   "calca_cor": "#3b3b3b",
+   "bigode": true,
+   "oculos": true,
+   "sobrancelha": "#eeeeee",
+   "sapato": "#2a1a10",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 0.9
+  },
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#3f8f4a",
+   "calca_cor": "#2f4a7a",
+   "chapeu": "bone",
+   "chapeu_cor": "#2e7d32",
+   "manga_curta": true,
+   "sapato": "#5a3a20",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  },
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#ff6fa5",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "oculos": true,
+   "sapato": "#c2185b",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "maca": {
+   "nome": "Maçã",
+   "fruta": "maca",
+   "roupa": "calca",
+   "roupa_cor": "#1f2a44",
+   "calca_cor": "#1a1a1a",
+   "terno": true,
+   "gravata": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.08
+  }
+ },
+ "cenas": [
+  {
+   "texto": "O vovô chamou os três netos pra dividir tudo o que tinha... antes de se mudar pra praia.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "vovo",
+     "x": -1.5,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "parada",
+     "expr": "feliz"
+    },
+    {
+     "id": "pera",
+     "x": -0.4,
+     "z": -0.4,
+     "vira": 0.3,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "maca",
+     "x": 1.6,
+     "z": -0.2,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "laranja",
+     "x": 0.6,
+     "z": 0.4,
+     "vira": -0.1,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Pera, você fica com a mansão. Maçã, com o carro e o dinheiro.",
+   "cenario": "sala",
+   "cam": "medio:vovo",
+   "atores": [
+    {
+     "id": "vovo",
+     "x": 0,
+     "z": -0.5,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "pera",
+     "x": -1.4,
+     "z": 0.3,
+     "vira": 0.5,
+     "pose": "comemorar",
+     "expr": "rindo"
+    },
+    {
+     "id": "maca",
+     "x": 1.4,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "mao": "vovo:dir",
+     "off": [
+      0,
+      0.08,
+      0.05
+     ]
+    }
+   ],
+   "fala": "vovo"
+  },
+  {
+   "texto": "E você, Laranja... fica com a minha horta velha.",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.3,
+     "z": 0.3,
+     "vira": 0.25,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "vovo",
+     "x": 0.8,
+     "z": -0.5,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "vovo",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Uma horta?! Ele ganhou mato! Hahaha!",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.6,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "apontar",
+     "expr": "rindo"
+    },
+    {
+     "id": "laranja",
+     "x": 1.0,
+     "z": 0.2,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "pera",
+   "tremer": true
+  },
+  {
+   "texto": "Combina com você, maninho. Vai lá plantar batata!",
+   "cenario": "sala",
+   "cam": "medio:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 1.0,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "apontar",
+     "expr": "rindo"
+    },
+    {
+     "id": "laranja",
+     "x": -1.0,
+     "z": 0.2,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "maca",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Antes de partir, o vovô deu uma carta pro Laranja: só abra quando nascer a primeira laranja.",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "vovo",
+     "x": -0.7,
+     "z": 0.2,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "neutra"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "vovo:dir",
+     "off": [
+      0,
+      0.08,
+      0.05
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "Os irmãos gastaram tudo com festa, roupa nova e viagem.",
+   "cenario": "piscina",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.9,
+     "z": 0.3,
+     "vira": 0.3,
+     "pose": "comemorar",
+     "expr": "rindo",
+     "pulo": true
+    },
+    {
+     "id": "maca",
+     "x": 0.9,
+     "z": 0.3,
+     "vira": -0.3,
+     "pose": "segurar",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "mao": "maca:dir",
+     "off": [
+      -0.22,
+      0.05,
+      0.15
+     ]
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ],
+   "selo": "FESTA TODO DIA",
+   "selo_cor": "#e84a7f"
+  },
+  {
+   "texto": "Já o Laranja acordava antes do sol pra cuidar da horta do vovô.",
+   "cenario": "rua",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0.2,
+     "z": 0.2,
+     "vira": 0.1,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "laranja:dir",
+     "off": [
+      -0.22,
+      0.05,
+      0.15
+     ]
+    }
+   ],
+   "selo": "TODO DIA ÀS 5H",
+   "selo_cor": "#2e9e4f"
+  },
+  {
+   "texto": "Ainda cavando, maninho? Enquanto isso, eu tô rico!",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 1.0,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "celular",
+     "expr": "convencida"
+    },
+    {
+     "id": "laranja",
+     "x": -0.9,
+     "z": 0.2,
+     "vira": 0.5,
+     "pose": "segurar",
+     "expr": "triste"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "maca:dir",
+     "off": [
+      0,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "tipo": "sacola",
+     "mao": "laranja:dir",
+     "off": [
+      -0.22,
+      0.05,
+      0.15
+     ]
+    }
+   ],
+   "fala": "maca"
+  },
+  {
+   "texto": "O vovô confiou em mim. Eu não vou desistir.",
+   "cenario": "quarto",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0.2,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "laranja:dir",
+     "off": [
+      -0.22,
+      0.05,
+      0.15
+     ]
+    }
+   ],
+   "fala": "laranja"
+  },
+  {
+   "texto": "Um ano depois... finalmente nasceu a primeira laranja!",
+   "cenario": "rua",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.3,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo",
+     "pulo": true
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "laranja"
+    }
+   ],
+   "selo": "1 ANO DEPOIS",
+   "selo_cor": "#e8892a"
+  },
+  {
+   "texto": "Ele abriu a carta... e quase caiu pra trás.",
+   "cenario": "quarto",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0.2,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "laranja:dir",
+     "off": [
+      0,
+      0.08,
+      0.05
+     ]
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ],
+   "tremer": true,
+   "pausa": 0.3
+  },
+  {
+   "texto": "Neto, a horta fica no terreno da minha fábrica de sucos. Quem cuidou dela... herda a fábrica inteira.",
+   "cenario": "escritorio",
+   "cam": "medio:vovo",
+   "atores": [
+    {
+     "id": "vovo",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "vovo:dir",
+     "off": [
+      0,
+      0.08,
+      0.05
+     ]
+    }
+   ],
+   "fala": "vovo",
+   "selo": "O QUE DIZIA A CARTA",
+   "selo_cor": "#7b5cd6"
+  },
+  {
+   "texto": "Enquanto isso, os irmãos... ficaram sem nenhum centavo.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.2,
+     "vira": 0.3,
+     "pose": "chorar",
+     "expr": "chorando"
+    },
+    {
+     "id": "maca",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    },
+    {
+     "tipo": "lagrimas",
+     "ator": "maca"
+    }
+   ],
+   "selo": "SEM DINHEIRO",
+   "selo_cor": "#555555"
+  },
+  {
+   "texto": "E foram correndo na fábrica pedir ajuda pro irmão.",
+   "cenario": "loja",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 3.6,
+     "z": 0.3,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "envergonhada",
+     "x_fim": 0.5,
+     "anda_ini": 0.2,
+     "anda_dur": 2.2
+    },
+    {
+     "id": "maca",
+     "x": 4.6,
+     "z": 0.2,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "envergonhada",
+     "x_fim": 1.5,
+     "anda_ini": 0.4,
+     "anda_dur": 2.2
+    },
+    {
+     "id": "laranja",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Maninho... a gente é família, né? Divide com a gente!",
+   "cenario": "loja",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.7,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "oferecer",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "laranja",
+     "x": -1.1,
+     "z": -0.3,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "Claro! Tem vaga na horta. Quem planta... colhe.",
+   "cenario": "loja",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "convencida"
+    },
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "maca",
+     "x": 1.7,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "laranja:dir",
+     "off": [
+      0,
+      0.05,
+      0.08
+     ]
+    }
+   ],
+   "fala": "laranja",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "E aí o vovô apareceu na porta: era tudo um teste. E só um neto passou!",
+   "cenario": "loja",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "vovo",
+     "x": 3.6,
+     "z": 0.3,
+     "vira": -0.6,
+     "pose": "acenar",
+     "expr": "rindo",
+     "x_fim": -0.2,
+     "anda_ini": 0.1,
+     "anda_dur": 2.0
+    },
+    {
+     "id": "laranja",
+     "x": -1.3,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    },
+    {
+     "id": "pera",
+     "x": 0.9,
+     "z": 0.0,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "choque"
+    },
+    {
+     "id": "maca",
+     "x": 1.7,
+     "z": -0.4,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ],
+   "selo": "ERA UM TESTE!",
+   "selo_cor": "#e8b52a"
+  }
+ ]
+}

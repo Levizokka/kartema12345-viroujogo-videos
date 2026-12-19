@@ -30,6 +30,10 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
    - Título YT: Ele terminou com ela no aniversário porque ela era "só garçonete"... 😱🍇 #shorts
    - Duração: 66 s
    - Legenda: Ele largou ela no dia do aniversário e nem abriu o presente 😢 Um ano depois, ele entrou no café dela pedindo emprego... e descobriu o que tinha na caixa 🍇☕ Você dava a vaga pra ele? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #ex #superação
+2. virou_o_jogo_heranca_horta.mp4 (3D frutas, 71 s)
+   - Título YT: O vovô deu a mansão pros netos e só uma horta velha pro Laranja... 😱🍊 #shorts
+   - Duração: 71 s
+   - Legenda: Os irmãos riram: "ele herdou mato!" 😂 Mas a carta do vovô escondia um segredo... e o final ninguém esperava 🍊👴 Você dividia a herança com os irmãos? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #heranca #familia
 
 ## Reserva (2D antigo - postar só se não houver vídeo 3D pronto)
 1. virou_o_jogo_videogame.mp4
