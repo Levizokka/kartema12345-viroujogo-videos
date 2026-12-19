@@ -4,7 +4,7 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 
 ## Postados
 - 2026-12-18 virou_o_jogo_marmita.mp4 (2D, demitida/marmita) | IG 17918655741565315 | FB 1784576522608163 | YT FGSziPMS1GM | TT 7720900297349975302 (19/12 ~03:36)
-- 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT Buffer 6b26621ea35e6e409dbad6ae
+- 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
 
 ## O que o público gosta
 Atualizado 19/12 07:55 (pouco dado, só 1 vídeo com >24 h; não tirar conclusão forte ainda)
