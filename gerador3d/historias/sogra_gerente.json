@@ -1,0 +1,537 @@
+{
+ "titulo_topo": "SOGRA HUMILHOU A NORA 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "SEGUE PRA MAIS!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.05
+ },
+ "cenarios": {
+  "loja": {
+   "placa": "DOCES DA PÊSSEGO"
+  },
+  "fachada": {
+   "placa": "DOCES DA PÊSSEGO"
+  },
+  "sala": {
+   "parede": "#f7e1d0"
+  }
+ },
+ "elenco": {
+  "sogra": {
+   "nome": "Dona Pêssego",
+   "fruta": "pessego",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2d8b",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#3a1a40",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.93
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#f2c84b",
+   "avental": true,
+   "avental_cor": "#ffffff",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#2e9e5b",
+   "sapato": "#8a5a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "gerente": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "calca",
+   "roupa_cor": "#1f2a44",
+   "calca_cor": "#1a1a1a",
+   "terno": true,
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#2e9e5b",
+   "sapato": "#111111",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#3b6fb6",
+   "calca_cor": "#2b2b2b",
+   "gravata": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  }
+ },
+ "cenas": [
+  {
+   "texto": "No jantar de noivado, a sogra fez questão de humilhar a nora... na frente da família inteira.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.1,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "limao",
+     "x": 0.1,
+     "z": 0.2,
+     "vira": -0.2,
+     "pose": "parada",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.2,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Meu filho é advogado. E você, Limão? Vende salgado no ônibus!",
+   "cenario": "sala",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.3,
+     "z": 0.0,
+     "vira": 0.35,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 1.3,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Eu trabalho honesto, dona Pêssego. E estudo à noite.",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.0,
+     "z": 0.2,
+     "vira": 0.0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "limao",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Estuda? Hahaha! Estuda pra quê, querida?",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.0,
+     "z": 0.0,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Mãe, chega! Eu amo ela do jeito que ela é.",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.2,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": -1.2,
+     "z": 0.2,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Naquela noite, Limão segurou o choro... e prometeu que um dia aquela sogra ia ver.",
+   "cenario": "quarto",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.0,
+     "z": 0.0,
+     "vira": 0.0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "De dia, ela vendia salgado. De noite, estudava até de madrugada.",
+   "cenario": "quarto",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.0,
+     "z": 0.1,
+     "vira": 0.0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "limao:dir"
+    }
+   ],
+   "selo": "TODA NOITE",
+   "efeitos": [
+    {
+     "tipo": "zzz",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Três anos depois... a loja de doces da sogra estava quase falindo.",
+   "cenario": "fachada",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.0,
+     "z": 0.3,
+     "vira": 0.0,
+     "pose": "chorar",
+     "expr": "triste"
+    }
+   ],
+   "selo": "3 ANOS DEPOIS",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Ela correu no banco pra pedir um empréstimo. Era a última chance.",
+   "cenario": "escritorio",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 1.6,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "celular",
+     "expr": "choque",
+     "x_fim": 0.6,
+     "anda_ini": 0.2,
+     "anda_dur": 2.0
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Eu quero falar com a gerente. E rápido, que eu tenho pressa!",
+   "cenario": "escritorio",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.3,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Mas quando a gerente virou a cadeira...",
+   "cenario": "escritorio",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.0,
+     "z": 0.2,
+     "vira": 0.0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "Pois não, dona Pêssego? Eu sou a gerente do banco.",
+   "cenario": "escritorio",
+   "cam": "medio:gerente",
+   "atores": [
+    {
+     "id": "gerente",
+     "x": -0.5,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "sogra",
+     "x": 1.05,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "gerente",
+   "selo": "GERENTE DO BANCO",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "gerente"
+    }
+   ]
+  },
+  {
+   "texto": "Li... Limão?! Você... aqui?",
+   "cenario": "escritorio",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.0,
+     "z": 0.2,
+     "vira": -0.1,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "A moça do salgado no ônibus, lembra? Eu estudei.",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "gerente",
+     "x": -0.8,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "sogra",
+     "x": 0.9,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "gerente"
+  },
+  {
+   "texto": "A sogra abaixou a cabeça. Tinha certeza de que ia perder tudo.",
+   "cenario": "escritorio",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.0,
+     "z": 0.2,
+     "vira": 0.0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Seu empréstimo está aprovado. Eu não sou igual à senhora.",
+   "cenario": "escritorio",
+   "cam": "medio:gerente",
+   "atores": [
+    {
+     "id": "gerente",
+     "x": -0.5,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "sogra",
+     "x": 1.05,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "gerente",
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "mao": "gerente:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "gerente"
+    }
+   ]
+  },
+  {
+   "texto": "No domingo, a sogra apareceu com um bolo... e pediu desculpas na frente de todo mundo.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.95,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "limao",
+     "x": 0.2,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.25,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "sogra:dir"
+    }
+   ],
+   "selo": "DOMINGO"
+  },
+  {
+   "texto": "Nora... me ensina a fazer aquele salgado? A minha loja precisa!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    },
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ]
+  }
+ ]
+}
