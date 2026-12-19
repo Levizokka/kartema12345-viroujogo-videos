@@ -5,12 +5,11 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 ## Postados
 - 2026-12-18 virou_o_jogo_marmita.mp4 (2D, demitida/marmita) | IG 17918655741565315 | FB 1784576522608163 | YT FGSziPMS1GM | TT 7720900297349975302 (19/12 ~03:36)
 - 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
-- 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT NÃO POSTADO (limite Windsor 1 upload/dia) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
+- 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT via Buffer 19/12 14:34 (post 6b26c017ba690c34a1ea7b74; atrasado pelo limite do Windsor) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
 
 ## Pendentes YouTube
-Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Se aparecer um canal YouTube no Buffer (list_channels), use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
-- virou_o_jogo_uva_garconete.mp4 | Título: Ele terminou com ela no aniversário porque ela era "só garçonete"... 😱🍇 #shorts | Legenda: a mesma do IG (ver Postados/legenda original abaixo)
-  - Legenda: Ele largou ela no dia do aniversário e nem abriu o presente 😢 Um ano depois, ele entrou no café dela pedindo emprego... e descobriu o que tinha na caixa 🍇☕ Você dava a vaga pra ele? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #ex #superação
+Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Canal YouTube conectado no Buffer em 19/12 (id 6b26bfcbb77058c040275b53): YouTube agora vai SEMPRE pelo Buffer, use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
+(nenhum)
 
 ## O que o público gosta
 Atualizado 19/12 12:55 (ainda pouco dado; morango_sogra só tem ~5 h no ar; não tirar conclusão forte)
