@@ -16,6 +16,7 @@ Atualizado 19/12 07:55 (pouco dado, só 1 vídeo com >24 h; não tirar conclusã
 - YouTube Shorts é de longe a rede que mais entrega (959 views em <1 dia). TikTok quase nada (4 views): conta nova, precisa de vídeos >1 min e constância.
 - Comentários e compartilhamentos = 0 em tudo: reforçar pergunta polêmica no final ("você daria...?") e CTA de comentar.
 - Ainda sem dados de temas/frutas 3D.
+- REGRA: todo vídeo novo com 61 s ou mais (TikTok Creator Rewards só conta >1 min; morango_sogra de 33 s não conta).
 
 ## Horários
 Views nas primeiras 24 h, por horário de postagem (BRT):
