@@ -106,6 +106,10 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Título YT: A sogra salgou a comida da nora... mas o pudim dela tinha um segredo 😱🍮 #shorts
    - Duração: 88 s
    - Legenda: "Você não sabe nem fazer arroz!" 😱 A Dona Pêssego sabotou a comida da Limão na festa... mas o pudim "feito por ela" veio de onde? 🍮🍋 Você perdoava a sogra ou expulsava da festa? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
+2. virou_o_jogo_sogra_madrugada.mp4 (3D frutas, sogra Pêssego x nora Limão, segue a nora de madrugada/padaria/viagem de navio, 87 s)
+   - Título YT: A sogra seguiu a nora de madrugada... e mandou a foto pra família inteira 😱📸 #shorts
+   - Duração: 87 s
+   - Legenda: "Tá traindo meu filho!" 😱 Toda noite a Limão saía escondida... a Dona Pêssego seguiu, tirou foto e mandou no grupo da família 📸 Mas quando todo mundo entrou na padaria do Seu Coco, a verdade era outra 🍞🚢 A nora fez certo? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.

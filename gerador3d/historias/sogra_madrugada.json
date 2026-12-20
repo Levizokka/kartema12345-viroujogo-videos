@@ -1,0 +1,732 @@
+{
+ "titulo_topo": "A SOGRA SEGUIU A NORA DE MADRUGADA 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 🍓 PRA PARTE 2!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.07
+ },
+ "cenarios": {
+  "loja": {
+   "placa": "PADARIA DO SEU COCO"
+  },
+  "fachada": {
+   "placa": "PADARIA DO SEU COCO"
+  },
+  "sala": {
+   "parede": "#f7e1d0"
+  }
+ },
+ "elenco": {
+  "sogra": {
+   "nome": "Dona Pêssego",
+   "fruta": "pessego",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2d8b",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#3a1a40",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.93
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#f2c84b",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#2e9e5b",
+   "sapato": "#8a5a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#3b6fb6",
+   "calca_cor": "#2b2b2b",
+   "gravata": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#e85d9a",
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "sobrancelha": "#3a2030",
+   "sapato": "#5a1a3a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "limao_av": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#f2c84b",
+   "avental": true,
+   "avental_cor": "#ffffff",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#2e9e5b",
+   "sapato": "#8a5a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08,
+   "chapeu": "chef",
+   "chapeu_cor": "#ffffff"
+  },
+  "coco": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#c96b2c",
+   "calca_cor": "#4a3a2a",
+   "bigode": true,
+   "manga_curta": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.05,
+   "avental": true,
+   "avental_cor": "#ffffff",
+   "chapeu": "chef",
+   "chapeu_cor": "#ffffff"
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Onde você vai toda noite, hein? Tá traindo meu filho!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "sogra",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Todo dia, às dez da noite, a nora Limão saía escondida de casa.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.1,
+     "z": 0,
+     "vira": 0.5,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 0.3,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "10 DA NOITE",
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Não é nada, dona Pêssego. É só... um compromisso.",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "limao"
+  },
+  {
+   "texto": "E voltava de madrugada, cansada... cheirando a açúcar.",
+   "cenario": "quarto",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "zzz",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Filho, abre o olho! Sua mulher tem outro!",
+   "cenario": "sala",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.35,
+     "pose": "celular",
+     "expr": "brava"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.6,
+     "z": 0,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "sogra",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe, para com isso. Eu confio na Limão.",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Mas a sogra não desistiu. Naquela noite, ela seguiu a nora pela rua.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.2,
+     "z": 0.1,
+     "vira": 0.8,
+     "pose": "parada",
+     "expr": "neutra",
+     "x_fim": 1.0,
+     "anda_ini": 0,
+     "anda_dur": 3
+    },
+    {
+     "id": "sogra",
+     "x": -1.8,
+     "z": -0.2,
+     "vira": 0.8,
+     "pose": "pensar",
+     "expr": "convencida",
+     "x_fim": -0.8,
+     "anda_ini": 0.3,
+     "anda_dur": 3
+    }
+   ]
+  },
+  {
+   "texto": "A Limão entrou numa loja fechada... e um homem de bigode abriu a porta.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "coco",
+     "x": 0.8,
+     "z": 0,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Eu sabia! Peguei no flagra!",
+   "cenario": "rua",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "sogra",
+   "tremer": true,
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "sogra:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Ela tirou uma foto... e mandou no grupo da família inteira.",
+   "cenario": "rua",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "FOTO NO GRUPO DA FAMÍLIA",
+   "selo_cor": "#c0392b",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Que vergonha, Limão! A família toda viu a foto!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Limão... quem é esse homem?",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Amanhã, às dez da noite, vocês vão comigo. Todos vocês.",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "limao",
+   "tremer": true
+  },
+  {
+   "texto": "Na noite seguinte, a família inteira entrou na loja... e as luzes acenderam.",
+   "cenario": "loja",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.2,
+     "z": 0,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "uva",
+     "x": -0.3,
+     "z": -0.3,
+     "vira": 0.2,
+     "pose": "parada",
+     "expr": "brava"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.6,
+     "z": -0.2,
+     "vira": -0.2,
+     "pose": "parada",
+     "expr": "triste"
+    },
+    {
+     "id": "coco",
+     "x": 1.4,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos"
+    }
+   ]
+  },
+  {
+   "texto": "Surpresa! A Limão trabalha aqui comigo toda noite!",
+   "cenario": "loja",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "coco",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "Trabalha? De madrugada? Pra quê?!",
+   "cenario": "loja",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "sogra",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Seis meses fazendo pão... pra pagar o presente da senhora.",
+   "cenario": "loja",
+   "cam": "medio:limao_av",
+   "atores": [
+    {
+     "id": "limao_av",
+     "x": 0.5,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao_av",
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "limao_av:dir"
+    }
+   ]
+  },
+  {
+   "texto": "A sogra abriu o presente... e começou a chorar.",
+   "cenario": "loja",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "chorando"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "sogra:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Uma viagem de navio! Pros meus sessenta anos?",
+   "cenario": "loja",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "sogra",
+   "selo": "VIAGEM DE NAVIO 🚢",
+   "selo_cor": "#1e6fd9",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "sogra:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "E eu mandei sua foto pra família toda... me perdoa, minha filha.",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "limao_av",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Mas a Limão ainda tinha uma última surpresa.",
+   "cenario": "loja",
+   "cam": "close:limao_av",
+   "atores": [
+    {
+     "id": "limao_av",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "limao_av"
+    }
+   ]
+  },
+  {
+   "texto": "A viagem é de um mês, dona Pêssego. Bem longe daqui!",
+   "cenario": "loja",
+   "cam": "close:limao_av",
+   "atores": [
+    {
+     "id": "limao_av",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "limao_av",
+   "tremer": true
+  },
+  {
+   "texto": "Um mês?! Bem longe?! Abacaxi, você não vai falar nada?",
+   "cenario": "loja",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "choque"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Boa viagem, mãe! Manda foto no grupo!",
+   "cenario": "loja",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.5,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "acenar",
+     "expr": "rindo"
+    },
+    {
+     "id": "uva",
+     "x": -0.7,
+     "z": 0,
+     "vira": 0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "E você? A nora fez certo? Comenta 🍓 se quer a parte 2!",
+   "cenario": "loja",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.1,
+     "z": 0,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "limao_av",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.1,
+     "z": 0,
+     "vira": -0.4,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ]
+  }
+ ]
+}
