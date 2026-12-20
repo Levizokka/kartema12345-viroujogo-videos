@@ -7,16 +7,18 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 - 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
 - 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT h46sIe35ZzM via Buffer 19/12 14:34 (post 6b26c017ba690c34a1ea7b74; atrasado pelo limite do Windsor) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
 - 2026-12-19 17:51 virou_o_jogo_heranca_horta.mp4 (3D frutas, herança/horta, 71 s) | IG 18102511616669021 | FB 1465540023315570_122103024411585538 (vídeo 1899218514541047) | TT 7721120791886187828 (Buffer 6b26ee7ccdca2b4c2a3a2b9f) | YT 25xa1EE6hYY via Metricool 19/12 20:47 (https://www.youtube.com/shorts/25xa1EE6hYY)
-- 2026-12-19 19:53 virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s) | IG 17924478447536944 | FB 1465540023315570_122103104403585538 (vídeo 2761568164262924) | TT Buffer 6b270af58853afb10bf090a9 (status "sending" às 19:56; próxima execução: confirmar sent e anotar id TT) | YT Mh25KVw_BD8 via Metricool 19/12 20:55 
+- 2026-12-19 19:53 virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s) | IG 17924478447536944 | FB 1465540023315570_122103104403585538 (vídeo 2761568164262924) | TT 7721152107570547988 (Buffer 6b270af58853afb10bf090a9, sent 19:55) | YT Mh25KVw_BD8 via Metricool 19/12 20:55 
+- 2026-12-19 22:52 virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s) | IG 18070755506626021 | FB 1465540023315570_122103206979585538 (vídeo 2573272853148874) | TT 7721198441338113298 (Buffer 6b273519ba690c34a1126688) | YT wfFtH3npiU0 via Zapier 19/12 22:53 (https://www.youtube.com/shorts/wfFtH3npiU0)
 
 ## Pendentes YouTube
 ROTA YOUTUBE (pedido do Levi 19/12: 5 serviços de 1/dia cada = 5 YouTube/dia). A cada postagem, use o PRIMEIRO serviço que ainda não postou no YouTube hoje, nesta ordem: 1) Buffer, 2) Windsor, 3) Metricool, 4) Zapier, 5) Make. Se um conector (Metricool/Zapier/Make) ainda não estiver conectado nesta sessão (procure com ToolSearch), pule e avise o Levi uma vez por dia. Make grátis = 512 MB/mês: mande para o Make uma cópia comprimida (ffmpeg -b:v 1400k, ~15 MB). Anote em cada vídeo postado qual serviço foi usado.
 METRICOOL: FUNCIONANDO (testado 19/12 20:47). Brand/blogId 9076437, canal YT UCbjsHzPMf7TzGG-V5xelsiA. Use createScheduledPost com date ~3 min no futuro (horário BRT, timezone America/Sao_Paulo), info: autoPublish true, providers [{network: youtube}], media [link raw do mp4], text = legenda + "\n\nNarração e animação feitas com IA. Inscreva-se para mais novelinhas! #shorts", youtubeData {title, type short, privacy public, tags, category ENTERTAINMENT, madeForKids false, isAiGeneratedContent true}. Confira com getScheduledPosts (status PUBLISHED + publicUrl). Grátis: 10/24h no YouTube, mas só 20 posts publicados por mês.
 Buffer 20/12 está LIVRE (agendamento do heranca foi apagado).
 MAKE: PRONTO (19/12 21:22). Cenário on-demand 7521188 "Virou o Jogo - enviar Short pro YouTube" (ativo; conexão YouTube 12938312, canal viroujogo.historias). Use scenario_run(scenarioId 7521188, inputs {video_url, title, description}); retorna video_id. Make grátis = 512 MB/mês de transferência: mande o link de uma cópia comprimida (ffmpeg -b:v 1400k -maxrate 1600k -bufsize 3000k -c:a aac -b:a 96k, ~15 MB) salva em videos/ como virou_o_jogo_NOME_leve.mp4. Ainda não testado com envio real.
-ZAPIER: PRONTO (19/12 21:20). YouTube autorizado (connection 02a02b31-3ebe-8b0d-821c-ae94799c6ce1, padrão; canal viroujogo.historias conferido). Use execute_zapier_write_action(selected_api YouTubeV4CLIAPI, action upload_video, tool_name youtube_upload_video, params {title, description, video: link raw do mp4, privacy_status public, made_for_kids false, category_id "24", tags}). Ainda não testado com envio real.
+ZAPIER: FUNCIONANDO (testado com envio real 19/12 22:53, YT wfFtH3npiU0). YouTube autorizado (connection 02a02b31-3ebe-8b0d-821c-ae94799c6ce1, padrão; canal viroujogo.historias conferido). Use execute_zapier_write_action(selected_api YouTubeV4CLIAPI, action upload_video, tool_name youtube_upload_video, params {title, description, video: link raw do mp4, privacy_status public, made_for_kids false, category_id "24", tags}). Funcionou de primeira.
 ATENÇÃO 19/12 17:51: o Buffer TAMBÉM limita YouTube a 1 post por dia ("maximum number of posts YouTube allows in a day (1)"). Então hoje o máximo é 2 YouTube/dia (1 Buffer + 1 Windsor). Em cada execução, tente Buffer e depois Windsor para o mais antigo pendente; se os dois derem limite, deixe aqui. Levi avisado (verificar canal em youtube.com/verify ou plano pago).
 Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Canal YouTube conectado no Buffer em 19/12 (id 6b26bfcbb77058c040275b53): YouTube agora vai SEMPRE pelo Buffer, use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
+Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_gerente), Zapier (chefe). 20/12 todos livres de novo: começar pelo Buffer.
 (nenhum)
 
 ## O que o público gosta
@@ -53,6 +55,11 @@ Atualizado 19/12 19:55 (YT do Windsor veio vazio do cache; IG heranca 118 views 
 - Seguidores 19/12 17:55: IG 3, YT 2 inscritos, FB 0. Ganho de seguidor ainda quase zero: reforçar "Segue pra parte 2" / séries com personagens fixos.
 - REGRA: todo vídeo novo com 61 s ou mais (TikTok Creator Rewards só conta >1 min; morango_sogra de 33 s não conta).
 
+### Métricas 19/12 22:55 (Windsor, cache)
+- TT: sogra_gerente 59 views/3 curtidas (tempo médio 7,2 s, 3% até o fim) em 2 h = melhor início no TT; uva 106/7; heranca 54/0; marmita 5; morango 0 (33 s, TT não entrega).
+- IG: morango 1347 views/31 curtidas; marmita 220; sogra_gerente 191 em 2 h (melhor começo depois do morango); uva 137; heranca 130. IG seguidores 3.
+- Comentários/compartilhamentos/salvamentos ainda 0 em tudo.
+
 ## Horários
 Views nas primeiras 24 h, por horário de postagem (BRT):
 | Data/hora | Vídeo | YT | IG | FB | TT |
@@ -61,14 +68,11 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 | 19/12 07:53 | morango_sogra | 1255 (parcial, 10 h) | 1345 (parcial) | 222 (parcial) | ? |
 | 19/12 12:52 | uva_garconete | 637 (YT postado 14:34; 3 h) | 134 (5 h) | 196 (5 h) | ? |
 | 19/12 17:51 | heranca_horta | agendado 20/12 06:30 | 118 (2 h) | ? | ? |
-| 19/12 19:53 | sogra_gerente | pendente | recém | recém | recém |
+| 19/12 19:53 | sogra_gerente | Metricool 20:55 | 191 (2 h) | ? | 59 (2 h) |
+| 19/12 22:52 | chefe_estagiario | Zapier 22:53 | recém | recém | recém |
 
 ## Próximos (em ordem)
-1. virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s)
-   - Título YT: O chefe rasgou o projeto do estagiário... no dia seguinte o dono da empresa apareceu 😱🍓 #shorts
-   - Duração: 82 s
-   - Legenda: "Estagiário não tem ideia, estagiário serve café!" 😱 O chefe humilhou o Morango... mas não sabia quem era o vovô da porta 🍓☕ Você ajudaria o vovô ou passava reto? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #trabalho #chefe
-2. virou_o_jogo_natal_presente.mp4 (3D frutas, Natal/cunhada/presente repassado, 82 s)
+1. virou_o_jogo_natal_presente.mp4 (3D frutas, Natal/cunhada/presente repassado, 82 s)
    - Título YT: A cunhada riu do presente da nora no Natal... mas o perfume dela era repassado 😱🎄 #shorts
    - Duração: 82 s
    - Legenda: "Presente embrulhado em jornal? Que vergonha!" 😱 A cunhada riu da Pera na ceia de Natal... mas dentro do caderno tinha um segredo, e dentro do perfume dela, um cartão 🎄🍐 Você preferia o perfume caro ou o caderno da vovó? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #natal #cunhada
