@@ -32,7 +32,7 @@ Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_ge
 | chefe_estagiario (82 s) | 558 / 12 (em 7 h) | 130 / 61% / 5,4 s | 26 / 8,6 s / 0% |
 | sogra_gerente (71 s) | 2 (!) | 212 / 46% / 14,7 s | 66 / 6,1 s / 2,2% |
 CONCLUSÕES 20/12:
-1. YouTube é o motor: todo vídeo 3D passa de 1000 views no YT em ~1 dia. sogra_gerente está com só 2 views no YT (postado pelo Metricool): conferir se o vídeo saiu como Short público; se estiver travado, repostar pelo Zapier/Buffer.
+1. YouTube é o motor: todo vídeo 3D passa de 1000 views no YT em ~1 dia. sogra_gerente está com só 2 views no YT (postado pelo Metricool): conferido 20/12 06:40 pela API: está público e processado (não é defeito). Provável causa: subiu só 8 min depois do heranca_horta e o YouTube não distribuiu. Evitar 2 uploads no YouTube com menos de ~1 h de intervalo.
 2. chefe_estagiario abriu com NARRAÇÃO em plano geral (fora da regra) e teve o pior "pulou nos 3 s" do IG (61%) e o menor tempo médio (5,4 s). Prova de que a regra do gancho vale: cena 1 = FALA de briga em close, nunca narração.
 3. Sogra/família continua sendo o tema mais forte (morango_sogra lidera YT e IG). Trabalho/chefe foi o mais fraco. Manter ~70% sogra/nora/cunhada com os personagens fixos Dona Pêssego (sogra) e Limão (nora).
 4. TikTok: 26-107 views, tempo médio 6-8 s, 0-3% até o fim. Melhorou um pouco em relação a 19/12 (3,5-5 s), mas ainda perde quase todos antes de 10 s. Precisa de mais uma revelação/mistério logo aos 5-8 s ("o que ninguém sabia...") para segurar.
