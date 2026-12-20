@@ -114,6 +114,10 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Título YT: A sogra chamou a nora de LADRA na frente da família... mas a câmera mostrou outra pessoa 😱📹 #shorts
    - Duração: 83 s
    - Legenda: "Ladra! Você roubou meu colar!" 😱 A Dona Pêssego revirou a bolsa da Limão no almoço de domingo e pôs as malas dela na porta... mas a câmera da sala gravou quem entrou no quarto às 15:02 📹 Você perdoava essa sogra ou ia embora? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
+3. virou_o_jogo_sogra_casamento.mp4 (3D frutas, sogra Dona Laranja x noiva Morango, pai "motorista" Seu Coco é dono do salão, 84 s; teste de elenco novo dentro do tema sogra)
+   - Título YT: A sogra humilhou o pai da noiva por ser motorista... mas ele era o DONO do salão 😱💍 #shorts
+   - Duração: 84 s
+   - Legenda: "Meu filho não vai casar com filha de motorista!" 😱 A Dona Laranja tentou cancelar o casamento no salão mais caro da cidade... até descobrir quem era o dono 💍 E o segredo de 30 anos atrás deixou ela sem palavras 🥹 Você perdoava essa sogra ou deixava ela fora da festa? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #casamento
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.

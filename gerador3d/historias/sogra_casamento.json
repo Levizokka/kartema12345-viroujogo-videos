@@ -1,0 +1,611 @@
+{
+ "titulo_topo": "A SOGRA HUMILHOU A FAMÍLIA DA NOIVA 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 🍓 PRA PARTE 2!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.07
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#f6e3ea"
+  },
+  "fachada": {
+   "placa": "SALÃO ESTRELA"
+  },
+  "rua": {},
+  "escritorio": {}
+ },
+ "elenco": {
+  "laranja": {
+   "nome": "Dona Laranja",
+   "fruta": "laranja",
+   "roupa": "vestido",
+   "roupa_cor": "#1f6f6b",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#123c3a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.93
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "vestido",
+   "roupa_cor": "#fbf7f2",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "batom": true,
+   "sapato": "#f0e6da",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#2d3142",
+   "calca_cor": "#2b2b2b",
+   "terno": true,
+   "gravata": "#c0392b",
+   "sapato": "#1a1a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  },
+  "coco": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#e8833a",
+   "calca_cor": "#4a3b2a",
+   "bigode": true,
+   "chapeu": "bone",
+   "chapeu_cor": "#2b4c7e",
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.0
+  },
+  "coco_terno": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#1b1b2f",
+   "calca_cor": "#1b1b2f",
+   "terno": true,
+   "gravata": "#d4a017",
+   "bigode": true,
+   "oculos": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.0
+  },
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "calca",
+   "roupa_cor": "#3d5a80",
+   "calca_cor": "#2b2b2b",
+   "terno": true,
+   "gravata": "#2e9e5b",
+   "sapato": "#1a1a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Meu filho NÃO vai casar com filha de motorista!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "laranja",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Faltava uma semana pro casamento... e a sogra fazia de tudo pra cancelar.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -1.1,
+     "z": 0,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "morango",
+     "x": 0.1,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.2,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "selo": "1 SEMANA ANTES"
+  },
+  {
+   "texto": "Meu pai trabalhou honesto a vida inteira, Dona Laranja!",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Motorista! E ainda quer festa no salão mais caro da cidade?",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "laranja"
+  },
+  {
+   "texto": "Mãe, chega! Eu amo a Morango e vou casar com ela!",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Mas ninguém sabia que o pai da noiva guardava um segredo... há trinta anos.",
+   "cenario": "rua",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "determinada"
+    }
+   ],
+   "selo": "O SEGREDO",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Filha, deixa o salão comigo. Confia no seu pai.",
+   "cenario": "rua",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "No dia do casamento, a sogra chegou antes de todo mundo... pra fazer escândalo.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "selo": "DIA DO CASAMENTO"
+  },
+  {
+   "texto": "Cancela essa festa! A família da noiva não tem um centavo!",
+   "cenario": "escritorio",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "pera",
+     "x": 0.7,
+     "z": 0,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "tremer": true
+  },
+  {
+   "texto": "Cancelar? Senhora... essa festa já está paga.",
+   "cenario": "escritorio",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "Paga?! Por quem?!",
+   "cenario": "escritorio",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Pelo dono do salão. Ele acabou de chegar.",
+   "cenario": "escritorio",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "apontar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "E quem entrou pela porta... foi o Seu Coco. O motorista.",
+   "cenario": "fachada",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "coco_terno",
+     "x": -1.6,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "acenar",
+     "expr": "convencida",
+     "x_fim": -0.6,
+     "anda_ini": 0,
+     "anda_dur": 2.2
+    },
+    {
+     "id": "laranja",
+     "x": 1.0,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "selo": "O DONO DO SALÃO",
+   "selo_cor": "#d4a017"
+  },
+  {
+   "texto": "Boa noite, Dona Laranja. Bem-vinda ao meu salão.",
+   "cenario": "fachada",
+   "cam": "close:coco_terno",
+   "atores": [
+    {
+     "id": "coco_terno",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "coco_terno",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "coco_terno"
+    }
+   ]
+  },
+  {
+   "texto": "O senhor... é o DONO?!",
+   "cenario": "fachada",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Fui motorista vinte anos. Juntei cada centavo. Hoje tenho três salões.",
+   "cenario": "fachada",
+   "cam": "medio:coco_terno",
+   "atores": [
+    {
+     "id": "coco_terno",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "coco_terno"
+  },
+  {
+   "texto": "Mas a maior surpresa ainda estava por vir...",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco_terno",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "neutra"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Trinta anos atrás, levei uma noiva de graça, com o carro quebrado... era a senhora.",
+   "cenario": "fachada",
+   "cam": "close:coco_terno",
+   "atores": [
+    {
+     "id": "coco_terno",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "coco_terno",
+   "selo": "30 ANOS ATRÁS"
+  },
+  {
+   "texto": "Era o senhor... e eu nunca agradeci.",
+   "cenario": "fachada",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "laranja",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Na festa, a sogra pediu o microfone... e pediu desculpas na frente de todos.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "morango",
+     "x": 0.3,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "surpresa",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.3,
+     "z": -0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "laranja:dir"
+    }
+   ],
+   "selo": "A FESTA"
+  },
+  {
+   "texto": "À minha nora... e ao motorista mais rico da cidade!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "laranja",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "laranja:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "E você? Perdoava essa sogra ou deixava ela fora da festa? Comenta aí se quer a parte 2!",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -1.1,
+     "z": 0,
+     "vira": 0.4,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "coco_terno",
+     "x": 1.1,
+     "z": 0,
+     "vira": -0.4,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "morango"
+    }
+   ]
+  }
+ ]
+}
