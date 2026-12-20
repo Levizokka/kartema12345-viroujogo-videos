@@ -1,0 +1,597 @@
+{
+ "titulo_topo": "RIU DO PRESENTE DA NORA 🎄",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "SEGUE PRA MAIS!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.05
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#e9f2e4"
+  },
+  "cozinha": {}
+ },
+ "elenco": {
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#c0392b",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#2e8b57",
+   "sapato": "#5a2a1a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "maca": {
+   "nome": "Maçã",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#d4af37",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#222222",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "sogra": {
+   "nome": "Dona Laranja",
+   "fruta": "laranja",
+   "roupa": "vestido",
+   "roupa_cor": "#2e6b4f",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "lenco": true,
+   "lenco_cor": "#c0392b",
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#3a1a10",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.92
+  },
+  "coco": {
+   "nome": "Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#8b1e2d",
+   "calca_cor": "#2b2b2b",
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Um presente embrulhado em jornal? Que vergonha, Pera! Hahaha!",
+   "fala": "maca",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.1,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "rindo"
+    },
+    {
+     "id": "pera",
+     "x": 0.3,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "sogra",
+     "x": 1.4,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "neutra"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "pera:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Era a ceia de Natal na casa da dona Laranja. E na hora da troca de presentes... a cunhada quis aparecer.",
+   "cenario": "sala",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.2,
+     "z": -0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "feliz"
+    },
+    {
+     "id": "coco",
+     "x": 0.0,
+     "z": -0.2,
+     "vira": 0.0,
+     "pose": "parada",
+     "expr": "neutra"
+    },
+    {
+     "id": "maca",
+     "x": 1.2,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "CEIA DE NATAL",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Mãe, o meu é um perfume importado. Custou mil reais!",
+   "fala": "maca",
+   "cenario": "sala",
+   "cam": "medio:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "oferecer",
+     "expr": "convencida"
+    },
+    {
+     "id": "sogra",
+     "x": 1.05,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "maca:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "A Pera estava desempregada desde o meio do ano. Não tinha dinheiro pra presente caro.",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.0,
+     "z": 0.2,
+     "vira": 0.0,
+     "pose": "segurar",
+     "expr": "triste"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, não liga pra minha irmã. O que vale é o carinho.",
+   "fala": "coco",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Mas ninguém sabia... que aquele embrulho simples guardava um segredo de três meses.",
+   "cenario": "quarto",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.0,
+     "z": 0.0,
+     "vira": 0.0,
+     "pose": "celular",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "pera:dir"
+    }
+   ],
+   "selo": "3 MESES ANTES"
+  },
+  {
+   "texto": "Toda noite, ela ligava pras amigas da falecida avó do Coco... e anotava cada receita dela num caderno.",
+   "cenario": "quarto",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.0,
+     "z": 0.1,
+     "vira": 0.0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "pera:dir"
+    }
+   ],
+   "selo": "TODA NOITE",
+   "efeitos": [
+    {
+     "tipo": "zzz",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "De volta à ceia, a sogra abriu o presente da nora...",
+   "cenario": "sala",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "segurar",
+     "expr": "neutra"
+    },
+    {
+     "id": "pera",
+     "x": 1.0,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Um caderno velho? Ai, mãe, joga isso fora! Hahaha!",
+   "fala": "maca",
+   "cenario": "sala",
+   "cam": "close:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0.0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ]
+  },
+  {
+   "texto": "Mas na primeira página... estava escrito: Receitas da vovó Tangerina.",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.0,
+     "z": 0.1,
+     "vira": 0.0,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "sogra:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "É o pudim da minha mãe... Eu passei a vida tentando lembrar essa receita!",
+   "fala": "sogra",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.0,
+     "z": 0.1,
+     "vira": 0.0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Eu juntei todas, dona Laranja. Liguei pra cada amiga dela.",
+   "fala": "pera",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.2,
+     "vira": 0.5,
+     "pose": "parada",
+     "expr": "feliz"
+    },
+    {
+     "id": "sogra",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "chorando"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "sogra:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "A Maçã ficou vermelha de inveja... e foi aí que o Coco pegou a caixa do perfume.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.1,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    },
+    {
+     "id": "coco",
+     "x": 0.4,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "segurar",
+     "expr": "neutra"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "coco:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Ué... tem um cartão aqui dentro. Feliz aniversário, Maçã. Com carinho, sua chefe.",
+   "fala": "coco",
+   "cenario": "sala",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0.0,
+     "z": 0.1,
+     "vira": 0.0,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "coco:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Filha... você me deu de Natal o presente que você ganhou?!",
+   "fala": "sogra",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "maca",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "PRESENTE REPASSADO!",
+   "selo_cor": "#c0392b",
+   "tremer": true
+  },
+  {
+   "texto": "Eu... eu ia comprar outro, mãe! Juro!",
+   "fala": "maca",
+   "cenario": "sala",
+   "cam": "close:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0.0,
+     "z": 0.1,
+     "vira": 0.0,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Naquela noite, quem fez o pudim da vovó foi a Pera. E a sogra avisou: a ceia do ano que vem é na casa da nora!",
+   "cenario": "cozinha",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.35,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    },
+    {
+     "id": "pera",
+     "x": 0.0,
+     "z": 0.2,
+     "vira": -0.1,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "coco",
+     "x": 1.4,
+     "z": -0.1,
+     "vira": -0.4,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "pera:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete"
+    },
+    {
+     "tipo": "coracoes",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "E você? Preferia ganhar o perfume caro ou o caderno da vovó? Comenta aí!",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.0,
+     "z": 0.2,
+     "vira": 0.0,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "pera"
+    }
+   ]
+  }
+ ]
+}

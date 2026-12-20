@@ -52,6 +52,10 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
    - Título YT: O chefe rasgou o projeto do estagiário... no dia seguinte o dono da empresa apareceu 😱🍓 #shorts
    - Duração: 82 s
    - Legenda: "Estagiário não tem ideia, estagiário serve café!" 😱 O chefe humilhou o Morango... mas não sabia quem era o vovô da porta 🍓☕ Você ajudaria o vovô ou passava reto? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #trabalho #chefe
+2. virou_o_jogo_natal_presente.mp4 (3D frutas, Natal/cunhada/presente repassado, 82 s)
+   - Título YT: A cunhada riu do presente da nora no Natal... mas o perfume dela era repassado 😱🎄 #shorts
+   - Duração: 82 s
+   - Legenda: "Presente embrulhado em jornal? Que vergonha!" 😱 A cunhada riu da Pera na ceia de Natal... mas dentro do caderno tinha um segredo, e dentro do perfume dela, um cartão 🎄🍐 Você preferia o perfume caro ou o caderno da vovó? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #natal #cunhada
 
 ## Reserva (2D antigo - postar só se não houver vídeo 3D pronto)
 1. virou_o_jogo_videogame.mp4

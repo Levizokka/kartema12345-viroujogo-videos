@@ -27,3 +27,6 @@ REGRA DE MONETIZAÇÃO: todo vídeo precisa ter MAIS DE 1 MINUTO (alvo 65-80 s),
     - tipos: celular, bolo, bolo_feio, tigela, livro, sacola, trofeu, dinheiro, carta, marmita, microfone, presente
   - efeitos: {tipo, ator}: lagrimas, coracoes, brilhos, raiva, exclamacao, confete, zzz
   - selo: faixa de texto no topo (ex. "6 MESES DEPOIS", "1 MILHÃO DE VIEWS")
+
+## Conferir cenas quebradas
+Se o sistema matar o chrome por falta de memória no meio do render, algumas cenas saem pretas ou brancas/borradas mesmo com "ok" no log. Antes de publicar, meça o brilho de cada cena (ffmpeg -vf fps=2,scale=60:-1 -f rawvideo -pix_fmt gray) e apague/regere as cN.mp4 com quadros muito escuros (<60) ou estourados no branco.
