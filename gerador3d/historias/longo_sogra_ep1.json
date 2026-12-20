@@ -1,0 +1,1754 @@
+{
+ "titulo_topo": "A SOGRA SABOTOU A NORA 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "SEGUE PRO EP. 2!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.0
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#f7e1d0"
+  }
+ },
+ "elenco": {
+  "sogra": {
+   "nome": "Dona Pêssego",
+   "fruta": "pessego",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2d8b",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#3a1a40",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.93
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#f2c84b",
+   "avental": true,
+   "avental_cor": "#ffffff",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#2e9e5b",
+   "sapato": "#8a5a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#3b6fb6",
+   "calca_cor": "#2b2b2b",
+   "gravata": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#e85d9a",
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "sobrancelha": "#3a2030",
+   "sapato": "#5a1a3a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "coco": {
+   "nome": "Tio Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#c96b2c",
+   "calca_cor": "#4a3a2a",
+   "bigode": true,
+   "manga_curta": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.05
+  },
+  "melancia": {
+   "nome": "Seu Melancia",
+   "fruta": "melancia",
+   "roupa": "calca",
+   "roupa_cor": "#222831",
+   "calca_cor": "#15181d",
+   "terno": true,
+   "gravata": true,
+   "oculos": true,
+   "bigode": true,
+   "sapato": "#0e0e0e",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 0.9
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Essa comida tá horrível! Meu filho merecia coisa melhor!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "sogra",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Dona Pêssego... eu cozinhei a manhã inteira.",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "limao",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Mas pra entender essa briga... a gente precisa voltar uma semana.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "parada",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.7,
+     "z": 0.0,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "UMA SEMANA ANTES"
+  },
+  {
+   "texto": "Era segunda-feira quando a campainha tocou. Era Dona Pêssego.",
+   "cenario": "rua",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 1.8,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "convencida",
+     "x_fim": 0.4,
+     "anda_ini": 0.2,
+     "anda_dur": 2.2
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "sogra:dir"
+    }
+   ],
+   "selo": "SEGUNDA-FEIRA"
+  },
+  {
+   "texto": "Com cinco malas... e um sorriso bem falso.",
+   "cenario": "rua",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0.2,
+     "z": 0.2,
+     "vira": -0.2,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "sogra:dir"
+    },
+    {
+     "tipo": "sacola",
+     "mao": "sogra:esq"
+    }
+   ]
+  },
+  {
+   "texto": "Minha casa tá em reforma. Vou morar com vocês!",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.2,
+     "vira": 0.5,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.9,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Mãe?! E vai ficar quanto tempo?",
+   "cenario": "rua",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": -0.1,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Pelo tempo que eu quiser, filho.",
+   "cenario": "rua",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0.1,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Limão sorriu por educação... mas sentiu um frio na barriga.",
+   "cenario": "rua",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "No primeiro dia, a sogra já tomou conta da cozinha.",
+   "cenario": "cozinha",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.5,
+     "z": 0.0,
+     "vira": 0.2,
+     "pose": "misturar",
+     "expr": "convencida"
+    },
+    {
+     "id": "limao",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "sogra:dir"
+    }
+   ],
+   "selo": "DIA 1"
+  },
+  {
+   "texto": "Sai da frente, querida. Aqui quem manda agora sou eu.",
+   "cenario": "cozinha",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.35,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Mas... essa cozinha é minha, Dona Pêssego.",
+   "cenario": "cozinha",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "limao"
+  },
+  {
+   "texto": "Era. Agora é minha.",
+   "cenario": "cozinha",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "No terceiro dia, ela mudou até os móveis da sala de lugar.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.6,
+     "z": 0.0,
+     "vira": 0.3,
+     "pose": "apontar",
+     "expr": "convencida"
+    },
+    {
+     "id": "limao",
+     "x": 1.1,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "selo": "DIA 3"
+  },
+  {
+   "texto": "Dona Pêssego, cadê a foto do nosso casamento?!",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Guardei na gaveta. Não combinava com a minha sala.",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "No jantar, apareceu a filha favorita da sogra: a cunhada Uva.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -1.1,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "acenar",
+     "expr": "convencida"
+    },
+    {
+     "id": "sogra",
+     "x": 0.1,
+     "z": 0.1,
+     "vira": -0.1,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "limao",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Mãezinha! A sua comida é mil vezes melhor que a dela!",
+   "cenario": "sala",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "apontar",
+     "expr": "rindo"
+    },
+    {
+     "id": "limao",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "Viu, Limão? A Uva sabe o que é bom.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Limão engoliu cada palavra. Pelo marido, ela aguentava tudo.",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, sua mãe me trata como empregada.",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "limao",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "chorar",
+     "expr": "triste"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.0,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "limao",
+   "selo": "À NOITE"
+  },
+  {
+   "texto": "Paciência, amor. É só até a reforma acabar.",
+   "cenario": "quarto",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.2,
+     "z": 0.0,
+     "vira": -0.2,
+     "pose": "pensar",
+     "expr": "triste"
+    },
+    {
+     "id": "limao",
+     "x": -1.2,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Mas tinha uma coisa estranha... ninguém nunca viu foto dessa reforma.",
+   "cenario": "quarto",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "determinada"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Limão tinha um sonho: um canal de receitas no celular.",
+   "cenario": "cozinha",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "selo": "NO DIA SEGUINTE",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Oi, gente! Hoje tem a feijoada da Limão!",
+   "cenario": "cozinha",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "limao",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Ela deixou o celular gravando em cima da pia... e esqueceu dele.",
+   "cenario": "cozinha",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.2,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "feliz",
+     "x_fim": 1.9,
+     "anda_ini": 0.8,
+     "anda_dur": 2.0
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "x": -1.4,
+     "y": 1.05,
+     "z": -2.6,
+     "escala": 1.6
+    }
+   ]
+  },
+  {
+   "texto": "Guarde esse detalhe. Ele vai mudar tudo.",
+   "cenario": "cozinha",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 1.6,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "convencida",
+     "x_fim": 0.6,
+     "anda_ini": 0.2,
+     "anda_dur": 1.8
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "x": -1.4,
+     "y": 1.05,
+     "z": -2.6,
+     "escala": 1.6
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "Porque no domingo era o aniversário do Abacaxi. A família toda vinha.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.9,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    },
+    {
+     "id": "coco",
+     "x": 0.3,
+     "z": -0.1,
+     "vira": -0.1,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "uva",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "DOMINGO",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "Limão, a comida é sua. Quero ver se você sabe mesmo.",
+   "cenario": "sala",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.35,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "limao",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Duvido. Ela vai passar vergonha na frente de todo mundo.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "Limão cozinhou a manhã inteira. Ficou tudo perfeito.",
+   "cenario": "cozinha",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "misturar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "limao:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Até que ela saiu pra buscar os pratos... e a sogra entrou.",
+   "cenario": "cozinha",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.3,
+     "z": 0.2,
+     "vira": 0.3,
+     "pose": "parada",
+     "expr": "feliz",
+     "x_fim": -2.4,
+     "anda_ini": 0.2,
+     "anda_dur": 1.6
+    },
+    {
+     "id": "sogra",
+     "x": 2.0,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "convencida",
+     "x_fim": 0.6,
+     "anda_ini": 1.2,
+     "anda_dur": 1.8
+    }
+   ]
+  },
+  {
+   "texto": "Vamos ver quem é a cozinheira agora...",
+   "cenario": "cozinha",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "sogra",
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Ela trocou o sal pelo açúcar. E ainda jogou pimenta no feijão.",
+   "cenario": "cozinha",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.0,
+     "pose": "misturar",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "sogra:dir"
+    }
+   ],
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Hahaha! Ninguém nunca vai saber.",
+   "cenario": "cozinha",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Na hora do almoço, a família inteira provou a feijoada.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -1.1,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "comer",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.1,
+     "z": 0.0,
+     "vira": 0.0,
+     "pose": "comer",
+     "expr": "feliz"
+    },
+    {
+     "id": "uva",
+     "x": 1.2,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "comer",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "coco:dir"
+    },
+    {
+     "tipo": "tigela",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Que isso?! Tá doce! E ardendo!",
+   "cenario": "sala",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "coco",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Eu falei! Ela não sabe nem fazer feijão!",
+   "cenario": "sala",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "apontar",
+     "expr": "rindo"
+    },
+    {
+     "id": "limao",
+     "x": 1.2,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "Que vergonha, Limão. No aniversário do meu filho!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Eu não fiz isso... eu juro que não fiz!",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "limao",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "E o marido? Ficou calado. Limão se sentiu sozinha.",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "Naquela noite, ela chorou escondida no quarto.",
+   "cenario": "quarto",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "selo": "À NOITE",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Até que ela lembrou... do celular em cima da pia!",
+   "cenario": "quarto",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Ela correu até a cozinha. O vídeo ainda estava lá.",
+   "cenario": "cozinha",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Não acredito... foi ela! Ela trocou o sal!",
+   "cenario": "cozinha",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "brava"
+    }
+   ],
+   "fala": "limao",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Limão secou as lágrimas. Agora ela tinha uma prova.",
+   "cenario": "cozinha",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "No café da manhã, a sogra ainda estava se gabando.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.0,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    },
+    {
+     "id": "uva",
+     "x": 0.1,
+     "z": 0.1,
+     "vira": 0.0,
+     "pose": "comer",
+     "expr": "rindo"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.2,
+     "z": 0.0,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ],
+   "selo": "NO DIA SEGUINTE"
+  },
+  {
+   "texto": "Que feijoada horrorosa, hein? Tô enjoada até agora!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Dona Pêssego... a senhora gosta de vídeo de receita?",
+   "cenario": "sala",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.3,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "celular",
+     "expr": "determinada"
+    },
+    {
+     "id": "sogra",
+     "x": -1.2,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "limao",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Eu? Por quê?",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Porque a senhora é a estrela do meu vídeo.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "limao",
+     "x": -0.8,
+     "z": 0.2,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "convencida"
+    },
+    {
+     "id": "sogra",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "E todo mundo viu. O sal. O açúcar. A pimenta.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -1.1,
+     "z": 0.0,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.1,
+     "z": 0.0,
+     "vira": 0.0,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uva",
+     "x": 1.2,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "Mãe?! Foi a senhora que estragou o meu aniversário?",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Filho... foi só uma brincadeirinha!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Mãe! Você me fez passar vergonha também!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "Eu fiquei com a língua ardendo por sua causa, Pêssego!",
+   "cenario": "sala",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "coco"
+  },
+  {
+   "texto": "Limão, me perdoa. Eu devia ter acreditado em você.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.8,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "triste"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Pela primeira vez, a família inteira estava do lado dela.",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "E o vídeo? Ela postou no canal. Cem mil pessoas assistiram!",
+   "cenario": "cozinha",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "selo": "100 MIL VIEWS",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "Agora o bairro inteiro sabe do feijão!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Os comentários diziam a mesma coisa: coitada da nora!",
+   "cenario": "cozinha",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Mas a maior surpresa ainda estava por vir...",
+   "cenario": "rua",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 2.0,
+     "z": 0.3,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "neutra",
+     "x_fim": 0.6,
+     "anda_ini": 0.3,
+     "anda_dur": 2.2
+    }
+   ],
+   "selo": "À TARDE"
+  },
+  {
+   "texto": "Boa tarde. Eu procuro a Dona Pêssego.",
+   "cenario": "rua",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0.3,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "neutra"
+    },
+    {
+     "id": "abacaxi",
+     "x": -1.2,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "melancia"
+  },
+  {
+   "texto": "É a minha mãe. Quem é o senhor?",
+   "cenario": "rua",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "A casa dela não está em reforma, rapaz.",
+   "cenario": "rua",
+   "cam": "close:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "melancia"
+  },
+  {
+   "texto": "Como assim, não está em reforma?!",
+   "cenario": "rua",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Aquela casa... agora é minha.",
+   "cenario": "rua",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "melancia",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "melancia:dir"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "A sogra saiu na porta... e ficou sem cor.",
+   "cenario": "rua",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0.1,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Melancia?! Você não devia ter vindo aqui!",
+   "cenario": "rua",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0.1,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Quem é esse homem? E o que a sogra está escondendo? Amanhã tem o episódio dois.",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.2,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "melancia",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "CONTINUA...",
+   "selo_cor": "#7b2d8b"
+  },
+  {
+   "texto": "Você perdoaria essa sogra? Comenta morango se quer o episódio dois!",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "determinada"
+    }
+   ],
+   "legenda": "Você perdoaria essa sogra? Comenta 🍓 se quer o EP. 2!"
+  }
+ ]
+}

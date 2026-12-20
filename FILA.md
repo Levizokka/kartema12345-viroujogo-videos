@@ -112,11 +112,16 @@ Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postad
 Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.
 Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_organic_create_video_post), Instagram (vira Reel longo, até 15 min) e TikTok pelo Buffer se aceitar (até 10 min).
 ### Longos - Próximos
-(nenhum)
+1. virou_o_jogo_longo_sogra_ep1.mp4 (série "A Sogra Pêssego", Ep. 1 "A sogra se mudou", 3D frutas, 3:50 = 230 s)
+   - Título YT: A SOGRA SE MUDOU PRA CASA DA NORA... e sabotou o almoço de aniversário 😱 | A Sogra Pêssego - Ep. 1
+   - Legenda: "Essa comida tá horrível!" 😱 A sogra se mudou pra casa da nora, trocou o sal pelo açúcar no aniversário do filho... mas esqueceu de um celular gravando em cima da pia 📱🍋 E no final, um homem de terno aparece dizendo que a casa dela não está em reforma... Você perdoaria essa sogra? 👇 Segue pra não perder o próximo episódio 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
 ### Longos - Postados
 (nenhum)
 ### Longos - Séries em andamento
-(nenhuma)
+- SÉRIE "A Sogra Pêssego" (json base: gerador3d/historias/longo_sogra_ep1.json; copie o bloco "elenco" inteiro para manter roupas/vozes)
+  - Elenco: Dona Pêssego (sogra, vestido roxo, óculos, pf_dora 0.93), Limão (nora, vestido amarelo + avental, laço verde, pf_dora 1.08), Abacaxi (marido, camisa azul + gravata, pm_alex 1.0), Uva (cunhada, filha favorita, vestido rosa, pf_dora 1.12), Tio Coco (bigode, camisa laranja, pm_santa 1.05), Seu Melancia (homem de terno, óculos, bigode, pm_santa 0.9). Narrador pf_dora 1.0.
+  - Ep. 1 (feito 20/12, 230 s): a sogra chega com 5 malas dizendo que a casa está em reforma; toma a cozinha, some com a foto do casamento, a Uva a apoia; no aniversário do Abacaxi ela troca sal por açúcar e põe pimenta na feijoada da Limão; Limão é humilhada, mas o celular que gravava a receita na pia flagrou tudo; ela mostra o vídeo no café da manhã, a família fica do lado dela, vídeo dá 100 mil views. Gancho: Seu Melancia aparece: "A casa dela não está em reforma... aquela casa agora é minha." Sogra: "Melancia?! Você não devia ter vindo aqui!"
+  - Plano Ep. 2: abrir com "Antes..." (10-15 s: malas, feijoada sabotada, vídeo, Melancia na porta). Revelar que Melancia é o ex-noivo da sogra de 30 anos atrás; ela perdeu a casa porque apostou tudo numa loja de doces falsa/empréstimo e tem vergonha; ela ainda tenta sabotar a Limão (ex.: esconde a carta). Virada: Limão descobre que pode ajudar (receitas do canal viram negócio) e Melancia propõe um acordo. Gancho p/ Ep. 3: Melancia revela que a Uva sabia de tudo. Série prevista: 3-4 episódios.
 
 ## Reserva (2D antigo - postar só se não houver vídeo 3D pronto)
 1. virou_o_jogo_videogame.mp4
