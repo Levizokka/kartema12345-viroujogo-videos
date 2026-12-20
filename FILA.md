@@ -9,6 +9,7 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 - 2026-12-19 17:51 virou_o_jogo_heranca_horta.mp4 (3D frutas, herança/horta, 71 s) | IG 18102511616669021 | FB 1465540023315570_122103024411585538 (vídeo 1899218514541047) | TT 7721120791886187828 (Buffer 6b26ee7ccdca2b4c2a3a2b9f) | YT 25xa1EE6hYY via Metricool 19/12 20:47 (https://www.youtube.com/shorts/25xa1EE6hYY)
 - 2026-12-19 19:53 virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s) | IG 17924478447536944 | FB 1465540023315570_122103104403585538 (vídeo 2761568164262924) | TT 7721152107570547988 (Buffer 6b270af58853afb10bf090a9, sent 19:55) | YT Mh25KVw_BD8 via Metricool 19/12 20:55 
 - 2026-12-19 22:52 virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s) | IG 18070755506626021 | FB 1465540023315570_122103206979585538 (vídeo 2573272853148874) | TT 7721198441338113298 (Buffer 6b273519ba690c34a1126688) | YT wfFtH3npiU0 via Zapier 19/12 22:53 (https://www.youtube.com/shorts/wfFtH3npiU0)
+- 2026-12-20 07:52 virou_o_jogo_natal_presente.mp4 (3D frutas, Natal/cunhada/presente repassado, 82 s) | IG 18157624066557670 | FB 1465540023315570_122103612057585538 (vídeo 2257851071476675) | TT Buffer 6b27b3a1425e7504c49b8b77 (sending às 07:55; confirmar id na próxima) | YT ixN--o-yPYs via Windsor 07:54 (https://www.youtube.com/shorts/ixN--o-yPYs)
 
 ## Pendentes YouTube
 ROTA YOUTUBE (pedido do Levi 19/12: 5 serviços de 1/dia cada = 5 YouTube/dia). A cada postagem, use o PRIMEIRO serviço que ainda não postou no YouTube hoje, nesta ordem: 1) Buffer, 2) Windsor, 3) Metricool, 4) Zapier, 5) Make. Se um conector (Metricool/Zapier/Make) ainda não estiver conectado nesta sessão (procure com ToolSearch), pule e avise o Levi uma vez por dia. Make grátis = 512 MB/mês: mande para o Make uma cópia comprimida (ffmpeg -b:v 1400k, ~15 MB). Anote em cada vídeo postado qual serviço foi usado.
@@ -18,10 +19,22 @@ MAKE: PRONTO (19/12 21:22). Cenário on-demand 7521188 "Virou o Jogo - enviar Sh
 ZAPIER: FUNCIONANDO (testado com envio real 19/12 22:53, YT wfFtH3npiU0). YouTube autorizado (connection 02a02b31-3ebe-8b0d-821c-ae94799c6ce1, padrão; canal viroujogo.historias conferido). Use execute_zapier_write_action(selected_api YouTubeV4CLIAPI, action upload_video, tool_name youtube_upload_video, params {title, description, video: link raw do mp4, privacy_status public, made_for_kids false, category_id "24", tags}). Funcionou de primeira.
 ATENÇÃO 19/12 17:51: o Buffer TAMBÉM limita YouTube a 1 post por dia ("maximum number of posts YouTube allows in a day (1)"). Então hoje o máximo é 2 YouTube/dia (1 Buffer + 1 Windsor). Em cada execução, tente Buffer e depois Windsor para o mais antigo pendente; se os dois derem limite, deixe aqui. Levi avisado (verificar canal em youtube.com/verify ou plano pago).
 Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Canal YouTube conectado no Buffer em 19/12 (id 6b26bfcbb77058c040275b53): YouTube agora vai SEMPRE pelo Buffer, use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
-Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_gerente), Zapier (chefe). 20/12 todos livres de novo: começar pelo Buffer.
+Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_gerente), Zapier (chefe).
+Uso YouTube 20/12: Windsor (natal_presente 07:54). Buffer deu "daily posting limit" às 07:53: o limite do Buffer é JANELA DE 24 h (último YT dele foi 19/12 14:34), então o Buffer só libera YouTube depois das ~14:35 de 20/12. Próximas: 12:50 -> Metricool (ou Zapier); 17:50 -> Buffer; 19:50 -> Zapier/Metricool; 22:50 -> Make. O longo (16:10) usa Zapier primeiro: se o longo usar o Zapier, os Shorts usam Metricool, Buffer e Make. Manter ≥1 h entre uploads no YouTube.
 (nenhum)
 
 ## O que o público gosta
+### Métricas 20/12 07:55 (acumulado; YT API via Zapier, IG/FB/TT Windsor cache)
+| # | Vídeo | YT views/curt. | IG views/curt./tempo médio | FB alcance | TT views/curt. | Total |
+|---|---|---|---|---|---|---|
+| 1 | morango_sogra (33 s) | 1513 / 20 | 1360 / 32 / 12,6 s | 258 | 0 | 3131 |
+| 2 | uva_garconete (66 s) | 1146 / 25 | 139 / 4 / 18,2 s | 195 | 107 / 7 | 1587 |
+| 3 | heranca_horta (71 s) | 1033 / 15 | 212 / 3 / 17,7 s | 196 | 72 / 0 | 1513 |
+| 4 | marmita (2D, 40 s) | 984 / 26 | 220 / 4 / 27,4 s | 203 | 5 / 1 | 1412 |
+| 5 | chefe_estagiario (82 s) | 610 / 13 | 130 / 2 / 5,4 s | 213 | 30 / 1 | 983 |
+| 6 | sogra_gerente (71 s) | 2 / 0 | 231 / 2 / 18,3 s | 200 | 67 / 3 | 500 |
+Totais: YT 5288 views (canal 8 inscritos), IG 2292 views (3 seguidores), FB 1267 de alcance (1 seguidor; Windsor dá post_video_views 0, usar alcance), TT 281 views (0-1 seguidor). Comentários: 1 (YT morango). Compartilhamentos 0, salvamentos 0 (TT 1 favorito no uva).
+Leitura: sem mudança nas conclusões de 20/12 05:55. Sogra/família lidera; YT é o motor; abertura com narração (chefe) é a pior no IG.
 ### ANÁLISE 20/12 05:55 (YT API via Zapier; TT e IG pela Windsor, por vídeo)
 | Vídeo | YT views/curt. | IG views / pulou nos 3 s / tempo médio | TT views / tempo médio / até o fim |
 |---|---|---|---|
@@ -84,14 +97,12 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 | 19/12 12:52 | uva_garconete | 637 (YT postado 14:34; 3 h) | 134 (5 h) | 196 (5 h) | ? |
 | 19/12 17:51 | heranca_horta | agendado 20/12 06:30 | 118 (2 h) | ? | ? |
 | 19/12 19:53 | sogra_gerente | Metricool 20:55 | 191 (2 h) | ? | 59 (2 h) |
-| 19/12 22:52 | chefe_estagiario | Zapier 22:53 | recém | recém | recém |
+| 19/12 22:52 | chefe_estagiario | 610 (Zapier 22:53; 9 h) | 130 | 213 (alcance) | 30 |
+| 20/12 07:52 | natal_presente | Windsor 07:54 | recém | recém | recém |
+Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-1. virou_o_jogo_natal_presente.mp4 (3D frutas, Natal/cunhada/presente repassado, 82 s)
-   - Título YT: A cunhada riu do presente da nora no Natal... mas o perfume dela era repassado 😱🎄 #shorts
-   - Duração: 82 s
-   - Legenda: "Presente embrulhado em jornal? Que vergonha!" 😱 A cunhada riu da Pera na ceia de Natal... mas dentro do caderno tinha um segredo, e dentro do perfume dela, um cartão 🎄🍐 Você preferia o perfume caro ou o caderno da vovó? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #natal #cunhada
-2. virou_o_jogo_sogra_pudim.mp4 (3D frutas, sogra Pêssego x nora Limão, sabotagem/pudim, 88 s)
+1. virou_o_jogo_sogra_pudim.mp4 (3D frutas, sogra Pêssego x nora Limão, sabotagem/pudim, 88 s)
    - Título YT: A sogra salgou a comida da nora... mas o pudim dela tinha um segredo 😱🍮 #shorts
    - Duração: 88 s
    - Legenda: "Você não sabe nem fazer arroz!" 😱 A Dona Pêssego sabotou a comida da Limão na festa... mas o pudim "feito por ela" veio de onde? 🍮🍋 Você perdoava a sogra ou expulsava da festa? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
