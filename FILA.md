@@ -77,6 +77,17 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
    - Duração: 82 s
    - Legenda: "Presente embrulhado em jornal? Que vergonha!" 😱 A cunhada riu da Pera na ceia de Natal... mas dentro do caderno tinha um segredo, e dentro do perfume dela, um cartão 🎄🍐 Você preferia o perfume caro ou o caderno da vovó? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #natal #cunhada
 
+## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
+Feitos pela tarefa "Virou o Jogo - longo produção" (11:10) e postados pela "Virou o Jogo - longo postagem" (21:10). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
+Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.
+Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_organic_create_video_post), Instagram (vira Reel longo, até 15 min) e TikTok pelo Buffer se aceitar (até 10 min).
+### Longos - Próximos
+(nenhum)
+### Longos - Postados
+(nenhum)
+### Longos - Séries em andamento
+(nenhuma)
+
 ## Reserva (2D antigo - postar só se não houver vídeo 3D pronto)
 1. virou_o_jogo_videogame.mp4
    - Título YT: A mãe jogou o videogame no lixo... hoje ele paga a conta de luz 🎮 #shorts
