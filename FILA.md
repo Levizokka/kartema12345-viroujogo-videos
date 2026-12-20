@@ -22,6 +22,21 @@ Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_ge
 (nenhum)
 
 ## O que o público gosta
+### ANÁLISE 20/12 05:55 (YT API via Zapier; TT e IG pela Windsor, por vídeo)
+| Vídeo | YT views/curt. | IG views / pulou nos 3 s / tempo médio | TT views / tempo médio / até o fim |
+|---|---|---|---|
+| morango_sogra (33 s) | 1509 / 20 | 1358 / 28% / 12,6 s | 0 (curto, TT não entrega) |
+| uva_garconete (66 s) | 1147 / 25 | 138 / 32% / 18,2 s | 107 / 6,5 s / 2,1% |
+| heranca_horta (71 s) | 1031 / 15 | 170 / 47% / 16,6 s | 71 / 8,3 s / 3,1% |
+| marmita (2D, 40 s) | 979 / 17 | 220 / 35% / 27,4 s | 5 |
+| chefe_estagiario (82 s) | 558 / 12 (em 7 h) | 130 / 61% / 5,4 s | 26 / 8,6 s / 0% |
+| sogra_gerente (71 s) | 2 (!) | 212 / 46% / 14,7 s | 66 / 6,1 s / 2,2% |
+CONCLUSÕES 20/12:
+1. YouTube é o motor: todo vídeo 3D passa de 1000 views no YT em ~1 dia. sogra_gerente está com só 2 views no YT (postado pelo Metricool): conferir se o vídeo saiu como Short público; se estiver travado, repostar pelo Zapier/Buffer.
+2. chefe_estagiario abriu com NARRAÇÃO em plano geral (fora da regra) e teve o pior "pulou nos 3 s" do IG (61%) e o menor tempo médio (5,4 s). Prova de que a regra do gancho vale: cena 1 = FALA de briga em close, nunca narração.
+3. Sogra/família continua sendo o tema mais forte (morango_sogra lidera YT e IG). Trabalho/chefe foi o mais fraco. Manter ~70% sogra/nora/cunhada com os personagens fixos Dona Pêssego (sogra) e Limão (nora).
+4. TikTok: 26-107 views, tempo médio 6-8 s, 0-3% até o fim. Melhorou um pouco em relação a 19/12 (3,5-5 s), mas ainda perde quase todos antes de 10 s. Precisa de mais uma revelação/mistério logo aos 5-8 s ("o que ninguém sabia...") para segurar.
+5. Comentários = 0 em tudo, compartilhamentos = 0. Continuar com pergunta "você perdoava ou expulsava?" e "Comenta 🍓" no fim; testar o botão final "COMENTA 🍓 PRA PARTE 2!" (sogra_pudim, 20/12).
 ### ANÁLISE 19/12 21:30 (pedido do Levi: aprofundar no que sai mais e melhorar o TikTok)
 Números reais (YT pela API via Zapier; TT pela Windsor, por vídeo):
 | Vídeo | YT views/curtidas | TT views | TT tempo médio | TT viu até o fim |
@@ -76,6 +91,10 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
    - Título YT: A cunhada riu do presente da nora no Natal... mas o perfume dela era repassado 😱🎄 #shorts
    - Duração: 82 s
    - Legenda: "Presente embrulhado em jornal? Que vergonha!" 😱 A cunhada riu da Pera na ceia de Natal... mas dentro do caderno tinha um segredo, e dentro do perfume dela, um cartão 🎄🍐 Você preferia o perfume caro ou o caderno da vovó? 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #natal #cunhada
+2. virou_o_jogo_sogra_pudim.mp4 (3D frutas, sogra Pêssego x nora Limão, sabotagem/pudim, 88 s)
+   - Título YT: A sogra salgou a comida da nora... mas o pudim dela tinha um segredo 😱🍮 #shorts
+   - Duração: 88 s
+   - Legenda: "Você não sabe nem fazer arroz!" 😱 A Dona Pêssego sabotou a comida da Limão na festa... mas o pudim "feito por ela" veio de onde? 🍮🍋 Você perdoava a sogra ou expulsava da festa? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.

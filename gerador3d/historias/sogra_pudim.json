@@ -1,0 +1,671 @@
+{
+ "titulo_topo": "A SOGRA SABOTOU A COMIDA DA NORA 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 🍓 PRA PARTE 2!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.07
+ },
+ "cenarios": {
+  "loja": {
+   "placa": "DOCES DA LIMÃO"
+  },
+  "fachada": {
+   "placa": "DOCES DA LIMÃO"
+  },
+  "sala": {
+   "parede": "#f9e3c8"
+  }
+ },
+ "elenco": {
+  "sogra": {
+   "nome": "Dona Pêssego",
+   "fruta": "pessego",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2d8b",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#3a1a40",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.93
+  },
+  "sogra_av": {
+   "nome": "Dona Pêssego",
+   "fruta": "pessego",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2d8b",
+   "avental": true,
+   "avental_cor": "#ffd6e8",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#3a1a40",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.95
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#2e9e5b",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#f2c84b",
+   "batom": true,
+   "sapato": "#8a5a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#3b6fb6",
+   "calca_cor": "#2b2b2b",
+   "gravata": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "calca",
+   "roupa_cor": "#ff8c1a",
+   "calca_cor": "#2a4a8a",
+   "manga_curta": true,
+   "chapeu": "bone",
+   "chapeu_cor": "#1e6fd9",
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.1
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Que comida horrível! Você não sabe nem fazer arroz!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "sogra",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "No aniversário do Abacaxi, a sogra humilhou a nora na frente da família inteira.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.1,
+     "z": 0,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "limao",
+     "x": 0.1,
+     "z": 0.2,
+     "vira": -0.2,
+     "pose": "parada",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.2,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "Mas dona Pêssego... eu provei. Estava normal!",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "limao",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "O que ninguém sabia... é que naquela manhã, a sogra entrou escondida na cozinha.",
+   "cenario": "cozinha",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "HOJE CEDO",
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Um pouquinho de sal aqui... e ninguém vai querer comer!",
+   "cenario": "cozinha",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "misturar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "sogra",
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Hoje meu filho vai ver que casou com a mulher errada.",
+   "cenario": "cozinha",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Ainda bem que eu trouxe o meu pudim famoso. Feito por mim!",
+   "cenario": "sala",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.45,
+     "z": 0.1,
+     "vira": 0.35,
+     "pose": "oferecer",
+     "expr": "convencida"
+    },
+    {
+     "id": "limao",
+     "x": 1.0,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "sogra",
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe, esse pudim é o melhor do mundo!",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.2,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "comer",
+     "expr": "feliz"
+    },
+    {
+     "id": "sogra",
+     "x": -1.0,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Mas a Limão olhou aquele pudim... e reconheceu na hora.",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "Dona Pêssego... onde a senhora comprou esse pudim?",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    },
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Comprou?! Eu fiz com essas mãos! Tá me chamando de mentirosa?",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "sogra",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Até que o sobrinho Morango foi jogar o lixo... e achou uma coisa.",
+   "cenario": "cozinha",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "surpresa"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "morango:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Tia! A caixa do pudim tá aqui! Doces da Limão!",
+   "cenario": "cozinha",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango",
+   "selo": "DOCES DA LIMÃO",
+   "selo_cor": "#2e9e5b",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "A sogra tinha comprado o pudim... na loja da própria nora, sem saber!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Esse pudim é receita minha. Eu vendo cem por dia.",
+   "cenario": "sala",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.3,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "sogra",
+     "x": -0.95,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "limao",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe... e o arroz salgado? Foi a senhora também?",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.2,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    },
+    {
+     "id": "sogra",
+     "x": -0.95,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Eu vi a vó mexendo no sal hoje cedo!",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Eu... eu só queria ser a melhor cozinheira da família...",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Todo mundo esperou a Limão expulsar a sogra da festa. Mas ela fez outra coisa.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.1,
+     "z": 0,
+     "vira": 0.5,
+     "pose": "chorar",
+     "expr": "triste"
+    },
+    {
+     "id": "limao",
+     "x": 0.1,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "pensar",
+     "expr": "determinada"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.2,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "Então vem trabalhar comigo. Na minha loja, a senhora aprende de verdade.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Um mês depois, a sogra vendia pudim de avental... na loja da nora.",
+   "cenario": "loja",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra_av",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "1 MÊS DEPOIS",
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "sogra_av:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Esse pudim? Receita da minha nora! A melhor do mundo!",
+   "cenario": "loja",
+   "cam": "close:sogra_av",
+   "atores": [
+    {
+     "id": "sogra_av",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "sogra_av",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    },
+    {
+     "tipo": "coracoes",
+     "ator": "sogra_av"
+    }
+   ]
+  },
+  {
+   "texto": "E você? Perdoava a sogra ou expulsava da festa? Comenta aí se quer a parte 2!",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra_av",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ]
+  }
+ ]
+}
