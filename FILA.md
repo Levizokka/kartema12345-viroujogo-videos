@@ -21,7 +21,7 @@ ZAPIER: FUNCIONANDO (testado com envio real 19/12 22:53, YT wfFtH3npiU0). YouTub
 ATENÇÃO 19/12 17:51: o Buffer TAMBÉM limita YouTube a 1 post por dia ("maximum number of posts YouTube allows in a day (1)"). Então hoje o máximo é 2 YouTube/dia (1 Buffer + 1 Windsor). Em cada execução, tente Buffer e depois Windsor para o mais antigo pendente; se os dois derem limite, deixe aqui. Levi avisado (verificar canal em youtube.com/verify ou plano pago).
 Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Canal YouTube conectado no Buffer em 19/12 (id 6b26bfcbb77058c040275b53): YouTube agora vai SEMPRE pelo Buffer, use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
 Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_gerente), Zapier (chefe).
-Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56). Faltam hoje: Buffer (livre após ~14:35), Zapier, Make (o longo 16:10 pega o Zapier primeiro). Buffer deu "daily posting limit" às 07:53: o limite do Buffer é JANELA DE 24 h (último YT dele foi 19/12 14:34), então o Buffer só libera YouTube depois das ~14:35 de 20/12. Próximas: 12:50 -> Metricool (ou Zapier); 17:50 -> Buffer; 19:50 -> Zapier/Metricool; 22:50 -> Make. O longo (16:10) usa Zapier primeiro: se o longo usar o Zapier, os Shorts usam Metricool, Buffer e Make. Manter ≥1 h entre uploads no YouTube.
+Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56), Zapier (LONGO sogra_ep1 16:14). Faltam hoje: Buffer (livre após ~14:35), Zapier, Make (o longo 16:10 pega o Zapier primeiro). Buffer deu "daily posting limit" às 07:53: o limite do Buffer é JANELA DE 24 h (último YT dele foi 19/12 14:34), então o Buffer só libera YouTube depois das ~14:35 de 20/12. Próximas: 12:50 -> Metricool (ou Zapier); 17:50 -> Buffer; 19:50 -> Zapier/Metricool; 22:50 -> Make. O longo (16:10) usa Zapier primeiro: se o longo usar o Zapier, os Shorts usam Metricool, Buffer e Make. Manter ≥1 h entre uploads no YouTube.
 (nenhum)
 
 ## O que o público gosta
@@ -116,11 +116,11 @@ Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postad
 Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.
 Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_organic_create_video_post), Instagram (vira Reel longo, até 15 min) e TikTok pelo Buffer se aceitar (até 10 min).
 ### Longos - Próximos
-1. virou_o_jogo_longo_sogra_ep1.mp4 (série "A Sogra Pêssego", Ep. 1 "A sogra se mudou", 3D frutas, 3:50 = 230 s)
-   - Título YT: A SOGRA SE MUDOU PRA CASA DA NORA... e sabotou o almoço de aniversário 😱 | A Sogra Pêssego - Ep. 1
-   - Legenda: "Essa comida tá horrível!" 😱 A sogra se mudou pra casa da nora, trocou o sal pelo açúcar no aniversário do filho... mas esqueceu de um celular gravando em cima da pia 📱🍋 E no final, um homem de terno aparece dizendo que a casa dela não está em reforma... Você perdoaria essa sogra? 👇 Segue pra não perder o próximo episódio 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
+(vazio: a produção das 6:10 coloca o próximo)
 ### Longos - Postados
-(nenhum)
+- 2026-12-20 16:14 virou_o_jogo_longo_sogra_ep1.mp4 (série "A Sogra Pêssego", Ep. 1 "A sogra se mudou", 230 s = 3:50) | IG 18122579159080169 (Reel) | FB vídeo 1878052583506667 (post 1465540023315570_122104111671585538) | YT 65Rdu1O3cHU via Zapier 16:14 (https://www.youtube.com/watch?v=65Rdu1O3cHU, vídeo normal, cat. 24) | TT Buffer 6b282942544619e160308bc9 (sent 16:16) TT 7721466903817997569 — TikTok ACEITA longo de 3:50
+### Longos - Métricas
+(primeira coleta na próxima execução, 21/12 16:10)
 ### Longos - Séries em andamento
 - SÉRIE "A Sogra Pêssego" (json base: gerador3d/historias/longo_sogra_ep1.json; copie o bloco "elenco" inteiro para manter roupas/vozes)
   - Elenco: Dona Pêssego (sogra, vestido roxo, óculos, pf_dora 0.93), Limão (nora, vestido amarelo + avental, laço verde, pf_dora 1.08), Abacaxi (marido, camisa azul + gravata, pm_alex 1.0), Uva (cunhada, filha favorita, vestido rosa, pf_dora 1.12), Tio Coco (bigode, camisa laranja, pm_santa 1.05), Seu Melancia (homem de terno, óculos, bigode, pm_santa 0.9). Narrador pf_dora 1.0.
