@@ -20,6 +20,22 @@ Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífi
 (nenhum)
 
 ## O que o público gosta
+### ANÁLISE 19/12 21:30 (pedido do Levi: aprofundar no que sai mais e melhorar o TikTok)
+Números reais (YT pela API via Zapier; TT pela Windsor, por vídeo):
+| Vídeo | YT views/curtidas | TT views | TT tempo médio | TT viu até o fim |
+|---|---|---|---|---|
+| morango_sogra (33 s) | 1405 / 20 (1 coment.) | 0 | - | - |
+| marmita (2D, 40 s) | 970 / 13 | 5 | 6,1 s | 0% |
+| uva_garconete (66 s) | 655 / 26 | 102 | 5,0 s | 1,5% |
+| heranca_horta (71 s) | recém | 51 | 3,5 s | 1,9% |
+| sogra_gerente (71 s) | recém | 29 | 17,2 s | 11% |
+CONCLUSÕES:
+1. O tema que mais vende é SOGRA x NORA (morango_sogra é o 1º no YT e IG; sogra_gerente tem de longe a melhor retenção no TikTok). Fazer ~50% dos vídeos com sogra/família (sogra, cunhada, irmã invejosa, madrasta), com personagens fixos que voltam (série "A Sogra Pêssego", "Limão a nora") para criar fã e "parte 2".
+2. TikTok: as pessoas saem nos 3-5 PRIMEIROS SEGUNDOS (tempo médio 3,5-5 s em heranca e uva). O sogra_gerente segurou mais porque já abre com briga. REGRA NOVA DO GANCHO: a cena 1 NÃO pode ser narração calma. Ela tem que ser uma FALA de conflito, em close, com o vilão gritando/humilhando (ex.: "Você vende salgado no ônibus!"), com tremer:true e efeito (raiva/exclamacao), no máximo 3 s. A narração explicativa vem depois.
+3. titulo_topo agora é uma faixa vermelha GRANDE (engine.js 19/12). Escreva frase curta, polêmica, com número ou pergunta (ex.: "ELA FOI HUMILHADA NO CASAMENTO 😱", "A SOGRA NÃO SABIA QUEM ELA ERA").
+4. Cortes mais rápidos: falas curtas (máx. ~12 palavras por cena), 18-22 cenas de 3-4 s em vez de 15 cenas longas. Uma reviravolta ou revelação a cada ~15 s ("mas ninguém sabia que...", "até que...").
+5. Final com pergunta que divide opinião + gancho de série ("Comenta 🍓 se quer a parte 2!"). Comentário = 0 em tudo até agora.
+6. YouTube e Instagram vão bem com o formato atual; continuar >61 s pelo TikTok.
 Atualizado 19/12 19:55 (YT do Windsor veio vazio do cache; IG heranca 118 views em 2 h, tempo médio 14,8 s/71 s = 21%; IG seguidores 3) (ainda <24 h para quase tudo; não tirar conclusão forte)
 | # | Vídeo | YT views | IG views/alcance | FB views | TT views | Curtidas (YT/IG) |
 |---|---|---|---|---|---|---|

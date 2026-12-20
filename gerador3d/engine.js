@@ -556,9 +556,19 @@ function badge(txt, t, y = 300, bg = '#ff3b6b', fg = '#ffffff') {
   ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 4); ctx.restore(); ctx.textAlign = 'left';
 }
 function titleTop(txt, t) {
-  if (!txt) return; ctx.save(); ctx.globalAlpha = Math.min(1, t / 0.3);
-  ctx.font = '900 54px "Arial Black", Arial'; ctx.textAlign = 'center'; ctx.lineJoin = 'round'; ctx.lineWidth = 12; ctx.strokeStyle = '#111';
-  ctx.strokeText(txt, W / 2, 190); ctx.fillStyle = '#ffffff'; ctx.fillText(txt, W / 2, 190); ctx.restore(); ctx.textAlign = 'left';
+  if (!txt) return; ctx.save();
+  const k = Math.min(1, t / 0.25), pulse = 1 + 0.04 * Math.sin(t * 6);
+  ctx.globalAlpha = k; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
+  const fs = 86; ctx.font = `900 ${fs}px "Arial Black", Arial`;
+  const words = String(txt).split(' '), lines = []; let cur = '';
+  for (const w of words) { const tt = cur ? cur + ' ' + w : w; if (ctx.measureText(tt).width > W - 140 && cur) { lines.push(cur); cur = w; } else cur = tt; }
+  if (cur) lines.push(cur);
+  const lh = fs * 1.12, top = 120, boxH = lines.length * lh + 50;
+  ctx.translate(W / 2, top + boxH / 2); ctx.scale(pulse * k + (1 - k) * 0.6, pulse * k + (1 - k) * 0.6); ctx.translate(-W / 2, -(top + boxH / 2));
+  ctx.fillStyle = '#e8213f'; roundRect(ctx, 50, top, W - 100, boxH, 36); ctx.fill();
+  ctx.lineWidth = 8; ctx.strokeStyle = '#ffffff'; roundRect(ctx, 50, top, W - 100, boxH, 36); ctx.stroke();
+  lines.forEach((ln, j) => { const y = top + 25 + lh * (j + 0.8); ctx.lineWidth = 12; ctx.strokeStyle = '#111'; ctx.strokeText(ln, W / 2, y); ctx.fillStyle = '#ffe14d'; ctx.fillText(ln, W / 2, y); });
+  ctx.restore(); ctx.textAlign = 'left';
 }
 function endcard(t, canal) {
   const k = Math.min(1, t / 0.4); ctx.fillStyle = `rgba(20,10,30,${0.55 * k})`; ctx.fillRect(0, 0, W, H);
