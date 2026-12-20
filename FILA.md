@@ -11,6 +11,7 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 - 2026-12-19 22:52 virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s) | IG 18070755506626021 | FB 1465540023315570_122103206979585538 (vídeo 2573272853148874) | TT 7721198441338113298 (Buffer 6b273519ba690c34a1126688) | YT wfFtH3npiU0 via Zapier 19/12 22:53 (https://www.youtube.com/shorts/wfFtH3npiU0)
 - 2026-12-20 07:52 virou_o_jogo_natal_presente.mp4 (3D frutas, Natal/cunhada/presente repassado, 82 s) | IG 18157624066557670 | FB 1465540023315570_122103612057585538 (vídeo 2257851071476675) | TT 7721337587012521268 (Buffer 6b27b3a1425e7504c49b8b77, sent 07:55) | YT ixN--o-yPYs via Windsor 07:54 (https://www.youtube.com/shorts/ixN--o-yPYs)
 - 2026-12-20 12:52 virou_o_jogo_sogra_pudim.mp4 (3D frutas, sogra Pêssego x nora Limão, sabotagem/pudim, 88 s) | IG 18166929496436058 | FB 1465540023315570_122103918915585538 (vídeo 2285109672035636) | TT 7721414936353574151 (Buffer 6b27f9fa544619e1601bf09c, sent 12:55) | YT llSSucDWZKQ via Metricool 12:56 (https://www.youtube.com/shorts/llSSucDWZKQ)
+- 2026-12-20 17:52 virou_o_jogo_sogra_madrugada.mp4 (3D frutas, sogra Pêssego x nora Limão, segue a nora de madrugada/padaria, 87 s) | IG 18139234040506043 | FB 1465540023315570_122104195389585538 (vídeo 1831720221452619) | TT Buffer 6b28401c1ade8fa540c1e15c (sending 17:54; confirmar id na próxima) | YT iiBQqNv5AIQ via Buffer 17:52 (https://www.youtube.com/shorts/iiBQqNv5AIQ)
 
 ## Pendentes YouTube
 ROTA YOUTUBE (pedido do Levi 19/12: 5 serviços de 1/dia cada = 5 YouTube/dia). A cada postagem, use o PRIMEIRO serviço que ainda não postou no YouTube hoje, nesta ordem: 1) Buffer, 2) Windsor, 3) Metricool, 4) Zapier, 5) Make. Se um conector (Metricool/Zapier/Make) ainda não estiver conectado nesta sessão (procure com ToolSearch), pule e avise o Levi uma vez por dia. Make grátis = 512 MB/mês: mande para o Make uma cópia comprimida (ffmpeg -b:v 1400k, ~15 MB). Anote em cada vídeo postado qual serviço foi usado.
@@ -21,10 +22,12 @@ ZAPIER: FUNCIONANDO (testado com envio real 19/12 22:53, YT wfFtH3npiU0). YouTub
 ATENÇÃO 19/12 17:51: o Buffer TAMBÉM limita YouTube a 1 post por dia ("maximum number of posts YouTube allows in a day (1)"). Então hoje o máximo é 2 YouTube/dia (1 Buffer + 1 Windsor). Em cada execução, tente Buffer e depois Windsor para o mais antigo pendente; se os dois derem limite, deixe aqui. Levi avisado (verificar canal em youtube.com/verify ou plano pago).
 Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Canal YouTube conectado no Buffer em 19/12 (id 6b26bfcbb77058c040275b53): YouTube agora vai SEMPRE pelo Buffer, use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
 Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_gerente), Zapier (chefe).
-Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56), Zapier (LONGO sogra_ep1 16:14). Faltam hoje: Buffer (livre após ~14:35), Zapier, Make (o longo 16:10 pega o Zapier primeiro). Buffer deu "daily posting limit" às 07:53: o limite do Buffer é JANELA DE 24 h (último YT dele foi 19/12 14:34), então o Buffer só libera YouTube depois das ~14:35 de 20/12. Próximas: 12:50 -> Metricool (ou Zapier); 17:50 -> Buffer; 19:50 -> Zapier/Metricool; 22:50 -> Make. O longo (16:10) usa Zapier primeiro: se o longo usar o Zapier, os Shorts usam Metricool, Buffer e Make. Manter ≥1 h entre uploads no YouTube.
+Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56), Zapier (LONGO sogra_ep1 16:14), Buffer (sogra_madrugada 17:52). Restam hoje: Make (19:50, primeiro envio real) e Metricool de novo (22:50, se o Make falhar). Buffer: limite é janela de 24 h (próximo YT pelo Buffer só após ~17:53 de 21/12). Manter ≥1 h entre uploads no YouTube.
 (nenhum)
 
 ## O que o público gosta
+### Métricas 20/12 17:55 (YT API via Zapier)
+YT: morango 1534/21, marmita 1305/26, natal_presente 1170/20 (10 h), uva 1146/25, heranca 1055/16, chefe 1027/17, sogra_pudim 817/19 em 5 h (melhor começo do canal: tema sogra Pêssego x Limão confirma), sogra_gerente 3, LONGO sogra_ep1 0 em 1,5 h (pode ser atraso da contagem; conferir 19:50). Total YT Shorts ~9.050.
 ### Métricas 20/12 12:55 (YT API via Zapier)
 YT: morango 1516/21 (1 coment.), marmita 1295/26, uva 1148/25, heranca 1035/15, natal_presente 671/21 em 5 h (bom começo: melhor que o chefe em 9 h), chefe 647/17, sogra_gerente 3. Sem mudança nas conclusões; IG/FB/TT não consultados nesta rodada.
 ### Métricas 20/12 07:55 (acumulado; YT API via Zapier, IG/FB/TT Windsor cache)
@@ -101,16 +104,13 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 | 19/12 17:51 | heranca_horta | agendado 20/12 06:30 | 118 (2 h) | ? | ? |
 | 19/12 19:53 | sogra_gerente | Metricool 20:55 | 191 (2 h) | ? | 59 (2 h) |
 | 19/12 22:52 | chefe_estagiario | 610 (Zapier 22:53; 9 h) | 130 | 213 (alcance) | 30 |
-| 20/12 07:52 | natal_presente | 671 (5 h) | recém | recém | recém |
-| 20/12 12:52 | sogra_pudim | Metricool 12:56 | recém | recém | recém |
+| 20/12 07:52 | natal_presente | 1170 (10 h) | recém | recém | recém |
+| 20/12 12:52 | sogra_pudim | 817 (5 h) | recém | recém | recém |
+| 20/12 17:52 | sogra_madrugada | Buffer 17:52 | recém | recém | recém |
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-1. virou_o_jogo_sogra_madrugada.mp4 (3D frutas, sogra Pêssego x nora Limão, segue a nora de madrugada/padaria/viagem de navio, 87 s)
-   - Título YT: A sogra seguiu a nora de madrugada... e mandou a foto pra família inteira 😱📸 #shorts
-   - Duração: 87 s
-   - Legenda: "Tá traindo meu filho!" 😱 Toda noite a Limão saía escondida... a Dona Pêssego seguiu, tirou foto e mandou no grupo da família 📸 Mas quando todo mundo entrou na padaria do Seu Coco, a verdade era outra 🍞🚢 A nora fez certo? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
-2. virou_o_jogo_sogra_colar.mp4 (3D frutas, sogra Pêssego x nora Limão, colar sumido/câmera da sala/Uva culpada, 83 s)
+1. virou_o_jogo_sogra_colar.mp4 (3D frutas, sogra Pêssego x nora Limão, colar sumido/câmera da sala/Uva culpada, 83 s)
    - Título YT: A sogra chamou a nora de LADRA na frente da família... mas a câmera mostrou outra pessoa 😱📹 #shorts
    - Duração: 83 s
    - Legenda: "Ladra! Você roubou meu colar!" 😱 A Dona Pêssego revirou a bolsa da Limão no almoço de domingo e pôs as malas dela na porta... mas a câmera da sala gravou quem entrou no quarto às 15:02 📹 Você perdoava essa sogra ou ia embora? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #nora
