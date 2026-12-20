@@ -1,0 +1,628 @@
+{
+ "titulo_topo": "A SOGRA CHAMOU A NORA DE LADRA 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 🍓 PRA PARTE 2!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.07
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#efe0f0"
+  },
+  "cozinha": {}
+ },
+ "elenco": {
+  "sogra": {
+   "nome": "Dona Pêssego",
+   "fruta": "pessego",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2d8b",
+   "colar": false,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#3a1a40",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.93
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#f2c84b",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#2e9e5b",
+   "sapato": "#8a5a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#3b6fb6",
+   "calca_cor": "#2b2b2b",
+   "gravata": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#e85d9a",
+   "cilios": true,
+   "batom": true,
+   "colar": false,
+   "sobrancelha": "#3a2030",
+   "sapato": "#5a1a3a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "uva_colar": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#e85d9a",
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "sobrancelha": "#3a2030",
+   "sapato": "#5a1a3a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Ladra! Você roubou meu colar de ouro!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "sogra",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "O colar da Dona Pêssego sumiu... e só uma pessoa sabia onde ele estava.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -1.1,
+     "z": 0,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 0.1,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.2,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "selo": "ALMOÇO DE DOMINGO"
+  },
+  {
+   "texto": "Eu nunca peguei nada da senhora, Dona Pêssego!",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "limao",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Então abre essa bolsa! Agora, na frente de todo mundo!",
+   "cenario": "sala",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.5,
+     "z": 0.1,
+     "vira": 0.35,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 0.6,
+     "z": 0,
+     "vira": -0.4,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "sogra",
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "A sogra virou a bolsa da nora na mesa. Não tinha colar nenhum.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "x": 0,
+     "y": 0.9,
+     "z": 0.3,
+     "escala": 1
+    }
+   ]
+  },
+  {
+   "texto": "Eu sempre disse, mãe. Ela casou com meu irmão por interesse.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "Chega, Uva! A Limão não é ladra!",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Ou ela devolve meu colar até amanhã... ou sai desta casa!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "sogra",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Naquela noite, a Limão não dormiu. Até que ela lembrou de uma coisa...",
+   "cenario": "quarto",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "triste"
+    }
+   ],
+   "selo": "MEIA-NOITE"
+  },
+  {
+   "texto": "A câmera nova da sala! O Abacaxi instalou semana passada!",
+   "cenario": "quarto",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "limao",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "No vídeo, às três da tarde, alguém entrava no quarto da sogra... na ponta dos pés.",
+   "cenario": "quarto",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "selo": "CÂMERA DA SALA - 15:02",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Não acredito... foi ela?!",
+   "cenario": "quarto",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "No café da manhã, a sogra já esperava com as malas da nora na porta.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.9,
+     "z": 0,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "uva",
+     "x": 0.2,
+     "z": -0.3,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "DIA SEGUINTE",
+   "props": [
+    {
+     "tipo": "sacola",
+     "x": 1.0,
+     "y": 0.25,
+     "z": 0.2,
+     "escala": 1.4
+    },
+    {
+     "tipo": "sacola",
+     "x": 1.4,
+     "y": 0.25,
+     "z": 0.1,
+     "escala": 1.4
+    }
+   ]
+  },
+  {
+   "texto": "E aí, ladrazinha? Cadê o meu colar?",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "sogra"
+  },
+  {
+   "texto": "Está com quem pegou. Olha esse vídeo, Dona Pêssego.",
+   "cenario": "sala",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.4,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "oferecer",
+     "expr": "determinada"
+    },
+    {
+     "id": "sogra",
+     "x": -0.7,
+     "z": 0,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "limao",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Na tela, a Uva saía do quarto da mãe... com o colar no pescoço.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uva_colar",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "A VERDADE",
+   "selo_cor": "#c0392b",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe... eu só peguei emprestado pra uma festa!",
+   "cenario": "sala",
+   "cam": "close:uva_colar",
+   "atores": [
+    {
+     "id": "uva_colar",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "uva_colar"
+  },
+  {
+   "texto": "E ainda postou foto na festa usando ele! Olha aqui!",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Minha própria filha... e eu chamei a Limão de ladra.",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Pela primeira vez, a Dona Pêssego pediu desculpas... e levou as malas de volta pro quarto.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "E a Uva? Ficou um mês lavando a louça do almoço de domingo.",
+   "cenario": "cozinha",
+   "cam": "medio:uva_colar",
+   "atores": [
+    {
+     "id": "uva_colar",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "misturar",
+     "expr": "triste"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "uva_colar:dir"
+    }
+   ],
+   "selo": "1 MÊS DE LOUÇA"
+  },
+  {
+   "texto": "E você? Perdoava a sogra ou ia embora de casa? Comenta aí se quer a parte 2!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ]
+  }
+ ]
+}
