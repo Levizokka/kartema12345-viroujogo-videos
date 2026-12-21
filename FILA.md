@@ -207,6 +207,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
+(POSTANDO 21/12 17:5x traicao_dentista_p2: IG 18149624428590039 ok; FB, TT, YT em andamento)
 1. virou_o_jogo_traicao_dentista_p2.mp4 (PARTE 2 do traicao_dentista; produção 21/12 ~15:15)
    - Título YT: Qual nome ele falou com as DUAS na mesa? O final ninguém esperava 😱 (Parte 2) #shorts
    - Duração: 64,7 s
