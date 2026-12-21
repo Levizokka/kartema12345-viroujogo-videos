@@ -211,7 +211,15 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-(vazio: a produção das 17:50 coloca o próximo para as 19:50)
+1. virou_o_jogo_reality_noiva.mp4 (PARTE 1; produção 21/12 17:33)
+   - Título YT: A NOIVA dele entrou no reality... quem sai da casa: 1 ou 2? 😱 (Parte 1) #shorts
+   - Duração: 66,0 s
+   - enredo nº 3 (reality na mansão "Casa das Frutas", com votação do público) + nº 1 (noiva escondida/golpe do prêmio); teste: 1º vídeo de REALITY com o público votando quem sai (1 Abacaxi / 2 Laranja); abertura FLAGRA em dupla na PISCINA (cenário novo, nunca usado como abertura); protagonista Uva (nova, depois da Maçã); "pista escondida" no fim (celular do Abacaxi na cena 2, "quem percebeu? 👀").
+   - Capa: virou_o_jogo_reality_noiva_capa.jpg (Uva roxa em choque, fundo verde-claro da piscina, "A NOIVA DELE ENTROU NO REALITY", tag "PARTE 1"; já está no 1º quadro do mp4)
+   - Legenda: "Você tem NOIVA... e jurou amor pra mim AO VIVO?!" 😱 Na Casa das Frutas, a Uva descobriu que o Abacaxi tinha noiva lá fora... e que os dois armaram tudo pra ganhar o prêmio de R$ 1 milhão 💸 Mas ela gravou tudo 📱 Quem sai da casa? Comenta 1 (Abacaxi) ou 2 (Laranja) 👇 O mais votado sai na parte 2! Quem percebeu o celular do Abacaxi no começo? 👀 Segue pra parte 2 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #reality #traicao
+   - Legenda TikTok: Quem sai da casa: 1 Abacaxi ou 2 Laranja? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Você tem NOIVA... e jurou amor pra mim AO VIVO?!
+   - PARTE 2 (a PRÓXIMA produção faz ANTES de qualquer outra história; json base gerador3d/historias/reality_noiva.json, copie o "elenco"): veja os comentários (1 ou 2) e siga o mais votado; sem comentários, use o 1. Abrir com "NA PARTE 1..." curto (Uva mostrando o celular). Final 1: Abacaxi eliminado; o Coco apresentador revela que o vídeo da Uva passou no telão e a Laranja perdeu o patrocínio; Abacaxi pede pra voltar e a Uva ganha a final sozinha. Final 2: Laranja eliminada, mas na saída revela que o Abacaxi também a enganava (prêmio já prometido a uma 3ª fruta?) → as duas se unem; a Uva escolhe "o público decide" de novo. Fechar com pergunta SIM/NÃO ("Ela devia perdoar o Abacaxi?") e selo "PARTE 2". Cenário de abertura diferente da piscina (sala roxa da eliminação ou fachada).
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.

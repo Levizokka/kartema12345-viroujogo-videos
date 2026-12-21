@@ -1,0 +1,655 @@
+{
+ "titulo_topo": "QUEM SAI DA CASA HOJE? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 PRA PARTE 2!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.1
+ },
+ "cenarios": {
+  "piscina": {},
+  "fachada": {
+   "placa": "CASA DAS FRUTAS"
+  },
+  "quarto": {},
+  "sala": {
+   "parede": "#5a3a8c"
+  }
+ },
+ "capa": {
+  "cena": 4,
+  "t": 0.6,
+  "texto": "A NOIVA DELE ENTROU NO REALITY",
+  "tag": "PARTE 1",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#f28c28",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#c0661a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#ffffff",
+   "calca_cor": "#3a7bd5",
+   "manga_curta": true,
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "vestido",
+   "roupa_cor": "#d6246e",
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "oculos": true,
+   "sapato": "#8e1b4a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.0
+  },
+  "coco": {
+   "nome": "Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#7b2cbf",
+   "calca_cor": "#1a1a1a",
+   "terno": true,
+   "gravata": "#f2c14e",
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.08
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Você tem NOIVA... e jurou amor pra mim AO VIVO?!",
+   "fala": "uva",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    },
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Três horas antes, eles eram o casal favorito da Casa das Frutas.",
+   "cenario": "piscina",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.7,
+     "z": 0.4,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.7,
+     "z": 0.4,
+     "vira": -0.4,
+     "pose": "celular",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "uva"
+    }
+   ],
+   "selo": "3 HORAS ANTES",
+   "selo_cor": "#3a7bd5"
+  },
+  {
+   "texto": "Atenção, casa! Tem participante nova chegando!",
+   "fala": "coco",
+   "cenario": "fachada",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "AO VIVO",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Oi, Abacaxi. Sentiu saudade da sua noiva?",
+   "fala": "laranja",
+   "cenario": "piscina",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -2.4,
+     "z": 0.3,
+     "vira": 0.3,
+     "pose": "parada",
+     "expr": "convencida",
+     "x_fim": -0.6,
+     "anda_ini": 0.0,
+     "anda_dur": 1.6
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.0,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "NOIVA?!",
+   "fala": "uva",
+   "cenario": "piscina",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Ela tá mentindo! A gente terminou faz um ano!",
+   "fala": "abacaxi",
+   "cenario": "piscina",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Terminou? Então explica a mensagem de ontem.",
+   "fala": "laranja",
+   "cenario": "piscina",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranja:dir"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Na tela: 'Ganha o prêmio e a gente divide. Te amo.'",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "celular",
+     "expr": "rindo"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranja:dir"
+    }
+   ],
+   "selo": "MENSAGEM VAZADA",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Então eu era só um jogo pra você?",
+   "fala": "uva",
+   "cenario": "piscina",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Uva, espera! Eu posso explicar!",
+   "fala": "abacaxi",
+   "cenario": "piscina",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "Mas naquela noite, a câmera do quarto pegou outra coisa...",
+   "cenario": "quarto",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.5,
+     "z": 0.2,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "convencida"
+    },
+    {
+     "id": "laranja",
+     "x": 0.6,
+     "z": 0.2,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "CÂMERA 7",
+   "selo_cor": "#555555"
+  },
+  {
+   "texto": "Ela caiu direitinho. O público vai ter pena de você.",
+   "fala": "laranja",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "bracos_cruzados",
+     "expr": "rindo"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Com esse drama, o milhão é nosso, amor.",
+   "fala": "abacaxi",
+   "cenario": "quarto",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "selo": "R$ 1 MILHÃO",
+   "selo_cor": "#2a9d8f",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Eles só não sabiam que tinha alguém na porta...",
+   "cenario": "quarto",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "uva:dir"
+    }
+   ],
+   "pausa": 0.2
+  },
+  {
+   "texto": "Eu ouvi tudo. E gravei.",
+   "fala": "uva",
+   "cenario": "quarto",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "brava"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "uva:dir"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "É noite de eliminação! E hoje quem decide é VOCÊ!",
+   "fala": "coco",
+   "cenario": "sala",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "ELIMINAÇÃO",
+   "selo_cor": "#7b2cbf",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "Ninguém vai acreditar em você, Uva!",
+   "fala": "laranja",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "Então deixa o Brasil ver o vídeo.",
+   "fala": "uva",
+   "cenario": "sala",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "uva:dir"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Quem sai da casa? Um: Abacaxi. Dois: Laranja.",
+   "fala": "coco",
+   "cenario": "sala",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -1.4,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.4,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "feliz"
+    },
+    {
+     "id": "laranja",
+     "x": 1.4,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "1 OU 2?",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "E quem percebeu o celular escondido do Abacaxi lá no começo? 👀",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "selo": "PISTA 👀",
+   "selo_cor": "#f28c28",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Comenta 1 ou 2! O mais votado sai na parte 2!",
+   "cenario": "sala",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -1.4,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "choque"
+    },
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.4,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "laranja",
+     "x": 1.4,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "selo": "PARTE 1",
+   "selo_cor": "#3a7bd5"
+  }
+ ]
+}
