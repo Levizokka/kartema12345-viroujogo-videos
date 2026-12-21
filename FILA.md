@@ -230,6 +230,7 @@ Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_or
 - A série "A Sogra Pêssego" pode fechar no Ep. 2-3; as próximas séries longas devem seguir esta direção (temas de filme, variando elenco e cenários, sem repetir sogra).
 ### Longos - Próximos
 (vazio: a produção das 6:10 coloca o próximo)
+- 21/12 16:10: fila vazia, NENHUM longo postado hoje (a produção do longo das 6:10 não gerou vídeo; último commit de produção foi só do curto traicao_dentista). Levi avisado.
 ### Longos - Postados
 - 2026-12-20 16:14 virou_o_jogo_longo_sogra_ep1.mp4 (série "A Sogra Pêssego", Ep. 1 "A sogra se mudou", 230 s = 3:50) | IG 18122579159080169 (Reel) | FB vídeo 1878052583506667 (post 1465540023315570_122104111671585538) | YT 65Rdu1O3cHU via Zapier 16:14 (https://www.youtube.com/watch?v=65Rdu1O3cHU, vídeo normal, cat. 24) | TT Buffer 6b282942544619e160308bc9 (sent 16:16) TT 7721466903817997569 — TikTok ACEITA longo de 3:50
 ### Longos - Métricas
