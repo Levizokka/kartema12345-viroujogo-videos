@@ -142,6 +142,12 @@ Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite 
 Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_organic_create_video_post), Instagram (vira Reel longo, até 15 min) e TikTok pelo Buffer se aceitar (até 10 min).
 ### Longos - Referências do Levi
 - 21/12 (madrugada): Levi mandou https://www.instagram.com/reel/DhMDyhZSmkW/ e disse: "vídeos assim são bons também, use essas ideias de histórias longas". O Instagram bloqueia leitura automática (não deu para ver o conteúdo). Pedido ao Levi: colar a legenda ou descrever a história/print. Quando ele descrever, anotar aqui o formato (tema, ritmo, ganchos) e usar nos próximos episódios/séries longas.
+### Longos - DIREÇÃO DO LEVI 21/12 (vale mais que o plano antigo)
+"Histórias longas, baseadas em coisas de filmes, vídeos que façam as pessoas comentarem."
+- Enredo no estilo de FILME/NOVELA de cinema, usando tramas clássicas recontadas com as frutas, SEM copiar filme específico (sem nomes, falas ou cenas reconhecíveis): ex. gêmeas trocadas na maternidade; milionário disfarçado de pobre; noiva abandonada no altar que volta rica; Cinderela moderna (madrasta e irmãs); vingança planejada por anos; herança com testamento surpresa; identidade secreta/amnésia; troca de corpos/de vida por um dia; casamento por contrato que vira amor; filho perdido que reencontra a mãe; julgamento com prova virando no fim; viagem/sequestro com reviravolta.
+- Estrutura de filme: abertura impactante (flash-forward do clímax, 5-10 s) → apresentação rápida → 3 viradas fortes (a cada ~60 s) → clímax → final com reviravolta + gancho do próximo episódio.
+- FEITO PARA COMENTAR (meta principal): 1) pergunta que divide opinião no meio e no fim ("Ela devia perdoar? Comenta SIM ou NÃO"); 2) "Você escolhe o final: comenta 1 ou 2" e o episódio seguinte segue o mais comentado; 3) vilão que dá raiva e mocinha que o público defende; 4) pistas escondidas ("quem percebeu o detalhe no início? comenta 👀"); 5) cliffhanger no fim de todo episódio; 6) legenda e título com pergunta.
+- A série "A Sogra Pêssego" pode fechar no Ep. 2-3; as próximas séries longas devem seguir esta direção (temas de filme, variando elenco e cenários, sem repetir sogra).
 ### Longos - Próximos
 (vazio: a produção das 6:10 coloca o próximo)
 ### Longos - Postados
