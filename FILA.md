@@ -2,6 +2,18 @@
 
 Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/ARQUIVO.mp4
 
+## LIMPEZA (pedido do Levi 21/12: "os vídeos com menos de 100 views você apaga"; escolheu "48 h, sem TikTok")
+Em toda execução da postagem, depois de postar e coletar métricas:
+- Para cada vídeo (curto ou longo) com 48 h ou mais no ar, veja as views em cada rede. Se tiver MENOS DE 100 views naquela rede, apague só naquela rede:
+  - Instagram: Windsor instagram_delete_media (account 17841449179051857, media id).
+  - Facebook: Windsor facebook_organic_delete_post (account 1465540023315570, post id). Como a Windsor dá post_video_views 0 no FB, use o ALCANCE como views.
+  - YouTube: Zapier execute_zapier_write_action(YouTubeV4CLIAPI, _zap_raw_request, tool_name youtube_make_api_mutating_request, method DELETE, url https://www.googleapis.com/youtube/v3/videos?id=ID).
+  - TikTok: NÃO apagar (conta nova; não há ferramenta). Só listar no relatório.
+- Antes de apagar no YouTube, confira status com part=status: se publicStatsViewable=false (caso do Make), corrija e espere mais 24 h em vez de apagar.
+- Se a métrica de uma rede falhar ou vier vazia, NÃO apague (sem dado = não apaga).
+- Na linha do vídeo em "Postados", acrescente "APAGADO <rede> <data> (<views> views)". Liste no relatório das 7:50 o que foi apagado.
+- Checagem 21/12 00:10: só o marmita (18/12) tinha 48 h; YT 1305, IG 220, FB alcance ~203 → nada a apagar. Primeiros a serem julgados: vídeos de 19/12 a partir de 21/12 07:53 (sogra_gerente está com 4 views no YT).
+
 ## Postados
 - 2026-12-18 virou_o_jogo_marmita.mp4 (2D, demitida/marmita) | IG 17918655741565315 | FB 1784576522608163 | YT FGSziPMS1GM | TT 7720900297349975302 (19/12 ~03:36)
 - 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
