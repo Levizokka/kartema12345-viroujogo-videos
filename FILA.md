@@ -65,6 +65,8 @@ MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (
 (nenhum)
 
 ## O que o público gosta
+### Métricas TT 21/12 18:00 (produção 17:50; Windsor por vídeo)
+traicao_dentista (63,7 s, 1º com punch + 62-70 s): 69 views, tempo médio 9,1 s, 4,6% até o fim = MELHOR taxa de conclusão do canal no TT (antes 0-3,4%), mas 0 comentários e 1 curtida. Vídeos de 83-88 s: 0-1% até o fim. Conclusão: manter 62-66 s; o desafio agora é COMENTÁRIO. Obs.: a produção das 17:50 fez primeiro um reality (reality_mansao) e descartou porque a execução extra das 17:33 já tinha posto o reality_noiva (mesmo tema e elenco); trocou pelo enredo 7 (fofoca_foto). Antes de renderizar, faça git pull e confira "Próximos" de novo.
 ### Métricas 21/12 17:55 (YT API via Zapier)
 YT: traicao_dentista (Parte 1, REGRA MÁXIMA) 219 views/4 curt. em 5 h (bem abaixo do ritmo de sogra_pudim 817 em 5 h e sogra_casamento 658 em 7 h); sogra_casamento 1009 (passou de mil); morango 1554, marmita 1314, heranca 1253, uva 1228, natal 1183, chefe 1170, pudim 1125; gerente 4, madrugada 1, colar 1, LONGO 0. Comentários seguem 1 no total (nenhum no 'final 1 ou 2'). Cedo (<24 h) para concluir; P2 (c6-rDnPqZn4) subiu 17:53.
 ### Métricas 21/12 14:10 (execução extra fora do horário; YT API via Zapier)
@@ -227,6 +229,15 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Legenda TikTok: Quem sai da casa: 1 Abacaxi ou 2 Laranja? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Você tem NOIVA... e jurou amor pra mim AO VIVO?!
    - PARTE 2 (a PRÓXIMA produção faz ANTES de qualquer outra história; json base gerador3d/historias/reality_noiva.json, copie o "elenco"): veja os comentários (1 ou 2) e siga o mais votado; sem comentários, use o 1. Abrir com "NA PARTE 1..." curto (Uva mostrando o celular). Final 1: Abacaxi eliminado; o Coco apresentador revela que o vídeo da Uva passou no telão e a Laranja perdeu o patrocínio; Abacaxi pede pra voltar e a Uva ganha a final sozinha. Final 2: Laranja eliminada, mas na saída revela que o Abacaxi também a enganava (prêmio já prometido a uma 3ª fruta?) → as duas se unem; a Uva escolhe "o público decide" de novo. Fechar com pergunta SIM/NÃO ("Ela devia perdoar o Abacaxi?") e selo "PARTE 2". Cenário de abertura diferente da piscina (sala roxa da eliminação ou fachada).
+
+2. virou_o_jogo_fofoca_foto.mp4 (produção 21/12 17:50; se a PARTE 2 do reality_noiva ficar pronta, ela entra ANTES deste na fila)
+   - Título YT: A fofoqueira espalhou a foto do noivo com OUTRA... mas quem tirou a foto? 😱 #shorts
+   - Duração: 63,9 s
+   - enredo nº 7 (fofoqueira vilã, separa casal e é desmascarada) + virada "a fofoqueira era a EX dele"; teste: abertura OBJETO MISTERIOSO (close da Pera com o celular, na rua), cenário loja/doceria com parede LILÁS (engine.js: loja agora aceita "parede"), história fechada com 3 viradas (a "outra" era sobrinha do vendedor e ele foi buscar a aliança → quem tirou a foto foi a Pera → ela é a ex do noivo) + dúvida final que divide ("por que o Coco escondeu que a ex morava do lado?") e pergunta SIM/NÃO. Pista escondida ("a vitrine da joalheria 👀") aos 13 s.
+   - Capa: virou_o_jogo_fofoca_foto_capa.jpg (Morango brava em close, parede lilás, "A FOFOQUEIRA ERA A EX DELE?", tag "FOFOCA"; já está no 1º quadro do mp4)
+   - Legenda: "Olha essa foto! O noivo da Morango com OUTRA!" 📱😱 Faltando 3 dias pro casamento, a fofoqueira do bairro espalhou a foto no grupo... mas quem tirou a foto pela vitrine? 👀 E por que o Coco escondeu que a ex morava do lado? Você casava com ele mesmo assim? Comenta SIM ou NÃO 👇 Segue pra parte 2 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #fofoca #casamento
+   - Legenda TikTok: Você casava com ele mesmo assim? SIM ou NÃO? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Olha essa foto! O noivo da Morango com OUTRA!
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.

@@ -1,0 +1,613 @@
+{
+ "titulo_topo": "A FOTO ERA MENTIRA? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA SIM OU NÃO!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.05
+ },
+ "cenarios": {
+  "rua": {},
+  "loja": {
+   "placa": "DOCES DA MORANGO",
+   "parede": "#e0d4f7"
+  }
+ },
+ "capa": {
+  "cena": 15,
+  "t": 0.6,
+  "texto": "A FOFOQUEIRA ERA A EX DELE?",
+  "tag": "FOFOCA",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "vestido",
+   "roupa_cor": "#ff9f1c",
+   "avental": true,
+   "avental_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#b35c00",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#2d6a4f",
+   "cilios": true,
+   "batom": true,
+   "oculos": true,
+   "colar": true,
+   "lenco": true,
+   "lenco_cor": "#9b5de5",
+   "sapato": "#1b4332",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "coco": {
+   "nome": "Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#8ecae6",
+   "calca_cor": "#264653",
+   "gravata": "#023047",
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "melancia": {
+   "nome": "Seu Melancia",
+   "fruta": "melancia",
+   "roupa": "calca",
+   "roupa_cor": "#222222",
+   "calca_cor": "#222222",
+   "terno": true,
+   "gravata": "#f2c14e",
+   "bigode": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.08
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Olha essa foto! O noivo da Morango com OUTRA!",
+   "cenario": "rua",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "pera:dir"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Em dez minutos, a foto estava no grupo do bairro inteiro.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.6,
+     "z": 0.3,
+     "vira": 0.3,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "pera:dir"
+    }
+   ],
+   "selo": "GRUPO DO BAIRRO 📱",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "O Coco? Faltando três dias pro casamento?!",
+   "cenario": "loja",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "morango",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Eu só tô avisando, amiga. Fofoca não é comigo.",
+   "cenario": "loja",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "Mas ninguém reparou num detalhe da foto... a vitrine da joalheria. 👀",
+   "cenario": "rua",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "pera:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, que cara é essa?",
+   "cenario": "loja",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 2.4,
+     "z": 0.3,
+     "vira": -0.4,
+     "pose": "acenar",
+     "expr": "feliz",
+     "x_fim": 0.8,
+     "anda_ini": 0.1,
+     "anda_dur": 1.6
+    },
+    {
+     "id": "morango",
+     "x": -0.8,
+     "z": 0.2,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "coco"
+  },
+  {
+   "texto": "Quem é essa na foto, Coco?!",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "celular",
+     "expr": "brava"
+    },
+    {
+     "id": "coco",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "morango:dir"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Essa foto... é de ontem, na joalheria!",
+   "cenario": "loja",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "coco"
+  },
+  {
+   "texto": "Viu? Nem nega!",
+   "cenario": "loja",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "pera",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Até que o vendedor da joalheria entrou com uma caixinha.",
+   "cenario": "loja",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -2.4,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "oferecer",
+     "expr": "feliz",
+     "x_fim": -0.6,
+     "anda_ini": 0.1,
+     "anda_dur": 1.8
+    },
+    {
+     "id": "morango",
+     "x": 1.0,
+     "z": 0.2,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "melancia:dir",
+     "escala": 0.9
+    }
+   ]
+  },
+  {
+   "texto": "A moça da foto é minha sobrinha. Ele foi buscar a SUA aliança.",
+   "cenario": "loja",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "oferecer",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "melancia",
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "melancia:dir",
+     "escala": 0.9
+    }
+   ],
+   "punch": true,
+   "selo": "REVIRAVOLTA",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "A aliança... era pra mim?",
+   "cenario": "loja",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "apaixonada"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "E tem mais. Quem tirou a foto pela vitrine... foi ela!",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "melancia",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Eu?! Eu só queria ajudar!",
+   "cenario": "loja",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "pera",
+   "tremer": true
+  },
+  {
+   "texto": "Ajudar? Você foi minha noiva por dois anos, Pera.",
+   "cenario": "loja",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "coco",
+   "punch": true,
+   "selo": "A EX DELE 😱",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Você queria acabar com o meu casamento?!",
+   "cenario": "loja",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Ele era pra ser MEU!",
+   "cenario": "loja",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "pera",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "O vendedor postou o vídeo da câmera no mesmo grupo.",
+   "cenario": "rua",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "melancia:dir"
+    }
+   ],
+   "selo": "MIL MENSAGENS",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "E a Pera saiu do bairro com a mala... e sem convite.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 1.8,
+     "z": 0.2,
+     "vira": -1.2,
+     "pose": "segurar",
+     "expr": "chorando",
+     "x_fim": -1.6,
+     "anda_ini": 0.1,
+     "anda_dur": 2.6
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Mas por que o Coco escondeu que a ex morava aqui do lado?",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "pensar",
+     "expr": "determinada"
+    },
+    {
+     "id": "coco",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Você casava com o Coco mesmo assim? Comenta SIM ou NÃO!",
+   "cenario": "loja",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -1.2,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "segurar",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.4,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "melancia",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "morango:dir",
+     "escala": 0.9
+    }
+   ]
+  }
+ ]
+}

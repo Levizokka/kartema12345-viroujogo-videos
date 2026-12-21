@@ -375,7 +375,7 @@ function buildSet(name, opts = {}) {
     for (const a of [-1, 1]) for (const b of [-1, 1]) add(CYL(0.04, 0.04, 0.55, 10), M('#6b4226'), -2.8 + a * 0.6, 0.28, -0.9 + b * 0.3, g);
   }
   if (name === 'loja') {
-    floorTiles(g, '#f5e6e8', '#e8c9cf', 0.8); wallP(g, '#ffd9e4');
+    floorTiles(g, '#f5e6e8', '#e8c9cf', 0.8); wallP(g, opts.parede || '#ffd9e4');
     const st = canvasTex(256, 256, (x, w, h) => { for (let i = 0; i < 8; i++) { x.fillStyle = i % 2 ? '#ffffff' : '#ffb3c8'; x.fillRect(i * w / 8, 0, w / 8, h); } });
     st.wrapS = THREE.RepeatWrapping; st.repeat.set(12, 1);
     add(new THREE.PlaneGeometry(30, 2.2), M('#ffffff', {map: st, roughness: 0.9, clearcoat: 0}), 0, 1.1, -3.18, g).castShadow = false;
