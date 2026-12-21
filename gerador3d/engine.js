@@ -557,8 +557,9 @@ function badge(txt, t, y = 300, bg = '#ff3b6b', fg = '#ffffff') {
 }
 function titleTop(txt, t) {
   if (!txt) return; ctx.save();
-  const k = Math.min(1, t / 0.25), pulse = 1 + 0.04 * Math.sin(t * 6);
-  ctx.globalAlpha = k; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
+  // 20/12: sem fade-in. O 1º quadro precisa mostrar o título forte (antes saía rosa apagado na capa)
+  const k = 1, pulse = 1 + 0.04 * Math.sin(t * 6);
+  ctx.globalAlpha = 1; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
   const fs = 86; ctx.font = `900 ${fs}px "Arial Black", Arial`;
   const words = String(txt).split(' '), lines = []; let cur = '';
   for (const w of words) { const tt = cur ? cur + ' ' + w : w; if (ctx.measureText(tt).width > W - 140 && cur) { lines.push(cur); cur = w; } else cur = tt; }

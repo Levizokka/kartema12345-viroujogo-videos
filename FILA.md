@@ -14,6 +14,13 @@ Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartem
 - 2026-12-20 17:52 virou_o_jogo_sogra_madrugada.mp4 (3D frutas, sogra Pêssego x nora Limão, segue a nora de madrugada/padaria, 87 s) | IG 18139234040506043 | FB 1465540023315570_122104195389585538 (vídeo 1831720221452619) | TT 7721492011001466132 (Buffer 6b28401c1ade8fa540c1e15c, sent 17:54) | YT iiBQqNv5AIQ via Buffer 17:52 (https://www.youtube.com/shorts/iiBQqNv5AIQ)
 - 2026-12-20 19:53 virou_o_jogo_sogra_colar.mp4 (3D frutas, sogra Pêssego x nora Limão, colar sumido/câmera/Uva culpada, 83 s) | IG 17961034974288566 | FB 1465540023315570_122104277907585538 (vídeo 1210164281539770) | TT Buffer 6b285c92f2c012c1b788e6bb (sending 19:54; confirmar id na próxima) | YT 144wBr8P88w via Make 19:56 (https://www.youtube.com/shorts/144wBr8P88w; 1º envio real do Make, cópia _leve 15 MB)
 
+## CAPA (postagem, desde 20/12 21h)
+Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
+- Instagram: instagram_create_video_post com cover_url = https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/virou_o_jogo_NOME_capa.jpg (confira 200 com curl antes).
+- TikTok (Buffer): assets [{video: {id, metadata: {thumbnailOffset: 0}}}] (o quadro 0 é a capa).
+- Facebook e YouTube: usam o 1º quadro / escolha automática (a capa já está no 1º quadro).
+- Se o vídeo da vez NÃO tiver _capa.jpg: antes de postar, rode python3 gerador3d/capa.py videos/ARQUIVO.mp4 SEGUNDO "TEXTO" --tag "ETIQUETA" --zoom 1.0 (SEGUNDO = momento da revelação, ~55-65% do vídeo, rosto com choque ou 2 personagens; TEXTO = 3-6 palavras de curiosidade tiradas do título; olhe a capa com Read; personagem/cenário diferentes das 3 últimas capas), faça commit/push do mp4 + jpg + .capa, espere o link responder e poste. Anote "capa feita na postagem" para a produção.
+
 ## Pendentes YouTube
 ROTA YOUTUBE (pedido do Levi 19/12: 5 serviços de 1/dia cada = 5 YouTube/dia). A cada postagem, use o PRIMEIRO serviço que ainda não postou no YouTube hoje, nesta ordem: 1) Buffer, 2) Windsor, 3) Metricool, 4) Zapier, 5) Make. Se um conector (Metricool/Zapier/Make) ainda não estiver conectado nesta sessão (procure com ToolSearch), pule e avise o Levi uma vez por dia. Make grátis = 512 MB/mês: mande para o Make uma cópia comprimida (ffmpeg -b:v 1400k, ~15 MB). Anote em cada vídeo postado qual serviço foi usado.
 METRICOOL: FUNCIONANDO (testado 19/12 20:47). Brand/blogId 9076437, canal YT UCbjsHzPMf7TzGG-V5xelsiA. Use createScheduledPost com date ~3 min no futuro (horário BRT, timezone America/Sao_Paulo), info: autoPublish true, providers [{network: youtube}], media [link raw do mp4], text = legenda + "\n\nNarração e animação feitas com IA. Inscreva-se para mais novelinhas! #shorts", youtubeData {title, type short, privacy public, tags, category ENTERTAINMENT, madeForKids false, isAiGeneratedContent true}. Confira com getScheduledPosts (status PUBLISHED + publicUrl). Grátis: 10/24h no YouTube, mas só 20 posts publicados por mês.
@@ -27,6 +34,9 @@ Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56)
 (nenhum)
 
 ## O que o público gosta
+### REGRAS 20/12 21h (bronca do Levi: "praticamente o mesmo vídeo", capa igual) — VALEM MAIS QUE AS ANTERIORES
+Ver gerador3d/FORMATO.md "REGRAS DE VARIEDADE E CAPA". Resumo: capa própria em todo vídeo (momento da revelação + 3-6 palavras grandes); abertura nunca igual às 3 anteriores (flagra, flash-forward, objeto misterioso; close gritando no máx. 1 a cada 3); cenário/cor de fundo e protagonista diferentes a cada vídeo; temas em rodízio (máx. 2 sogras seguidas; traição/flagra, segredo de família/DNA, dinheiro/vizinha); ~2 em cada 5 em PARTE 1/PARTE 2 com cliffhanger; título no topo sem fade (corrigido no engine.js).
+Diagnóstico: natal_presente, sogra_pudim, sogra_madrugada, sogra_colar e sogra_casamento abriram com close da sogra de óculos brava em fundo rosa e o mesmo layout; no perfil pareciam o mesmo vídeo. A regra "cena 1 = fala de conflito em close" (19/12) virou fórmula repetida: agora é só 1 das 4 aberturas.
 ### Métricas 20/12 19:55 (YT API via Zapier)
 YT: morango 1543/21, marmita 1305/26, natal_presente 1170/20, uva 1146/25, sogra_pudim 1113/21 (7 h), heranca 1055/16, chefe 1027/17, sogra_gerente 4. ALERTA: sogra_madrugada (Buffer 17:52) 0 views em 2 h e LONGO sogra_ep1 0 views em 3,5 h (ambos públicos e processados): mesmo padrão do sogra_gerente. Pode ser atraso da contagem; se seguirem ~0 na próxima, suspeitar de distribuição travada (2 uploads em <2 h: Zapier 16:14 longo + Buffer 17:52). sogra_colar recém-subido (Make).
 ### Métricas 20/12 17:55 (YT API via Zapier)
@@ -117,6 +127,7 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
 1. virou_o_jogo_sogra_casamento.mp4 (3D frutas, sogra Dona Laranja x noiva Morango, pai "motorista" Seu Coco é dono do salão, 84 s; teste de elenco novo dentro do tema sogra)
    - Título YT: A sogra humilhou o pai da noiva por ser motorista... mas ele era o DONO do salão 😱💍 #shorts
    - Duração: 84 s
+   - Capa: virou_o_jogo_sogra_casamento_capa.jpg (Seu Coco de terno, "O MOTORISTA ERA O DONO DO SALÃO"; já está no 1º quadro do mp4)
    - Legenda: "Meu filho não vai casar com filha de motorista!" 😱 A Dona Laranja tentou cancelar o casamento no salão mais caro da cidade... até descobrir quem era o dono 💍 E o segredo de 30 anos atrás deixou ela sem palavras 🥹 Você perdoava essa sogra ou deixava ela fora da festa? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #casamento
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)

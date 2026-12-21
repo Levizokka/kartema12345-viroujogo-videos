@@ -116,6 +116,18 @@ async def run(name, mode):
                     "-filter_complex", "[1:a]volume=1.6[v];[2:a]volume=0.5[m];[v][m]amix=inputs=2:duration=first:normalize=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", final + ".tmp.mp4"], check=True)
     os.replace(final + ".tmp.mp4", final)
+    # CAPA (20/12, pedido do Levi: capas todas iguais). "capa": {"cena": N, "t": 0.5, "texto": "3-6 PALAVRAS", "tag": "...", "zoom": 1.0}
+    cp = story.get("capa")
+    if cp:
+        ini = sum(int(round(d * FPS)) for d in durs[:cp["cena"]]) / FPS
+        seg = ini + durs[cp["cena"]] * cp.get("t", 0.6)
+        cmd = ["python3", f"{HERE}/capa.py", final, f"{seg:.2f}", cp["texto"], "--zoom", str(cp.get("zoom", 1.0)), "--foco", str(cp.get("foco", 0.45))]
+        if cp.get("tag"): cmd += ["--tag", cp["tag"]]
+        if cp.get("cor"): cmd += ["--cor", cp["cor"]]
+        if os.path.exists(final + ".capa"): os.remove(final + ".capa")
+        subprocess.run(cmd, check=True)
+    else:
+        print("AVISO: história sem 'capa' no json; gere com capa.py antes de pôr na fila")
     print("pronto:", final)
 
 if __name__ == "__main__":
