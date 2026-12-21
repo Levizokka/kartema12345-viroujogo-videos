@@ -1,0 +1,654 @@
+{
+ "titulo_topo": "QUAL NOME ELE FALOU? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA SIM OU NÃO!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.1
+ },
+ "cenarios": {
+  "restaurante": {
+   "placa": "RESTAURANTE LUA"
+  },
+  "rua": {},
+  "escritorio": {},
+  "fachada": {
+   "placa": "MAÇÃ & MELANCIA"
+  }
+ },
+ "capa": {
+  "cena": 17,
+  "t": 0.6,
+  "texto": "ELE PEDIU EMPREGO PRAS EX",
+  "tag": "PARTE 2",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "maca": {
+   "nome": "Maçã",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#2a9d8f",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffd166",
+   "sapato": "#1d6b62",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.1
+  },
+  "melancia": {
+   "nome": "Melancia",
+   "fruta": "melancia",
+   "roupa": "vestido",
+   "roupa_cor": "#111111",
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "oculos": true,
+   "sapato": "#111111",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.0
+  },
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "calca",
+   "roupa_cor": "#f5f5f5",
+   "calca_cor": "#2b2b38",
+   "terno": true,
+   "gravata": "#8e1b34",
+   "sapato": "#1a1a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "coco": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#ffffff",
+   "calca_cor": "#111111",
+   "gravata": "#111111",
+   "bigode": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.05
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Você veio pedir emprego... pras suas DUAS ex?!",
+   "cenario": "escritorio",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.3,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.4,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "melancia",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "melancia",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "pera:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Calma. Na parte 1, o Pera marcou as duas no mesmo jantar.",
+   "cenario": "restaurante",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.3,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    },
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.3,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "melancia",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "selo": "NA PARTE 1...",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Ele abriu a caixinha... e escolheu um nome.",
+   "cenario": "restaurante",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "pera:dir",
+     "escala": 0.9
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Eu escolho você, Melancia!",
+   "cenario": "restaurante",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    }
+   ],
+   "fala": "pera",
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "pera:dir",
+     "escala": 0.9
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Espera... esse anel é da MINHA avó!",
+   "cenario": "restaurante",
+   "cam": "close:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "melancia",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Ele roubou o anel da sua avó?!",
+   "cenario": "restaurante",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "choque"
+    },
+    {
+     "id": "melancia",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "maca"
+  },
+  {
+   "texto": "Sumiu da minha gaveta mês passado.",
+   "cenario": "restaurante",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "melancia",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Eu... eu ia te devolver, amor!",
+   "cenario": "restaurante",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "pera",
+   "tremer": true
+  },
+  {
+   "texto": "As duas se olharam... e levantaram juntas.",
+   "cenario": "restaurante",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "parada",
+     "expr": "determinada"
+    },
+    {
+     "id": "melancia",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "O anel eu levo. O noivo, pode ficar.",
+   "cenario": "restaurante",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "melancia",
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "melancia:dir",
+     "escala": 0.9
+    }
+   ]
+  },
+  {
+   "texto": "E a conta do jantar... é toda sua, Pera.",
+   "cenario": "restaurante",
+   "cam": "medio:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "apontar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "maca"
+  },
+  {
+   "texto": "Mil e duzentos reais, senhor. Lagosta e champanhe.",
+   "cenario": "restaurante",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "conta",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "R$ 1.200",
+   "selo_cor": "#c0392b",
+   "punch": true
+  },
+  {
+   "texto": "MIL E DUZENTOS?!",
+   "cenario": "restaurante",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Elas saíram rindo, de braço dado.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -2.4,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "parada",
+     "expr": "rindo",
+     "x_fim": -0.5,
+     "anda_ini": 0.1,
+     "anda_dur": 2.2
+    },
+    {
+     "id": "melancia",
+     "x": -1.6,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "parada",
+     "expr": "rindo",
+     "x_fim": 0.4,
+     "anda_ini": 0.1,
+     "anda_dur": 2.2
+    }
+   ]
+  },
+  {
+   "texto": "Sabe de uma coisa? A gente devia abrir um negócio juntas.",
+   "cenario": "rua",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "pensar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "melancia"
+  },
+  {
+   "texto": "Seis meses depois, a doceria delas bombou na internet.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.9,
+     "z": 0.6,
+     "vira": 0.2,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "melancia",
+     "x": 0.9,
+     "z": 0.6,
+     "vira": -0.2,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "1 MILHÃO DE VIEWS",
+   "selo_cor": "#2a9d8f",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "Até que chegou um candidato pra vaga de vendedor...",
+   "cenario": "escritorio",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -2.4,
+     "z": 0.3,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "envergonhada",
+     "x_fim": 0,
+     "anda_ini": 0.1,
+     "anda_dur": 2.0
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "É ele. O Pera da conta de mil e duzentos!",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "rindo"
+    },
+    {
+     "id": "melancia",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "maca",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Eu ainda tô pagando aquele jantar...",
+   "cenario": "escritorio",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "pera",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "pera:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Tá contratado. Primeiro serviço: lavar a louça.",
+   "cenario": "escritorio",
+   "cam": "medio:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "maca"
+  },
+  {
+   "texto": "E eu sou o seu gerente. Lembra de mim, senhor?",
+   "fala": "coco",
+   "cenario": "escritorio",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "oferecer",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "conta",
+     "mao": "coco:dir"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Elas fizeram certo em contratar o Pera? Comenta SIM ou NÃO!",
+   "cenario": "escritorio",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.3,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.4,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "melancia",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "PARTE 2",
+   "selo_cor": "#2a9d8f"
+  }
+ ]
+}

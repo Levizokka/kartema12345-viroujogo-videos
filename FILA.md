@@ -207,8 +207,14 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-(vazio após 21/12 12:53: produção das 10:50 falhou por limite de uso do Claude; se continuar vazio às 17:50, usar a Reserva)
-   - PARTE 2 (a próxima produção faz ANTES de qualquer outra história; json base gerador3d/historias/traicao_dentista.json, copie o elenco inteiro): veja nos comentários (IG/FB/YT/TT) se ganhou 1 ou 2; sem comentários, use o 2. Abrir com "Na parte 1..." (1 cena: as duas na mesa, Pera com a caixinha) e revelar o nome que ele falou. Final 1: ele diz "Maçã" → a Melancia ri e mostra que o anel na caixinha era o DELA (anel da avó dela que ele "pegou emprestado") → Maçã devolve a caixinha e sai com a Melancia. Final 2: ele diz "Melancia" → as duas se levantam juntas, o garçom Seu Coco traz a conta só pra ele (jantar caro das duas) e elas saem rindo; 6 meses depois as duas abrem um negócio juntas e o Pera aparece pedindo emprego. Fechar com pergunta SIM/NÃO ("Você perdoava a amiga?").
+1. virou_o_jogo_traicao_dentista_p2.mp4 (PARTE 2 do traicao_dentista; produção 21/12 ~15:15)
+   - Título YT: Qual nome ele falou com as DUAS na mesa? O final ninguém esperava 😱 (Parte 2) #shorts
+   - Duração: 64,7 s
+   - enredo nº 1 (traição/mesmo jantar), Parte 2 com o final 2 (sem comentários no 1/2 até 14h); teste: abertura FLASH-FORWARD ("6 meses depois", escritório claro) em vez de celular em close; vilão humilhado com virada dupla (anel roubado da avó + garçom vira gerente dele); pergunta final SIM/NÃO; props novos anel e conta (engine.js).
+   - Capa: virou_o_jogo_traicao_dentista_p2_capa.jpg (Maçã rindo + Melancia, escritório claro, "ELE PEDIU EMPREGO PRAS EX", tag "PARTE 2"; já está no 1º quadro do mp4)
+   - Legenda: "Eu escolho você, Melancia!" 💍 Mas o anel na caixinha era da AVÓ dela 😱 As duas largaram o Pera com a conta de R$ 1.200... e 6 meses depois ele foi pedir emprego pra elas 👀 Elas fizeram certo em contratar o Pera? Comenta SIM ou NÃO 👇 Segue pra parte 2 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #traicao #vingança
+   - Legenda TikTok: Elas fizeram certo em contratar o ex? SIM ou NÃO? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Você veio pedir emprego pras suas DUAS ex?!
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
