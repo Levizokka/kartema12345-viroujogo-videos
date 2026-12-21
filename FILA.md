@@ -49,6 +49,21 @@ MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (
 (nenhum)
 
 ## O que o público gosta
+### TEMAS QUE MAIS DÃO VIEWS NA INTERNET (pesquisa 21/12; pedido do Levi: "pegue temas da internet que mais dão views e copie as ideias, não faça invenções, só mude a lógica") — VALE PARA CURTOS E LONGOS
+NÃO INVENTAR tema novo: pegue um destes enredos que já viralizaram e só mude personagens, cenário e a lógica da virada. Não copiar roteiro/falas de ninguém palavra por palavra.
+Base: novelinhas de frutas virais (Fruit Love Island do @ai.cinema021: 300 mi de views, ~10 mi por episódio, 3 mi de seguidores em 9 dias; Moranguete x Abacatudo; contas ia.frutas, historiasdivinhas.ofc, frutinhas.ia12, noveladasfrutass1) e microdramas verticais que bombam no Brasil ("A Vida Secreta do Meu Marido Bilionário": 300 mi de views em menos de 1 mês; TeleKwai, Globo).
+Enredos campeões, em ordem de uso:
+1. TRAIÇÃO / triângulo amoroso: casal de frutas, um trai com o(a) melhor amigo(a) ou com a irmã; flagra no celular/festa; barraco; vingança. (o nº 1 das novelinhas de frutas)
+2. TROCA DE PAR: a mocinha larga o namorado pelo galã problemático (estilo Moranguete deixa o namorado pelo Abacatudo) → fofoca → barraco → arrependimento.
+3. REALITY NA MANSÃO (formato de reality de namoro, SEM usar nome de programa real): frutas solteiras numa casa, desafios, casais se formando, "a casa da tentação", nova participante que chega pra separar casal, e o PÚBLICO VOTA nos comentários quem entra/sai. Série de episódios.
+4. MARIDO/NAMORADO BILIONÁRIO SECRETO: humilhado por ser pobre pela família da noiva, ele era o dono de tudo.
+5. VINGANÇA depois da traição: a traída volta rica/linda/poderosa e dá a volta por cima.
+6. SEGREDO DE FAMÍLIA: filho que não é do marido, irmãs trocadas, herança/testamento surpresa.
+7. FOFOQUEIRA VILÃ (banana fofoqueira): espalha mentira, separa casal, é desmascarada no fim.
+8. GRÁVIDA/BEBÊ-FRUTA: "o bebê é de quem?" (sem nada sexual explícito).
+Formato que viraliza: gancho nos 3 primeiros segundos (entendível sem som, com legenda); apresentação do casal → conflito/traição → barraco → reviravolta → GANCHO "parte 2"; uma virada forte no meio e final rápido; papéis mudam (a banana pode ser galã num vídeo e vilã no outro); legenda "Segue para a parte 2" e "De que casal você é? Comenta 🍓 ou 🍌"; enquete de votação; lição de moral curta no fim (TeleKwai).
+EVITAR (fez a Fruit Love Island ser removida do TikTok): violência contra mulher, assédio, cenas sexuais, racismo. Brigar, gritar, jogar água/bolo, flagrar e humilhar com palavras pode.
+Produção: a cada vídeo, escreva em "Próximos" de qual enredo nº veio ("enredo 1 traição") para a postagem medir qual dá mais views.
 ### DIREÇÃO DO LEVI 21/12 PARA OS CURTOS TAMBÉM ("faça tudo isso, e nos vídeos curtos sempre. Melhore cada dia mais")
 - Todo curto (61-90 s) segue a mesma direção dos longos (ver "Longos - DIREÇÃO DO LEVI 21/12"): trama com cara de FILME recontada com frutas (gêmeas trocadas, milionário disfarçado, noiva abandonada que volta rica, Cinderela moderna, vingança, testamento surpresa, contrato que vira amor, filho perdido, julgamento que vira etc.), sem copiar filme específico.
 - Ritmo de filme comprimido: flash-forward do clímax nos 3 primeiros segundos → 2 viradas (~25 s e ~50 s) → reviravolta final.
