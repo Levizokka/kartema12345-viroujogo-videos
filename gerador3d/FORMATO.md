@@ -21,7 +21,9 @@ Bronca do Levi em 20/12: "você tá colocando praticamente o mesmo vídeo... a f
 6. RITMO: corte a cada 2-4 s; informação nova a cada 5-7 s; primeira revelação até os 15 s. Falas de até ~10 palavras.
 7. Duração: continua MAIS DE 1 MINUTO (regra abaixo), mas sem enrolar: se precisar de tempo, acrescente uma virada, não falas repetidas.
 
-REGRA DE MONETIZAÇÃO: todo vídeo precisa ter MAIS DE 1 MINUTO (alvo 65-80 s), porque o TikTok só paga vídeos com mais de 1 minuto. Use 13-17 cenas. Depois de gerar, confira a duração com ffprobe; se ficar abaixo de 62 s, acrescente cenas ou falas e gere de novo (as cenas prontas são reaproveitadas). No YouTube continua sendo Shorts (limite de 3 min).
+REGRA TIKTOK 21/12: alvo 62-70 s (nunca passar de 70 s nos curtos), 1ª fala = a frase mais chocante, cena 0 e revelações com "punch": true (zoom rápido da câmera, automático na cena 0 e em tremer). Ver FILA.md "ANÁLISE TIKTOK 21/12".
+
+REGRA DE MONETIZAÇÃO: todo vídeo precisa ter MAIS DE 1 MINUTO (alvo 62-70 s), porque o TikTok só paga vídeos com mais de 1 minuto. Use 13-17 cenas. Depois de gerar, confira a duração com ffprobe; se ficar abaixo de 62 s, acrescente cenas ou falas e gere de novo (as cenas prontas são reaproveitadas). No YouTube continua sendo Shorts (limite de 3 min).
 
 ## Como rodar
 1. `cd gerador3d && npm i` (instala o three.js)

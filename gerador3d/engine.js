@@ -517,9 +517,14 @@ function camFor(shot, t, d) {
   if (c === 'geral' || c === 'dupla' || c === 'baixo' || c === 'alto' || c === 'aberta') {
     const xs = (shot.atores || []).map(a => a.x_fim != null ? lerp(a.x, a.x_fim, 0.5) : a.x); if (xs.length) tgt.x = (Math.min(...xs) + Math.max(...xs)) / 2;
   }
-  const push = 1 - (shot.zoom === false ? 0 : 0.07 * pIn);
+  // PUNCH (21/12, melhoria TikTok): nas cenas de gancho/revelação a câmera entra 22% mais perto em 0,35 s
+  // e continua empurrando (12%), em vez do zoom lento de 7%. Automático na cena 0 e em cena com tremer; ou "punch": true.
+  const punch = shot.punch === true || (shot.punch !== false && (shot._idx === 0 || shot.tremer));
+  let push = 1 - (shot.zoom === false ? 0 : 0.07 * pIn);
+  if (punch) { const k = Math.min(1, t / 0.35), e = 1 - Math.pow(1 - k, 3); push = 1 + 0.22 - 0.22 * e - 0.12 * pIn; }
   const sway = Math.sin(t * 0.6) * 0.08;
   cam.position.set(tgt.x + side + sway, h, tgt.z + dist * push);
+  if (punch && t < 0.5) { const a = (0.5 - t) / 0.5 * 0.06; cam.position.x += Math.sin(t * 60) * a; cam.position.y += Math.cos(t * 47) * a; }
   if (shot.tremer) { cam.position.x += Math.sin(t * 50) * 0.04 * Math.max(0, 1 - t * 2); cam.position.y += Math.cos(t * 43) * 0.04 * Math.max(0, 1 - t * 2); }
   cam.lookAt(tgt);
 }
@@ -612,7 +617,7 @@ window.frame = (i, t, d, amp, final) => {
     if (p.surge != null) { const k = Math.max(0, Math.min(1, (t - p.surge) / 0.3)); g.scale.setScalar((p.escala || 1) * (k < 1 ? k * 1.15 : 1)); }
   });
   effects(sh, t);
-  camFor(sh, t, d);
+  sh._idx = i; camFor(sh, t, d);
   gl.render(scene, cam);
   ctx.drawImage(gl.domElement, 0, 0);
   const vg = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.28)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);

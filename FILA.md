@@ -49,6 +49,19 @@ MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (
 (nenhum)
 
 ## O que o público gosta
+### ANÁLISE TIKTOK 21/12 00:30 (pedido do Levi: "por que o TikTok não está dando certo, aplique uma melhoria")
+Dados Windsor por vídeo: 12 vídeos, 0 seguidores, 21 curtidas no total, 0 comentários, 0 compartilhamentos. Views: 0-107 (heranca 102, uva 107, gerente 72, natal 71, madrugada 67, chefe 66, pudim 32, colar 19, longo 17).
+- NÃO é shadowban: 94-100% das views vêm do "Para Você". O TikTok mostra cada vídeo para um teste de ~20-100 pessoas e PARA de distribuir porque elas saem na hora.
+- O problema é RETENÇÃO NOS PRIMEIROS SEGUNDOS: tempo médio assistido 3,4-10 s em vídeos de 70-88 s (5-12%); 0-3,5% assistem até o fim. natal_presente: 3,4 s (pior). Quanto mais longo o vídeo (83-88 s), pior a conclusão (0%).
+- Causas prováveis: (1) abertura quase PARADA: personagem 3D em pé falando com câmera fixa (zoom de só 7%), enquanto as novelinhas virais têm movimento e corte rápido; (2) vídeos longos demais para conta nova (83-88 s); (3) nada que faça comentar (0 comentários em tudo); (4) perfil vazio (sem bio, 0 seguidores, conta pessoal, não comercial).
+MELHORIAS APLICADAS:
+1. engine.js (21/12): "PUNCH" de câmera: na cena 0 e em toda cena com tremer:true (ou "punch": true no json) a câmera entra 22% mais perto em 0,35 s com tremida e continua empurrando. Testado: o 1º segundo agora tem movimento forte. Use "punch": true também nas revelações; "punch": false desliga.
+2. Duração alvo nova: 62-70 s (acima de 1 min pelo Creator Rewards, mas sem passar de 70 s). Cenas de 2-3 s, primeira revelação até 8 s.
+3. 1ª fala = a frase mais chocante da história, já com legenda grande, sem selo "PARTE"/apresentação antes.
+4. Legenda no TikTok (postagem): curta, ≤150 caracteres = pergunta que divide + "Parte 2? 👇" + 4 hashtags (#novelinha #novelinhadefrutas #frutasfalantes #fyp). O título do TikTok (metadata.tiktok.title) = a frase do gancho.
+5. Enredos copiados dos que viralizam (seção abaixo) e PARTE 1 / PARTE 2 em sequência para dar motivo de seguir.
+O QUE SÓ O LEVI PODE FAZER (avisado 21/12): no app do TikTok, pôr foto de perfil e bio ("Novelinhas de frutas 🍓 Parte 2 todo dia"), e responder/fixar comentários quando aparecerem.
+Medir: tempo médio assistido no TT dos vídeos com punch (a partir da produção de 21/12) contra 3,4-10 s de antes. Meta: >15 s e >5% até o fim.
 ### TEMAS QUE MAIS DÃO VIEWS NA INTERNET (pesquisa 21/12; pedido do Levi: "pegue temas da internet que mais dão views e copie as ideias, não faça invenções, só mude a lógica") — VALE PARA CURTOS E LONGOS
 NÃO INVENTAR tema novo: pegue um destes enredos que já viralizaram e só mude personagens, cenário e a lógica da virada. Não copiar roteiro/falas de ninguém palavra por palavra.
 Base: novelinhas de frutas virais (Fruit Love Island do @ai.cinema021: 300 mi de views, ~10 mi por episódio, 3 mi de seguidores em 9 dias; Moranguete x Abacatudo; contas ia.frutas, historiasdivinhas.ofc, frutinhas.ia12, noveladasfrutass1) e microdramas verticais que bombam no Brasil ("A Vida Secreta do Meu Marido Bilionário": 300 mi de views em menos de 1 mês; TeleKwai, Globo).
