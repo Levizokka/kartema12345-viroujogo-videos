@@ -235,8 +235,8 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Duração: 63,9 s
    - enredo nº 7 (fofoqueira vilã, separa casal e é desmascarada) + virada "a fofoqueira era a EX dele"; teste: abertura OBJETO MISTERIOSO (close da Pera com o celular, na rua), cenário loja/doceria com parede LILÁS (engine.js: loja agora aceita "parede"), história fechada com 3 viradas (a "outra" era sobrinha do vendedor e ele foi buscar a aliança → quem tirou a foto foi a Pera → ela é a ex do noivo) + dúvida final que divide ("por que o Coco escondeu que a ex morava do lado?") e pergunta SIM/NÃO. Pista escondida ("a vitrine da joalheria 👀") aos 13 s.
    - Capa: virou_o_jogo_fofoca_foto_capa.jpg (Morango brava em close, parede lilás, "A FOFOQUEIRA ERA A EX DELE?", tag "FOFOCA"; já está no 1º quadro do mp4)
-   - Legenda: "Olha essa foto! O noivo da Morango com OUTRA!" 📱😱 Faltando 3 dias pro casamento, a fofoqueira do bairro espalhou a foto no grupo... mas quem tirou a foto pela vitrine? 👀 E por que o Coco escondeu que a ex morava do lado? Você casava com ele mesmo assim? Comenta SIM ou NÃO 👇 Segue pra parte 2 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #fofoca #casamento
-   - Legenda TikTok: Você casava com ele mesmo assim? SIM ou NÃO? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Legenda: "Olha essa foto! O noivo da Morango com OUTRA!" 📱😱 Faltando 3 dias pro casamento, a fofoqueira do bairro espalhou a foto no grupo... mas quem tirou a foto pela vitrine? 👀 E por que o Coco escondeu que a ex morava do lado? Você casava com ele mesmo assim? Comenta SIM ou NÃO 👇 Segue pra mais novelinhas 🍓 (vídeo SEM parte: não escrever "parte 2") #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #fofoca #casamento
+   - Legenda TikTok: Você casava com ele mesmo assim? SIM ou NÃO? Comenta 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Olha essa foto! O noivo da Morango com OUTRA!
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
