@@ -37,6 +37,11 @@ MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (
 (nenhum)
 
 ## O que o público gosta
+### DIREÇÃO DO LEVI 21/12 PARA OS CURTOS TAMBÉM ("faça tudo isso, e nos vídeos curtos sempre. Melhore cada dia mais")
+- Todo curto (61-90 s) segue a mesma direção dos longos (ver "Longos - DIREÇÃO DO LEVI 21/12"): trama com cara de FILME recontada com frutas (gêmeas trocadas, milionário disfarçado, noiva abandonada que volta rica, Cinderela moderna, vingança, testamento surpresa, contrato que vira amor, filho perdido, julgamento que vira etc.), sem copiar filme específico.
+- Ritmo de filme comprimido: flash-forward do clímax nos 3 primeiros segundos → 2 viradas (~25 s e ~50 s) → reviravolta final.
+- FEITO PARA COMENTAR: pergunta que divide opinião ("Ela devia perdoar? Comenta SIM ou NÃO"), "escolhe o final: 1 ou 2" com PARTE 2 seguindo o mais votado, vilão que dá raiva, pista escondida ("quem percebeu o detalhe? 👀"), título e legenda com pergunta.
+- MELHORAR TODO DIA: a cada produção, leia as métricas mais recentes desta seção e mude pelo menos 1 coisa em relação ao último vídeo com base no que foi melhor/pior (abertura, tema, capa, duração, pergunta final). Anote na linha do vídeo em "Próximos" o que foi testado ("teste: ...") para a postagem medir.
 ### REGRAS 20/12 21h (bronca do Levi: "praticamente o mesmo vídeo", capa igual) — VALEM MAIS QUE AS ANTERIORES
 Ver gerador3d/FORMATO.md "REGRAS DE VARIEDADE E CAPA". Resumo: capa própria em todo vídeo (momento da revelação + 3-6 palavras grandes); abertura nunca igual às 3 anteriores (flagra, flash-forward, objeto misterioso; close gritando no máx. 1 a cada 3); cenário/cor de fundo e protagonista diferentes a cada vídeo; temas em rodízio (máx. 2 sogras seguidas; traição/flagra, segredo de família/DNA, dinheiro/vizinha); ~2 em cada 5 em PARTE 1/PARTE 2 com cliffhanger; título no topo sem fade (corrigido no engine.js).
 Diagnóstico: natal_presente, sogra_pudim, sogra_madrugada, sogra_colar e sogra_casamento abriram com close da sogra de óculos brava em fundo rosa e o mesmo layout; no perfil pareciam o mesmo vídeo. A regra "cena 1 = fala de conflito em close" (19/12) virou fórmula repetida: agora é só 1 das 4 aberturas.
