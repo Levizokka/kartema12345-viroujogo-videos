@@ -140,6 +140,8 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
 Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.
 Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_organic_create_video_post), Instagram (vira Reel longo, até 15 min) e TikTok pelo Buffer se aceitar (até 10 min).
+### Longos - Referências do Levi
+- 21/12 (madrugada): Levi mandou https://www.instagram.com/reel/DhMDyhZSmkW/ e disse: "vídeos assim são bons também, use essas ideias de histórias longas". O Instagram bloqueia leitura automática (não deu para ver o conteúdo). Pedido ao Levi: colar a legenda ou descrever a história/print. Quando ele descrever, anotar aqui o formato (tema, ritmo, ganchos) e usar nos próximos episódios/séries longas.
 ### Longos - Próximos
 (vazio: a produção das 6:10 coloca o próximo)
 ### Longos - Postados
