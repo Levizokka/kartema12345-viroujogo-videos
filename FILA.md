@@ -129,6 +129,11 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Duração: 84 s
    - Capa: virou_o_jogo_sogra_casamento_capa.jpg (Seu Coco de terno, "O MOTORISTA ERA O DONO DO SALÃO"; já está no 1º quadro do mp4)
    - Legenda: "Meu filho não vai casar com filha de motorista!" 😱 A Dona Laranja tentou cancelar o casamento no salão mais caro da cidade... até descobrir quem era o dono 💍 E o segredo de 30 anos atrás deixou ela sem palavras 🥹 Você perdoava essa sogra ou deixava ela fora da festa? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #sogra #casamento
+2. virou_o_jogo_cunhada_vassoura.mp4 (3D frutas, cunhada Uva x Limão, amigo secreto de Natal armado: vassoura x caderno de receitas da mãe da sogra; sogra Pêssego vira aliada; abertura FLAGRA em dupla, parede verde; 83 s. A PRÓXIMA produção NÃO deve ser sogra/cunhada: traição/flagra, DNA/segredo ou trabalho/vizinha)
+   - Título YT: A cunhada deu uma VASSOURA pra ela no amigo secreto... mas o sorteio era armado 😱🎄 #shorts
+   - Duração: 83 s
+   - Capa: virou_o_jogo_cunhada_vassoura_capa.jpg (Uva em choque, "O SORTEIO ERA ARMADO?"; já está no 1º quadro do mp4)
+   - Legenda: "Toma! Presente perfeito pra empregada da família!" 😱 A cunhada Uva humilhou a Limão no amigo secreto de Natal... mas o presente da Limão fez a sogra chorar 🎁 E o pote do sorteio escondia um segredo 👀 Você perdoava essa cunhada ou deixava ela na louça até o Ano Novo? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #cunhada #natal
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.

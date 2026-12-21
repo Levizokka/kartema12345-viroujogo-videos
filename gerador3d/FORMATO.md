@@ -45,7 +45,7 @@ REGRA DE MONETIZAÇÃO: todo vídeo precisa ter MAIS DE 1 MINUTO (alvo 65-80 s),
   - poses: parada, apontar, celular, chorar, comemorar, bracos_cruzados, segurar, acenar, misturar, surpresa, maos_cintura, pensar, oferecer, comer
   - expr: neutra, feliz, triste, chorando, brava, choque, convencida, determinada, rindo, envergonhada, apaixonada
   - props: {tipo, mao: "ID:dir"/"ID:esq", off:[x,y,z], rot:[x,y,z]} ou {tipo, x, y, z, escala, surge (segundo em que aparece)}
-    - tipos: celular, bolo, bolo_feio, tigela, livro, sacola, trofeu, dinheiro, carta, marmita, microfone, presente
+    - tipos: celular, bolo, bolo_feio, tigela, livro, sacola, trofeu, dinheiro, carta, marmita, microfone, presente, vassoura
   - efeitos: {tipo, ator}: lagrimas, coracoes, brilhos, raiva, exclamacao, confete, zzz
   - selo: faixa de texto no topo (ex. "6 MESES DEPOIS", "1 MILHÃO DE VIEWS")
 

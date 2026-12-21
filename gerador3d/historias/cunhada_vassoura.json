@@ -1,0 +1,657 @@
+{
+ "titulo_topo": "ELA DEU UMA VASSOURA PRA CUNHADA NO NATAL 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 🍓 PRA PARTE 2!",
+ "capa": {
+  "cena": 15,
+  "t": 0.5,
+  "texto": "O SORTEIO ERA ARMADO?",
+  "tag": "AMIGO SECRETO",
+  "zoom": 1.0
+ },
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.07
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#cfe6d3"
+  },
+  "cozinha": {
+   "parede": "#fdf1d8"
+  }
+ },
+ "elenco": {
+  "sogra": {
+   "nome": "Dona Pêssego",
+   "fruta": "pessego",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2d8b",
+   "colar": false,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sobrancelha": "#5a3a2a",
+   "sapato": "#3a1a40",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.93
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#f2c84b",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#2e9e5b",
+   "sapato": "#8a5a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#3b6fb6",
+   "calca_cor": "#2b2b2b",
+   "gravata": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#e85d9a",
+   "cilios": true,
+   "batom": true,
+   "colar": false,
+   "sobrancelha": "#3a2030",
+   "sapato": "#5a1a3a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "coco": {
+   "nome": "Tio Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#c96b2c",
+   "calca_cor": "#4a3a2a",
+   "bigode": true,
+   "manga_curta": true,
+   "sapato": "#3a2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.05
+  },
+  "limao_av": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#f2c84b",
+   "cilios": true,
+   "laco": true,
+   "laco_cor": "#2e9e5b",
+   "sapato": "#8a5a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08,
+   "avental": true,
+   "avental_cor": "#ffffff"
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Toma! Presente perfeito pra empregada da família!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "rindo"
+    },
+    {
+     "id": "limao_av",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "tremer": true,
+   "props": [
+    {
+     "tipo": "vassoura",
+     "mao": "uva:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao_av"
+    }
+   ]
+  },
+  {
+   "texto": "Amigo secreto de Natal. E a cunhada Uva fez a sala inteira rir da Limão.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -1.1,
+     "z": 0,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "rindo"
+    },
+    {
+     "id": "limao_av",
+     "x": 0.1,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "chorar",
+     "expr": "triste"
+    },
+    {
+     "id": "sogra",
+     "x": 1.2,
+     "z": -0.2,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "selo": "AMIGO SECRETO DE NATAL",
+   "selo_cor": "#1e8449",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "Combinou com o seu avental, cunhada!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "uva",
+   "props": [
+    {
+     "tipo": "vassoura",
+     "mao": "uva:esq"
+    }
+   ]
+  },
+  {
+   "texto": "Eu passei o dia inteiro fazendo a ceia de vocês...",
+   "cenario": "sala",
+   "cam": "close:limao_av",
+   "atores": [
+    {
+     "id": "limao_av",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "limao_av",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao_av"
+    }
+   ]
+  },
+  {
+   "texto": "Mas ninguém sabia que o presente da Limão ia virar aquela noite do avesso.",
+   "cenario": "sala",
+   "cam": "medio:limao_av",
+   "atores": [
+    {
+     "id": "limao_av",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "limao_av:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Uva, que vergonha! Pede desculpa pra ela agora!",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Desculpa nada! Quero ver o presentinho barato dela.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "E a Limão tinha tirado justamente a sogra, Dona Pêssego.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "feliz"
+    },
+    {
+     "id": "limao_av",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "oferecer",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "limao_av:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Pra mim? Ai, minha filha, não precisava...",
+   "cenario": "sala",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.2,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "sogra",
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "sogra:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Mas quando a Dona Pêssego abriu a caixa... ela travou.",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "O caderno de receitas da minha mãe?! Ele sumiu há vinte anos!",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "sogra",
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "sogra:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Achei num sebo. Reconheci a letra da sua mãe pelas fotos.",
+   "cenario": "sala",
+   "cam": "close:limao_av",
+   "atores": [
+    {
+     "id": "limao_av",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "limao_av"
+  },
+  {
+   "texto": "Você me devolveu a minha mãe... e ganhou uma vassoura?",
+   "cenario": "sala",
+   "cam": "close:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Mas a maior surpresa ainda estava por vir. A Uva ficou pálida.",
+   "cenario": "sala",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "A VERDADE",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Olha o pote do sorteio. Todos os papéis têm o nome da Limão!",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "tremer": true
+  },
+  {
+   "texto": "Era só uma brincadeira! Eu só queria rir um pouco!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "A cunhada tinha armado o sorteio só pra humilhar a Limão na frente de todo mundo.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "sogra"
+    }
+   ]
+  },
+  {
+   "texto": "Então a vassoura fica com quem armou o sorteio!",
+   "cenario": "sala",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "vassoura",
+     "mao": "coco:esq"
+    }
+   ]
+  },
+  {
+   "texto": "E a louça da ceia inteira hoje é sua, mocinha!",
+   "cenario": "sala",
+   "cam": "medio:sogra",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.5,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "apontar",
+     "expr": "determinada"
+    },
+    {
+     "id": "limao",
+     "x": 0.75,
+     "z": 0,
+     "vira": -0.4,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "sogra",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Na noite de Natal, a Uva lavou trinta pratos... sozinha.",
+   "cenario": "cozinha",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "misturar",
+     "expr": "triste"
+    }
+   ],
+   "selo": "MEIA-NOITE",
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "uva:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "zzz",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Limão... amanhã você faz comigo a receita da minha mãe?",
+   "cenario": "cozinha",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "sogra",
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "sogra:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "E você? Perdoava a cunhada ou deixava ela na louça até o Ano Novo? Comenta 🍓 se quer a parte 2!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "sogra",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ]
+  }
+ ]
+}

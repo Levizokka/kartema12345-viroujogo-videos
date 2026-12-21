@@ -472,6 +472,7 @@ function makeProp(tipo) {
   if (tipo === 'carta') { add(RB(0.4, 0.28, 0.01, 0.005), M('#fff8e7', {roughness: 0.9, clearcoat: 0}), 0, 0, 0, g); add(SPH(0.04, 12, 8), M('#c0392b'), 0, 0, 0.01, g).scale.z = 0.3; }
   if (tipo === 'marmita') { add(RB(0.6, 0.22, 0.42, 0.05), M('#d8dde3', {metalness: 0.6, roughness: 0.35}), 0, 0.11, 0, g); add(RB(0.64, 0.06, 0.46, 0.03), M('#e9b44c'), 0, 0.25, 0, g); }
   if (tipo === 'microfone') { add(CYL(0.035, 0.05, 0.35, 12), M('#222'), 0, -0.15, 0, g); add(SPH(0.08, 16, 12), M('#888', {metalness: 0.8, roughness: 0.3}), 0, 0.06, 0, g); }
+  if (tipo === 'vassoura') { add(CYL(0.025, 0.025, 1.3, 10), M('#b07a3a', {roughness: 0.7, clearcoat: 0}), 0, 0.2, 0, g); add(CYL(0.06, 0.2, 0.32, 14), M('#e2b84a', {roughness: 1, clearcoat: 0}), 0, -0.58, 0, g); add(CYL(0.065, 0.065, 0.06, 14), M('#c0392b'), 0, -0.42, 0, g); }
   if (tipo === 'presente') { add(RB(0.45, 0.4, 0.45, 0.04), M('#7b5cd6'), 0, 0.2, 0, g); add(RB(0.47, 0.42, 0.08, 0.02), M('#f2c14e'), 0, 0.2, 0, g); add(RB(0.08, 0.42, 0.47, 0.02), M('#f2c14e'), 0, 0.2, 0, g); }
   return g;
 }
