@@ -54,6 +54,24 @@ MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (
 (nenhum)
 
 ## O que o público gosta
+### ANÁLISE 21/12 05:55 (produção; YT API via Zapier, TT Windsor por vídeo)
+| Vídeo | YT views/curt. | TT views / tempo médio / até o fim |
+|---|---|---|
+| morango_sogra (33 s) | 1550 / 21 | 0 |
+| marmita (2D) | 1311 / 26 | 5 / 6,1 s / 0% |
+| heranca_horta (71 s) | 1239 / 22 | 102 / 9,2 s / 3,4% |
+| uva_garconete (66 s) | 1224 / 30 | 107 / 6,5 s / 2,1% |
+| natal_presente (82 s) | 1178 / 20 | 71 / 3,4 s / 1,2% |
+| sogra_pudim (88 s) | 1131 / 21 | 32 / 10,3 s / 0% |
+| chefe_estagiario (82 s) | 1051 / 17 | 66 / 9,2 s / 1,2% |
+| sogra_casamento (84 s, elenco/capa nova) | 658 / 14 em 7 h | 0 (recém) |
+| sogra_madrugada / sogra_colar / sogra_gerente | 1 / 1 / 4 | 68 / 19 / 72 |
+| LONGO sogra_ep1 | 0 | 17 / 18,1 s |
+CONCLUSÕES 21/12:
+1. O YouTube VOLTOU a distribuir assim que mudou elenco e capa (sogra_casamento 658 em 7 h, depois de 3 uploads seguidos da mesma sogra Pêssego com ~0). Confirma: repetição de personagem/layout trava a distribuição. Elenco e capa novos em TODO vídeo.
+2. TikTok continua 3-10 s de tempo médio e 0 comentários. Os vídeos de hoje são os primeiros com punch + 62-70 s: medir.
+3. Ainda 1 comentário no total (YT morango). Teste de hoje: PARTE 1 com "escolhe o final 1 ou 2".
+4. Pesquisa 21/12: novelas de frutas seguem no padrão barraco + romance + traição (Moranguete/Abacatudo; matérias CNN Brasil, O Povo); microdramas verticais seguem crescendo (Meio & Mensagem, Exame). Enredo nº 1 (traição/triângulo) ainda não tinha sido usado pelo canal.
 ### ANÁLISE TIKTOK 21/12 00:30 (pedido do Levi: "por que o TikTok não está dando certo, aplique uma melhoria")
 Dados Windsor por vídeo: 12 vídeos, 0 seguidores, 21 curtidas no total, 0 comentários, 0 compartilhamentos. Views: 0-107 (heranca 102, uva 107, gerente 72, natal 71, madrugada 67, chefe 66, pudim 32, colar 19, longo 17).
 - NÃO é shadowban: 94-100% das views vêm do "Para Você". O TikTok mostra cada vídeo para um teste de ~20-100 pessoas e PARA de distribuir porque elas saem na hora.
@@ -79,6 +97,8 @@ Enredos campeões, em ordem de uso:
 6. SEGREDO DE FAMÍLIA: filho que não é do marido, irmãs trocadas, herança/testamento surpresa.
 7. FOFOQUEIRA VILÃ (banana fofoqueira): espalha mentira, separa casal, é desmascarada no fim.
 8. GRÁVIDA/BEBÊ-FRUTA: "o bebê é de quem?" (sem nada sexual explícito).
+9. (21/12) "A OUTRA ERA EU": a traída descobre que ela é que era a amante; as duas se unem contra o traidor (variação do nº 1 que divide o público: "quem é a vítima?").
+10. (21/12) MESMO JANTAR/MESMO DIA: o traidor marca as duas no mesmo lugar e hora sem saber que elas se conhecem (variação do nº 1/5, ótimo para "escolhe o final").
 Formato que viraliza: gancho nos 3 primeiros segundos (entendível sem som, com legenda); apresentação do casal → conflito/traição → barraco → reviravolta → GANCHO "parte 2"; uma virada forte no meio e final rápido; papéis mudam (a banana pode ser galã num vídeo e vilã no outro); legenda "Segue para a parte 2" e "De que casal você é? Comenta 🍓 ou 🍌"; enquete de votação; lição de moral curta no fim (TeleKwai).
 EVITAR (fez a Fruit Love Island ser removida do TikTok): violência contra mulher, assédio, cenas sexuais, racismo. Brigar, gritar, jogar água/bolo, flagrar e humilhar com palavras pode.
 Produção: a cada vídeo, escreva em "Próximos" de qual enredo nº veio ("enredo 1 traição") para a postagem medir qual dá mais views.
@@ -180,7 +200,15 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-(vazio: o vídeo antigo cunhada_vassoura foi para a Reserva por pedido do Levi 21/12 — só ideias novas. A produção das 5:50 põe o próximo.)
+1. virou_o_jogo_traicao_dentista.mp4 (3D frutas, PARTE 1; Maçã descobre o contato "Dentista" no celular do namorado Pera, é a melhor amiga Melancia, que é NOIVA dele há 2 anos: "a outra é você"; ele marcou jantar com as duas no mesmo restaurante; termina sem resolver: "escolhe o final 1 ou 2")
+   - Título YT: Ele namorava as DUAS... e marcou jantar com elas no mesmo restaurante 😱 Qual final você escolhe? (Parte 1) #shorts
+   - Duração: 63,7 s
+   - enredo nº 1 (traição/triângulo, variações 9 e 10); teste: 1º vídeo PARTE 1 com "escolhe o final 1 ou 2" + abertura OBJETO MISTERIOSO (celular, quarto à noite) + cenário novo "restaurante" (parede vinho) + protagonista Maçã (nova)
+   - Capa: virou_o_jogo_traicao_dentista_capa.jpg (Pera em choque, close, fundo vinho, "AS DUAS NO MESMO JANTAR", tag TRAIÇÃO; já no 1º quadro do mp4)
+   - Legenda: "Quem é 'amor' no celular do MEU namorado?!" 😱 O contato se chamava "Dentista"... e era a melhor amiga dela 📱🍎 E o pior: a Melancia era NOIVA dele há 2 anos. Quem é a vítima aqui? Ele abriu a caixinha e falou UM nome... VOCÊ escolhe o final: 1️⃣ ele escolhe a Maçã ou 2️⃣ as duas largam ele na mesa? Comenta 1 ou 2 👇 Segue pra parte 2 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #traicao #melhoramiga
+   - Legenda TikTok: Ele namorava as duas 😱 Final 1 ou 2? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Quem é "amor" no celular do MEU namorado?!
+   - PARTE 2 (a próxima produção faz ANTES de qualquer outra história; json base gerador3d/historias/traicao_dentista.json, copie o elenco inteiro): veja nos comentários (IG/FB/YT/TT) se ganhou 1 ou 2; sem comentários, use o 2. Abrir com "Na parte 1..." (1 cena: as duas na mesa, Pera com a caixinha) e revelar o nome que ele falou. Final 1: ele diz "Maçã" → a Melancia ri e mostra que o anel na caixinha era o DELA (anel da avó dela que ele "pegou emprestado") → Maçã devolve a caixinha e sai com a Melancia. Final 2: ele diz "Melancia" → as duas se levantam juntas, o garçom Seu Coco traz a conta só pra ele (jantar caro das duas) e elas saem rindo; 6 meses depois as duas abrem um negócio juntas e o Pera aparece pedindo emprego. Fechar com pergunta SIM/NÃO ("Você perdoava a amiga?").
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.

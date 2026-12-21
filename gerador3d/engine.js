@@ -435,6 +435,25 @@ function buildSet(name, opts = {}) {
     const l = new THREE.PointLight('#ffcc88', 7, 7, 1.6); l.position.set(0.1, 1.6, -2.4); g.add(l);
     add(SPH(0.22, 20, 14), M('#fff1c4', {emissive: '#ffcc66', emissiveIntensity: 1.2}), 0.1, 1.15, -2.5, g);
   }
+  if (name === 'restaurante') {
+    // 21/12: restaurante chique à noite (parede vinho, mesa com toalha, velas, luzinhas)
+    S.bg = '#3a1420'; S.sunI = 1.3; S.hemi = 0.35; S.env = 0.4; S.sun = [-3, 6, 5];
+    wood(g, '#6b3f26'); wallP(g, opts.parede || '#7a2338');
+    add(RB(30, 1.4, 0.1, 0.03), M('#4a1222', {roughness: 0.6}), 0, 0.7, -3.12, g);
+    add(RB(4.6, 0.9, 0.12, 0.06), M('#1a1a1a'), 0, 4.6, -3.08, g);
+    add(new THREE.PlaneGeometry(4.3, 0.7), new THREE.MeshBasicMaterial({map: textTex(opts.placa || 'RESTAURANTE', '#1a1a1a', '#f2c14e')}), 0, 4.6, -3.0, g);
+    for (let x = -6; x <= 6; x += 0.6) { const b = add(SPH(0.07, 10, 8), new THREE.MeshBasicMaterial({color: '#ffe08a'}), x, 3.7 + Math.sin(x * 1.3) * 0.18, -3.0, g); b.castShadow = false; }
+    const tb = new THREE.Group(); tb.position.set(0, 0, -1.9); g.add(tb);
+    add(CYL(0.9, 0.9, 0.06, 40), M('#ffffff', {roughness: 0.9, clearcoat: 0}), 0, 1.05, 0, tb);
+    add(CYL(0.92, 0.75, 0.5, 40, 1, true), M('#fdfbf7', {roughness: 0.9, clearcoat: 0, side: THREE.DoubleSide}), 0, 0.8, 0, tb);
+    add(CYL(0.08, 0.12, 0.8, 16), M('#3a2a1a'), 0, 0.4, 0, tb);
+    for (const s of [-0.3, 0.3]) { add(CYL(0.03, 0.03, 0.22, 10), M('#fff8e0'), s * 0.6, 1.19, 0.1, tb); const fl = add(SPH(0.04, 10, 8), new THREE.MeshBasicMaterial({color: '#ffb347'}), s * 0.6, 1.33, 0.1, tb); fl.scale.y = 1.6; }
+    for (const s of [-1, 1]) { const gl = add(CYL(0.07, 0.03, 0.14, 16), new THREE.MeshPhysicalMaterial({color: '#ffffff', transmission: 0.9, roughness: 0.05, transparent: true, opacity: 0.4}), s * 0.45, 1.25, 0.3, tb); add(CYL(0.012, 0.012, 0.12, 8), M('#dddddd'), s * 0.45, 1.13, 0.3, tb); add(CYL(0.06, 0.06, 0.05, 16), M('#8e1b34'), s * 0.45, 1.22, 0.3, tb); }
+    add(SPH(0.12, 14, 10), M('#e84a5f'), 0, 1.15, -0.25, tb);
+    for (const x of [-4.2, 4.2]) { add(CYL(0.7, 0.7, 0.05, 30), M('#ffffff', {roughness: 0.9, clearcoat: 0}), x, 1.05, -2.5, g); add(CYL(0.08, 0.12, 1.0, 14), M('#3a2a1a'), x, 0.5, -2.5, g); }
+    for (const x of [-2.6, 2.6]) { const l = new THREE.PointLight('#ffcc88', 5, 8, 1.5); l.position.set(x, 4.2, -0.5); g.add(l); add(CYL(0.01, 0.01, 1.2, 6), M('#222'), x, 5.4, -0.8, g); add(CYL(0.15, 0.35, 0.3, 20, 1, true), M('#1a1a1a', {side: THREE.DoubleSide}), x, 4.7, -0.8, g); add(SPH(0.1, 12, 10), new THREE.MeshBasicMaterial({color: '#fff1c4'}), x, 4.58, -0.8, g); }
+    plant(g, 5.0, 0, -2.7, 1.5);
+  }
   if (name === 'piscina') {
     S.bg = '#8fd3ff'; S.sunI = 2.9; S.hemi = 0.8;
     const deck = add(new THREE.PlaneGeometry(30, 30), M('#e9dcc4', {roughness: 0.8, clearcoat: 0}), 0, 0, 4, g); deck.rotation.x = -Math.PI / 2; deck.castShadow = false;
