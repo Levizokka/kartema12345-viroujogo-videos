@@ -1,5 +1,7 @@
 # Gerador 3D (estilo novelinha de frutas)
 
+> REGRA MÁXIMA 21/12 (Levi): só ideias NOVAS. Leia primeiro o topo do FILA.md e as seções "TEMAS QUE MAIS DÃO VIEWS NA INTERNET", "ANÁLISE TIKTOK 21/12" e "DIREÇÃO DO LEVI 21/12". Proibido sogra x nora, Dona Pêssego/Limão, cunhada e Natal. Curtos 62-70 s. As regras abaixo continuam valendo para capa, variedade e técnica, mas onde falarem de tema (sogra, rodízio antigo) vale a REGRA MÁXIMA.
+
 ## REGRAS DE VARIEDADE E CAPA (20/12/2026, OBRIGATÓRIAS)
 Bronca do Levi em 20/12: "você tá colocando praticamente o mesmo vídeo... a foto do vídeo é literalmente a mesma antes de abrir... seja profissional". Os 4 vídeos de 20/12 abriram com o MESMO quadro (close da Dona Pêssego brava, fundo rosa, título apagado), e o 1º quadro é a capa no TikTok, no Facebook e no Instagram. Nunca mais repetir isso.
 

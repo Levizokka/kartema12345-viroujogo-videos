@@ -1,5 +1,10 @@
 # Fila de postagens - Virou o Jogo
 
+> **REGRA MÁXIMA (Levi, 21/12 madrugada): "Aplique tudo para os próximos vídeos, não use a mesma ideia antiga, somente as novas."**
+> A partir de 21/12, TODO vídeo novo (curto e longo) segue SÓ estas seções: "TEMAS QUE MAIS DÃO VIEWS NA INTERNET", "ANÁLISE TIKTOK 21/12", "DIREÇÃO DO LEVI 21/12 PARA OS CURTOS" e "Longos - DIREÇÃO DO LEVI 21/12".
+> PROIBIDO a partir de agora: sogra x nora, Dona Pêssego/Limão, cunhada, presente de Natal, sabotagem de comida, e continuar a série longa "A Sogra Pêssego" (ENCERRADA). As regras antigas ("~70% sogra", "cena 1 = grito em close", alvo 65-80 s etc.) NÃO valem mais; servem só como histórico de métricas.
+> Cada vídeo novo: enredo copiado de um tema viral (traição, troca de par, reality na mansão com votação, bilionário secreto, vingança da traída, segredo de família, fofoqueira vilã), elenco e cenário novos, 62-70 s, punch de câmera no gancho, feito para comentar (SIM/NÃO, escolhe o final 1 ou 2, Parte 2).
+
 Link público de cada vídeo: https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/ARQUIVO.mp4
 
 ## LIMPEZA (pedido do Levi 21/12: "os vídeos com menos de 100 views você apaga"; escolheu "48 h, sem TikTok")
@@ -82,7 +87,7 @@ Produção: a cada vídeo, escreva em "Próximos" de qual enredo nº veio ("enre
 - Ritmo de filme comprimido: flash-forward do clímax nos 3 primeiros segundos → 2 viradas (~25 s e ~50 s) → reviravolta final.
 - FEITO PARA COMENTAR: pergunta que divide opinião ("Ela devia perdoar? Comenta SIM ou NÃO"), "escolhe o final: 1 ou 2" com PARTE 2 seguindo o mais votado, vilão que dá raiva, pista escondida ("quem percebeu o detalhe? 👀"), título e legenda com pergunta.
 - MELHORAR TODO DIA: a cada produção, leia as métricas mais recentes desta seção e mude pelo menos 1 coisa em relação ao último vídeo com base no que foi melhor/pior (abertura, tema, capa, duração, pergunta final). Anote na linha do vídeo em "Próximos" o que foi testado ("teste: ...") para a postagem medir.
-### REGRAS 20/12 21h (bronca do Levi: "praticamente o mesmo vídeo", capa igual) — VALEM MAIS QUE AS ANTERIORES
+### (HISTÓRICO, substituído pela REGRA MÁXIMA de 21/12) REGRAS 20/12 21h
 Ver gerador3d/FORMATO.md "REGRAS DE VARIEDADE E CAPA". Resumo: capa própria em todo vídeo (momento da revelação + 3-6 palavras grandes); abertura nunca igual às 3 anteriores (flagra, flash-forward, objeto misterioso; close gritando no máx. 1 a cada 3); cenário/cor de fundo e protagonista diferentes a cada vídeo; temas em rodízio (máx. 2 sogras seguidas; traição/flagra, segredo de família/DNA, dinheiro/vizinha); ~2 em cada 5 em PARTE 1/PARTE 2 com cliffhanger; título no topo sem fade (corrigido no engine.js).
 Diagnóstico: natal_presente, sogra_pudim, sogra_madrugada, sogra_colar e sogra_casamento abriram com close da sogra de óculos brava em fundo rosa e o mesmo layout; no perfil pareciam o mesmo vídeo. A regra "cena 1 = fala de conflito em close" (19/12) virou fórmula repetida: agora é só 1 das 4 aberturas.
 ### Métricas 20/12 22:58 (YT API via Zapier)
@@ -175,11 +180,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-1. virou_o_jogo_cunhada_vassoura.mp4 (3D frutas, cunhada Uva x Limão, amigo secreto de Natal armado: vassoura x caderno de receitas da mãe da sogra; sogra Pêssego vira aliada; abertura FLAGRA em dupla, parede verde; 83 s. A PRÓXIMA produção NÃO deve ser sogra/cunhada: traição/flagra, DNA/segredo ou trabalho/vizinha)
-   - Título YT: A cunhada deu uma VASSOURA pra ela no amigo secreto... mas o sorteio era armado 😱🎄 #shorts
-   - Duração: 83 s
-   - Capa: virou_o_jogo_cunhada_vassoura_capa.jpg (Uva em choque, "O SORTEIO ERA ARMADO?"; já está no 1º quadro do mp4)
-   - Legenda: "Toma! Presente perfeito pra empregada da família!" 😱 A cunhada Uva humilhou a Limão no amigo secreto de Natal... mas o presente da Limão fez a sogra chorar 🎁 E o pote do sorteio escondia um segredo 👀 Você perdoava essa cunhada ou deixava ela na louça até o Ano Novo? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #cunhada #natal
+(vazio: o vídeo antigo cunhada_vassoura foi para a Reserva por pedido do Levi 21/12 — só ideias novas. A produção das 5:50 põe o próximo.)
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
@@ -200,12 +201,17 @@ Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_or
 ### Longos - Métricas
 (primeira coleta na próxima execução, 21/12 16:10)
 ### Longos - Séries em andamento
-- SÉRIE "A Sogra Pêssego" (json base: gerador3d/historias/longo_sogra_ep1.json; copie o bloco "elenco" inteiro para manter roupas/vozes)
+- SÉRIE "A Sogra Pêssego" — ENCERRADA em 21/12 (pedido do Levi: só ideias novas; não fazer Ep. 2). Próxima série longa: enredo de filme/tema viral (ver DIREÇÃO 21/12), elenco novo. (json base: gerador3d/historias/longo_sogra_ep1.json; copie o bloco "elenco" inteiro para manter roupas/vozes)
   - Elenco: Dona Pêssego (sogra, vestido roxo, óculos, pf_dora 0.93), Limão (nora, vestido amarelo + avental, laço verde, pf_dora 1.08), Abacaxi (marido, camisa azul + gravata, pm_alex 1.0), Uva (cunhada, filha favorita, vestido rosa, pf_dora 1.12), Tio Coco (bigode, camisa laranja, pm_santa 1.05), Seu Melancia (homem de terno, óculos, bigode, pm_santa 0.9). Narrador pf_dora 1.0.
   - Ep. 1 (feito 20/12, 230 s): a sogra chega com 5 malas dizendo que a casa está em reforma; toma a cozinha, some com a foto do casamento, a Uva a apoia; no aniversário do Abacaxi ela troca sal por açúcar e põe pimenta na feijoada da Limão; Limão é humilhada, mas o celular que gravava a receita na pia flagrou tudo; ela mostra o vídeo no café da manhã, a família fica do lado dela, vídeo dá 100 mil views. Gancho: Seu Melancia aparece: "A casa dela não está em reforma... aquela casa agora é minha." Sogra: "Melancia?! Você não devia ter vindo aqui!"
   - Plano Ep. 2: abrir com "Antes..." (10-15 s: malas, feijoada sabotada, vídeo, Melancia na porta). Revelar que Melancia é o ex-noivo da sogra de 30 anos atrás; ela perdeu a casa porque apostou tudo numa loja de doces falsa/empréstimo e tem vergonha; ela ainda tenta sabotar a Limão (ex.: esconde a carta). Virada: Limão descobre que pode ajudar (receitas do canal viram negócio) e Melancia propõe um acordo. Gancho p/ Ep. 3: Melancia revela que a Uva sabia de tudo. Série prevista: 3-4 episódios.
 
 ## Reserva (2D antigo - postar só se não houver vídeo 3D pronto)
+0. virou_o_jogo_cunhada_vassoura.mp4 (IDEIA ANTIGA: postar SÓ em emergência, se não houver vídeo novo; preferir a ele antes dos 2D) (3D frutas, cunhada Uva x Limão, amigo secreto de Natal armado: vassoura x caderno de receitas da mãe da sogra; sogra Pêssego vira aliada; abertura FLAGRA em dupla, parede verde; 83 s. A PRÓXIMA produção NÃO deve ser sogra/cunhada: traição/flagra, DNA/segredo ou trabalho/vizinha)
+   - Título YT: A cunhada deu uma VASSOURA pra ela no amigo secreto... mas o sorteio era armado 😱🎄 #shorts
+   - Duração: 83 s
+   - Capa: virou_o_jogo_cunhada_vassoura_capa.jpg (Uva em choque, "O SORTEIO ERA ARMADO?"; já está no 1º quadro do mp4)
+   - Legenda: "Toma! Presente perfeito pra empregada da família!" 😱 A cunhada Uva humilhou a Limão no amigo secreto de Natal... mas o presente da Limão fez a sogra chorar 🎁 E o pote do sorteio escondia um segredo 👀 Você perdoava essa cunhada ou deixava ela na louça até o Ano Novo? 👇 Comenta 🍓 se quer a parte 2! Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #cunhada #natal
 1. virou_o_jogo_videogame.mp4
    - Título YT: A mãe jogou o videogame no lixo... hoje ele paga a conta de luz 🎮 #shorts
    - Legenda: "Isso não vai te levar a lugar nenhum" 🎮 Ele tirou o videogame do lixo e provou o contrário 😂 Marca alguém que já ouviu isso! #gamer #superação #historias #youtuber #virouojogo
