@@ -226,6 +226,7 @@ Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postad
 Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.
 Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_organic_create_video_post), Instagram (vira Reel longo, até 15 min) e TikTok pelo Buffer se aceitar (até 10 min).
 ### Longos - Referências do Levi
+- 21/12 18:00: Levi mandou https://www.facebook.com/share/r/1JZkQ4DnpB/ com "analise isso". O Facebook bloqueia leitura automática (robots) e esta sessão não tem navegador: conteúdo NÃO visto. Pedido ao Levi: print/legenda/descrição. Quando vier, anotar aqui tema, gancho, ritmo, duração, views/comentários e aplicar nos curtos e longos.
 - 21/12 (madrugada): Levi mandou https://www.instagram.com/reel/DhMDyhZSmkW/ e disse: "vídeos assim são bons também, use essas ideias de histórias longas". O Instagram bloqueia leitura automática (não deu para ver o conteúdo). Pedido ao Levi: colar a legenda ou descrever a história/print. Quando ele descrever, anotar aqui o formato (tema, ritmo, ganchos) e usar nos próximos episódios/séries longas.
 ### Longos - DIREÇÃO DO LEVI 21/12 (vale mais que o plano antigo)
 "Histórias longas, baseadas em coisas de filmes, vídeos que façam as pessoas comentarem."
