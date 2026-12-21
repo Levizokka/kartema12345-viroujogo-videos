@@ -63,14 +63,22 @@ async def run(name, mode):
         voices.append((s, sr)); envs.append(envelope(s, sr))
         durs.append(len(s) / sr + (2.6 if i == n - 1 else 0.4) + sh.get("pausa", 0))
     async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path=shutil.which("google-chrome") or None,
+        st = {}
+        async def abrir():
+            # 21/12: depois de ~15-20 cenas no mesmo Chrome o WebGL (swiftshader) começa a acumular quadros
+            # (tela cinza/branca com legendas fantasmas). Por isso o navegador é reaberto a cada RESTART cenas.
+            if st.get("b"): await st["b"].close()
+            st["b"] = await p.chromium.launch(executable_path=shutil.which("google-chrome") or None,
                                     args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
-        pg = await b.new_page(viewport={"width": 1080, "height": 1920})
-        pg.on("pageerror", lambda e: print("ERRO JS:", e))
-        await pg.goto("http://localhost:8765/engine.html")
-        await pg.wait_for_function("window.__ready===true", timeout=120000)
-        await pg.evaluate("s=>window.setup(s)", story)
+            st["pg"] = await st["b"].new_page(viewport={"width": 1080, "height": 1920})
+            st["pg"].on("pageerror", lambda e: print("ERRO JS:", e))
+            await st["pg"].goto("http://localhost:8765/engine.html")
+            await st["pg"].wait_for_function("window.__ready===true", timeout=120000)
+            await st["pg"].evaluate("s=>window.setup(s)", story)
+        await abrir()
+        RESTART = int(os.environ.get("RESTART", "10")); feitas = 0
         async def grab(i, t, amp):
+            pg = st["pg"]
             u = await pg.evaluate("a=>window.frame(a[0],a[1],a[2],a[3],a[4])", [i, t, durs[i], amp, i == n - 1])
             return base64.b64decode(u.split(",", 1)[1])
         if mode == "still":
@@ -85,11 +93,15 @@ async def run(name, mode):
             sheet = Image.new("RGB", (270 * cols, 480 * rows), "black")
             for k, im in enumerate(tiles): sheet.paste(im, ((k % cols) * 270, (k // cols) * 480))
             sheet.save(f"{HERE}/out/prev_{name}.jpg", quality=90)
-            await b.close(); return
+            await st["b"].close(); return
         files = []
+        PART = os.environ.get("PART")
         for i in range(n):
+            if PART and i % int(PART.split("/")[1]) != int(PART.split("/")[0]): continue
             if os.path.exists(f"{od}/c{i}.mp4"):
                 files.append(f"c{i}.mp4"); continue
+            if feitas and feitas % RESTART == 0: await abrir()
+            feitas += 1
             tmp = f"{od}/c{i}.tmp.mp4"
             pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-",
                                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
@@ -102,7 +114,8 @@ async def run(name, mode):
             if pr.wait() == 0:
                 os.replace(tmp, f"{od}/c{i}.mp4"); files.append(f"c{i}.mp4")
             print(f"cena {i+1}/{n} ok", flush=True)
-        await b.close()
+        await st["b"].close()
+    if PART: print("parte pronta", PART); return
     open(f"{od}/lista.txt", "w").write("".join(f"file '{f}'\n" for f in files))
     sr = voices[0][1]; total = sum(int(round(d * FPS)) for d in durs) / FPS
     vo = np.zeros(int(total * sr) + sr); pos = 0.0

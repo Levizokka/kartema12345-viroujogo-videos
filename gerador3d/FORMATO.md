@@ -55,3 +55,4 @@ REGRA DE MONETIZAÇÃO: todo vídeo precisa ter MAIS DE 1 MINUTO (alvo 62-70 s),
 
 ## Conferir cenas quebradas
 Se o sistema matar o chrome por falta de memória no meio do render, algumas cenas saem pretas ou brancas/borradas mesmo com "ok" no log. Antes de publicar, meça o brilho de cada cena (ffmpeg -vf fps=2,scale=60:-1 -f rawvideo -pix_fmt gray) e apague/regere as cN.mp4 com quadros muito escuros (<60) ou estourados no branco.
+ATENÇÃO (21/12, longo_mansao_ep1): num render longo o Chrome/WebGL degrada depois de ~15-20 cenas na mesma sessão: a imagem vai ficando cinza e depois um círculo branco com legendas "fantasmas" sobrepostas (o brilho médio NÃO acusa, fica ~160). Por isso o render.py agora reabre o navegador a cada 10 cenas (RESTART=10, mude por variável de ambiente). Mesmo assim, confira a fração de pixels brancos (>245) no meio de cada cN.mp4: acima de 0,3 é cena quebrada.

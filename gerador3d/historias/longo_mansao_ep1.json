@@ -1,0 +1,1747 @@
+{
+ "titulo_topo": "ELE COMBINOU TUDO COM A EX? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 PRO EP. 2!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.1
+ },
+ "cenarios": {
+  "fachada": {
+   "placa": "MANSÃO TROPICAL"
+  },
+  "sala": {
+   "parede": "#bfe8e0",
+   "ceu": "#ffb4a2"
+  },
+  "cozinha": {
+   "parede": "#ffe8a3"
+  },
+  "quarto": {},
+  "piscina": {}
+ },
+ "capa": {
+  "cena": 39,
+  "t": 0.6,
+  "texto": "ELE COMBINOU TUDO COM A EX?",
+  "tag": "REALITY EP. 1",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "vestido",
+   "roupa_cor": "#e63946",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#9b1d2a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "laranjo": {
+   "nome": "Laranjo",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#3a86ff",
+   "calca_cor": "#f1f1f1",
+   "manga_curta": true,
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "sobrancelha": true,
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "uvinha": {
+   "nome": "Uvinha",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#f72585",
+   "cilios": true,
+   "batom": true,
+   "oculos": true,
+   "colar": true,
+   "sapato": "#7a0b44",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.15
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#ffffff",
+   "calca_cor": "#264653",
+   "manga_curta": true,
+   "sapato": "#264653",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 0.95
+  },
+  "coco": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#1b1b2f",
+   "calca_cor": "#1b1b2f",
+   "terno": true,
+   "gravata": "#f2c14e",
+   "bigode": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.0
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Você combinou TUDO com ela antes do programa?!",
+   "cenario": "piscina",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Amor, não é o que parece!",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uvinha",
+     "x": 0.7,
+     "z": 0,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "laranjo"
+  },
+  {
+   "texto": "Mas tudo começou três dias antes...",
+   "cenario": "fachada",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.6,
+     "z": 0.2,
+     "vira": 0.3,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "laranjo",
+     "x": 0.6,
+     "z": 0.2,
+     "vira": -0.3,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "3 DIAS ANTES",
+   "selo_cor": "#3a86ff"
+  },
+  {
+   "texto": "Bem-vindos à Mansão Tropical! O reality dos casais!",
+   "cenario": "fachada",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "O prêmio: um milhão para o casal que sobreviver!",
+   "cenario": "fachada",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    },
+    {
+     "tipo": "dinheiro",
+     "x": 0.9,
+     "y": 1.1,
+     "z": 0.4,
+     "escala": 1.4
+    }
+   ],
+   "punch": true,
+   "selo": "R$ 1 MILHÃO",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "Morango e Laranjo, juntos há dois anos.",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "laranjo",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "apaixonada"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Ninguém separa a gente. Nem um milhão!",
+   "cenario": "fachada",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Só tem uma regra: se separar, sai sem nada.",
+   "cenario": "fachada",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Na casa, eles conheceram o Abacaxi. Solteiro e muito simpático.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0,
+     "vira": -0.4,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "morango",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Prazer, Morango. Se cansar dele, tô por aqui.",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Ih, pode esquecer, parceiro.",
+   "cenario": "sala",
+   "cam": "medio:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "laranjo"
+  },
+  {
+   "texto": "Primeira noite: tudo perfeito.",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.5,
+     "z": 0,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "laranjo",
+     "x": 0.5,
+     "z": 0,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "laranjo"
+    }
+   ],
+   "selo": "NOITE 1",
+   "selo_cor": "#6a4c93"
+  },
+  {
+   "texto": "Mas o Laranjo não largava o celular.",
+   "cenario": "quarto",
+   "cam": "medio:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranjo:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Com quem você tá falando a essa hora?",
+   "cenario": "quarto",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Com a minha mãe, amor. Dorme.",
+   "cenario": "quarto",
+   "cam": "close:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "laranjo",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranjo:dir"
+    }
+   ]
+  },
+  {
+   "texto": "No dia seguinte, o Seu Coco reuniu todo mundo na piscina.",
+   "cenario": "piscina",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": -0.5,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "feliz"
+    },
+    {
+     "id": "morango",
+     "x": -1.6,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    },
+    {
+     "id": "laranjo",
+     "x": -0.7,
+     "z": 0.4,
+     "vira": 0.2,
+     "pose": "parada",
+     "expr": "neutra"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.4,
+     "z": 0.3,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "neutra"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "DIA 2",
+   "selo_cor": "#f4a261"
+  },
+  {
+   "texto": "Atenção! Tem uma participante surpresa chegando!",
+   "cenario": "piscina",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "E ela entrou como se fosse a dona da casa.",
+   "cenario": "piscina",
+   "cam": "medio:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 1.6,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "convencida",
+     "x_fim": 0,
+     "anda_ini": 0,
+     "anda_dur": 1.6
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "uvinha"
+    }
+   ]
+  },
+  {
+   "texto": "Uvinha?!",
+   "cenario": "piscina",
+   "cam": "close:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranjo",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranjo"
+    }
+   ]
+  },
+  {
+   "texto": "Oi, todo mundo! Eu sou a Uvinha.",
+   "cenario": "piscina",
+   "cam": "medio:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "uvinha"
+  },
+  {
+   "texto": "Espera... como você sabia o nome dela?",
+   "cenario": "piscina",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango",
+   "punch": true
+  },
+  {
+   "texto": "Ela... ela tem cara de Uvinha, ué.",
+   "cenario": "piscina",
+   "cam": "medio:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "laranjo"
+  },
+  {
+   "texto": "Quem percebeu? Ele falou o nome dela antes dela se apresentar. 👀",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "uvinha",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "PERCEBEU? 👀",
+   "selo_cor": "#e76f51"
+  },
+  {
+   "texto": "Eu vim pra ganhar. E eu sempre consigo o que eu quero.",
+   "cenario": "piscina",
+   "cam": "close:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uvinha"
+  },
+  {
+   "texto": "Ela olhou direto pro Laranjo quando disse isso.",
+   "cenario": "piscina",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Na cozinha, a Uvinha não perdeu tempo.",
+   "cenario": "cozinha",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "laranjo",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "bolo",
+     "x": -0.2,
+     "y": 1.0,
+     "z": 0.6,
+     "escala": 0.7
+    }
+   ]
+  },
+  {
+   "texto": "Fiz aquele bolo que você ama, Laranjinho.",
+   "cenario": "cozinha",
+   "cam": "medio:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    }
+   ],
+   "fala": "uvinha",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "uvinha"
+    }
+   ]
+  },
+  {
+   "texto": "Aquele que ele ama? Vocês se conhecem?!",
+   "cenario": "cozinha",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Chute! Todo mundo ama bolo!",
+   "cenario": "cozinha",
+   "cam": "medio:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "uvinha",
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "uvinha:dir"
+    }
+   ]
+  },
+  {
+   "texto": "O Abacaxi viu tudo do canto da cozinha.",
+   "cenario": "cozinha",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Morango, abre o olho. Aí tem coisa.",
+   "cenario": "cozinha",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "pensar",
+     "expr": "determinada"
+    },
+    {
+     "id": "morango",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "E você? Quer o quê? Separar a gente pra ficar comigo?",
+   "cenario": "cozinha",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Eu só não gosto de ver gente boa sendo enganada.",
+   "cenario": "cozinha",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Hora do desafio: o Celular da Verdade!",
+   "cenario": "sala",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "DESAFIO",
+   "selo_cor": "#8338ec",
+   "punch": true
+  },
+  {
+   "texto": "Vou ler a última mensagem de cada um. Em voz alta.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": -0.6,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "convencida"
+    },
+    {
+     "id": "morango",
+     "x": -1.8,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    },
+    {
+     "id": "laranjo",
+     "x": -0.9,
+     "z": 0.4,
+     "vira": 0.2,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uvinha",
+     "x": 0.9,
+     "z": 0.4,
+     "vira": -0.2,
+     "pose": "parada",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.8,
+     "z": 0.3,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "O Laranjo ficou branco.",
+   "cenario": "sala",
+   "cam": "close:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "Peraí, isso não tava no contrato!",
+   "cenario": "sala",
+   "cam": "medio:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "laranjo"
+  },
+  {
+   "texto": "Tava sim, letra miudinha. Mensagem do Laranjo...",
+   "cenario": "sala",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Enviada uma semana antes do programa...",
+   "cenario": "sala",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "1 SEMANA ANTES",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Pra Uva: me espera lá dentro. Do jeito que a gente combinou.",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "coco",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ],
+   "selo": "\"ME ESPERA LÁ DENTRO\"",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "A casa inteira ficou em silêncio.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -1.8,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "laranjo",
+     "x": -0.9,
+     "z": 0.4,
+     "vira": 0.2,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "uvinha",
+     "x": 0.9,
+     "z": 0.4,
+     "vira": -0.2,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.8,
+     "z": 0.3,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "Dois anos, Laranjo! Dois anos!",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Eu posso explicar! É sobre o prêmio, não é sobre ela!",
+   "cenario": "sala",
+   "cam": "medio:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "triste"
+    }
+   ],
+   "fala": "laranjo"
+  },
+  {
+   "texto": "Ah, então conta pra ela, Laranjinho. Conta tudo.",
+   "cenario": "sala",
+   "cam": "close:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "uvinha"
+  },
+  {
+   "texto": "Pausa. A Morango devia acreditar nele? Comenta SIM ou NÃO!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "chorar",
+     "expr": "chorando"
+    },
+    {
+     "id": "laranjo",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "oferecer",
+     "expr": "triste"
+    }
+   ],
+   "selo": "SIM OU NÃO?",
+   "selo_cor": "#ff006e",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Naquela noite, a Morango não conseguiu dormir.",
+   "cenario": "quarto",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "triste"
+    }
+   ],
+   "selo": "NOITE 2",
+   "selo_cor": "#6a4c93"
+  },
+  {
+   "texto": "Ou é sobre o prêmio... ou ele mentiu pra mim.",
+   "cenario": "quarto",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Alguém bateu na porta. Era o Abacaxi.",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "choque"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "acenar",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "Não quero te ver chorar. Mas você precisa saber de uma coisa.",
+   "cenario": "quarto",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Fala logo, Abacaxi.",
+   "cenario": "quarto",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Ontem de madrugada eu fui beber água...",
+   "cenario": "quarto",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "E vi os dois na beira da piscina. Cochichando.",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": -0.5,
+     "z": 0,
+     "vira": 0.5,
+     "pose": "parada",
+     "expr": "convencida"
+    },
+    {
+     "id": "uvinha",
+     "x": 0.5,
+     "z": 0,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "MADRUGADA",
+   "selo_cor": "#264653"
+  },
+  {
+   "texto": "Quando ela ganhar o voto do público, a gente divide.",
+   "cenario": "piscina",
+   "cam": "close:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uvinha"
+  },
+  {
+   "texto": "Meio milhão pra cada. Ela nunca vai saber.",
+   "cenario": "piscina",
+   "cam": "close:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "laranjo",
+   "punch": true
+  },
+  {
+   "texto": "Fechado, parceira. Ela é só a minha passagem pra final.",
+   "cenario": "piscina",
+   "cam": "medio:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "laranjo",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "laranjo"
+    }
+   ]
+  },
+  {
+   "texto": "Passagem pra final?! EU sou a passagem?!",
+   "cenario": "quarto",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Eu não tenho prova. Só tenho a minha palavra.",
+   "cenario": "quarto",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi"
+  },
+  {
+   "texto": "Ela não sabia em quem acreditar: no namorado de dois anos...",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "pensar",
+     "expr": "triste"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Ou no solteiro que queria ela pra ele.",
+   "cenario": "quarto",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "apaixonada"
+    }
+   ]
+  },
+  {
+   "texto": "E aí chegou a noite três.",
+   "cenario": "piscina",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -1.0,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    },
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uvinha",
+     "x": 1.0,
+     "z": 0.3,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "NOITE 3",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Você combinou TUDO com ela antes do programa?!",
+   "cenario": "piscina",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, não é o que parece!",
+   "cenario": "piscina",
+   "cam": "close:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranjo"
+  },
+  {
+   "texto": "É exatamente o que parece, Moranguinho.",
+   "cenario": "piscina",
+   "cam": "close:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "uvinha"
+  },
+  {
+   "texto": "Então o Seu Coco apareceu com uma notícia.",
+   "cenario": "piscina",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -1.6,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "choque",
+     "x_fim": 0,
+     "anda_ini": 0,
+     "anda_dur": 1.4
+    }
+   ],
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Atenção! Hoje tem a Troca de Par!",
+   "cenario": "piscina",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "punch": true,
+   "selo": "TROCA DE PAR",
+   "selo_cor": "#ff006e"
+  },
+  {
+   "texto": "Morango: você fica com o Laranjo... ou troca pelo Abacaxi.",
+   "cenario": "piscina",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Se trocar, perde o milhão. Se ficar, pode ser enganada.",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "pensar",
+     "expr": "choque"
+    },
+    {
+     "id": "coco",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Me escolhe, amor. Por nós dois.",
+   "cenario": "piscina",
+   "cam": "close:laranjo",
+   "atores": [
+    {
+     "id": "laranjo",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    }
+   ],
+   "fala": "laranjo"
+  },
+  {
+   "texto": "Eu nunca menti pra você. Escolhe o seu coração.",
+   "cenario": "piscina",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "A Morango respirou fundo e abriu a boca pra responder...",
+   "cenario": "piscina",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "determinada"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Eu escolho...",
+   "cenario": "piscina",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "morango",
+   "pausa": 0.6,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Quem decide é VOCÊ! Comenta 1: ela fica com o Laranjo.",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "laranjo",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    }
+   ],
+   "selo": "1 = LARANJO",
+   "selo_cor": "#3a86ff"
+  },
+  {
+   "texto": "Comenta 2: ela troca pelo Abacaxi e perde o milhão.",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    }
+   ],
+   "selo": "2 = ABACAXI",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "O mais comentado vira o episódio dois. Comenta 1 ou 2!",
+   "cenario": "piscina",
+   "cam": "close:uvinha",
+   "atores": [
+    {
+     "id": "uvinha",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "EP. 2 AMANHÃ",
+   "selo_cor": "#ff006e"
+  }
+ ]
+}
