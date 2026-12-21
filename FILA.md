@@ -17,6 +17,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - Antes de apagar no YouTube, confira status com part=status: se publicStatsViewable=false (caso do Make), corrija e espere mais 24 h em vez de apagar.
 - Se a métrica de uma rede falhar ou vier vazia, NÃO apague (sem dado = não apaga).
 - Na linha do vídeo em "Postados", acrescente "APAGADO <rede> <data> (<views> views)". Liste no relatório das 7:50 o que foi apagado.
+- Checagem 21/12 17:55: heranca (48 h às 17:51) YT 1253, IG ~212, FB alcance ~196 → nada apagado. sogra_gerente (YT 4) faz 48 h às 19:53 e chefe (YT 1170) às 22:52: julgar na postagem das 22:50 (19:50 ainda é cedo para o gerente).
 - Checagem 21/12 12:55: marmita, morango (YT 1549) e uva (YT 1229, IG ~139, FB alcance ~195) já têm 48 h; todos acima de 100 → nada apagado. sogra_gerente (YT 4) chega a 48 h às 19:53 de hoje.
 - Checagem 21/12 00:10: só o marmita (18/12) tinha 48 h; YT 1305, IG 220, FB alcance ~203 → nada a apagar. Primeiros a serem julgados: vídeos de 19/12 a partir de 21/12 07:53 (sogra_gerente está com 4 views no YT).
 
@@ -33,6 +34,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - 2026-12-20 19:53 virou_o_jogo_sogra_colar.mp4 (3D frutas, sogra Pêssego x nora Limão, colar sumido/câmera/Uva culpada, 83 s) | IG 17961034974288566 | FB 1465540023315570_122104277907585538 (vídeo 1210164281539770) | TT 7721523286949088533 (Buffer 6b285c92f2c012c1b788e6bb, sent 19:55) | YT 144wBr8P88w via Make 19:56 (https://www.youtube.com/shorts/144wBr8P88w; 1º envio real do Make, cópia _leve 15 MB; o Make subiu com embeddable=false e publicStatsViewable=false: corrigido 22:58 via Zapier PUT videos?part=status)
 - 2026-12-20 22:52 virou_o_jogo_sogra_casamento.mp4 (3D frutas, sogra Dona Laranja x noiva Morango, motorista dono do salão, 84 s, COM capa própria) | IG 18395293075230289 (cover_url capa) | FB 1465540023315570_122104377843585538 (vídeo 2350775632371394) | TT 7721569460473171221 (Buffer 6b28868b544619e160522ba5, sent 22:54, thumbnailOffset 0) | YT dwK8f6SysVo via Metricool 22:56 (https://www.youtube.com/shorts/dwK8f6SysVo)
 - 2026-12-21 12:53 virou_o_jogo_traicao_dentista.mp4 (3D frutas, enredo 1 traição, PARTE 1 'escolhe o final 1 ou 2', punch, 63,7 s, COM capa própria) | IG 18000109959099321 (cover_url capa) | FB 1465540023315570_122105011005585538 (vídeo 1146532874854100) | TT 7721785975881403669 (Buffer 6b294b6dbf68bf060f616061, sent 12:54, thumbnailOffset 0) | YT M1V0-7XDxxo via Windsor 12:53 (https://www.youtube.com/shorts/M1V0-7XDxxo) | DUPLICADO no IG e FB: a execução das 7:50 também postou (IG 18115841885624038, FB 1465540023315570_122104770411585538, 07:52) e foi cortada pelo limite de uso antes de anotar. Levi pediu 21/12 para NÃO apagar as cópias. Desde 21/12 17:47 as tarefas de postagem fazem conferência ANTI-DUPLICATA antes de postar.
+- 2026-12-21 17:52 virou_o_jogo_traicao_dentista_p2.mp4 (3D frutas, enredo 1 traição/mesmo jantar, PARTE 2 final 2, flash-forward, 64,7 s, COM capa própria) | IG 18149624428590039 (cover_url capa) | FB 1465540023315570_122105268267585538 (vídeo 1724142665985978) | TT Buffer 6b2991b11730e5eff85aa90a (sending 17:53, thumbnailOffset 0; confirmar id) | YT c6-rDnPqZn4 via Buffer 17:53 (https://www.youtube.com/shorts/c6-rDnPqZn4). Anti-duplicata conferida antes (nada saído).
 
 ## CAPA (postagem, desde 20/12 21h)
 Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
@@ -51,11 +53,13 @@ ATENÇÃO 19/12 17:51: o Buffer TAMBÉM limita YouTube a 1 post por dia ("maximu
 Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Canal YouTube conectado no Buffer em 19/12 (id 6b26bfcbb77058c040275b53): YouTube agora vai SEMPRE pelo Buffer, use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
 Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_gerente), Zapier (chefe).
 Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56), Zapier (LONGO sogra_ep1 16:14), Buffer (sogra_madrugada 17:52). Make (sogra_colar 19:56, FUNCIONOU: YT 144wBr8P88w). Metricool de novo (sogra_casamento 22:56, YT dwK8f6SysVo). Dia completo: 6 uploads YT (5 Shorts + 1 longo).
-Uso YouTube 21/12: Windsor (traicao_dentista 12:53). Próximos: Buffer (só após ~17:53), Metricool, Zapier, Make. Obs.: a postagem das 7:50 foi cortada pelo limite de uso, mas CHEGOU a postar o traicao_dentista no IG e no FB (07:52) sem anotar; a das 12:50 postou de novo (duplicado no IG/FB).
+Uso YouTube 21/12: Windsor (traicao_dentista 12:53), Buffer (traicao_dentista_p2 17:53, YT c6-rDnPqZn4). Próximos: Metricool (19:50), Zapier (22:50), Make. Obs.: a postagem das 7:50 foi cortada pelo limite de uso, mas CHEGOU a postar o traicao_dentista no IG e no FB (07:52) sem anotar; a das 12:50 postou de novo (duplicado no IG/FB).
 MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (contagem de views fica escondida). Depois de cada envio pelo Make, corrija com Zapier execute_zapier_write_action(YouTubeV4CLIAPI, _zap_raw_request, tool_name youtube_make_api_mutating_request, method PUT, url https://www.googleapis.com/youtube/v3/videos?part=status, body {id, status:{privacyStatus public, embeddable true, publicStatsViewable true, license youtube, selfDeclaredMadeForKids false}}). Melhor ainda: ajustar o módulo do cenário (embeddable/publicStatsViewable true). Buffer: limite é janela de 24 h (próximo YT pelo Buffer só após ~17:53 de 21/12). Manter ≥1 h entre uploads no YouTube.
 (nenhum)
 
 ## O que o público gosta
+### Métricas 21/12 17:55 (YT API via Zapier)
+YT: traicao_dentista (Parte 1, REGRA MÁXIMA) 219 views/4 curt. em 5 h (bem abaixo do ritmo de sogra_pudim 817 em 5 h e sogra_casamento 658 em 7 h); sogra_casamento 1009 (passou de mil); morango 1554, marmita 1314, heranca 1253, uva 1228, natal 1183, chefe 1170, pudim 1125; gerente 4, madrugada 1, colar 1, LONGO 0. Comentários seguem 1 no total (nenhum no 'final 1 ou 2'). Cedo (<24 h) para concluir; P2 (c6-rDnPqZn4) subiu 17:53.
 ### Métricas 21/12 14:10 (execução extra fora do horário; YT API via Zapier)
 YT: traicao_dentista 54 views em 1h15 (0 curt.); sogra_casamento 927 (voltou a crescer: 697→927); heranca 1249; demais estáveis; sogra_gerente 4, sogra_madrugada 1, sogra_colar 1, LONGO sogra_ep1 0. Todos com status público/embeddable/stats OK. TT traicao confirmado (id 7721785975881403669), métricas ainda 0 no Buffer (atualiza em ~24 h).
 Obs. 14:10: esta tarefa disparou às 14:08 fora do horário; o slot das 12:50 já estava postado, então NÃO postou nada (Reserva guardada para 17:50 se a produção das 15:50 falhar). A 'longo produção' das 6:10 FALHOU por limite de uso do Claude (10:52): sem longo na fila para as 16:10.
@@ -207,15 +211,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-(POSTANDO 21/12 17:5x traicao_dentista_p2: IG 18149624428590039 ok; FB, TT, YT em andamento)
-1. virou_o_jogo_traicao_dentista_p2.mp4 (PARTE 2 do traicao_dentista; produção 21/12 ~15:15)
-   - Título YT: Qual nome ele falou com as DUAS na mesa? O final ninguém esperava 😱 (Parte 2) #shorts
-   - Duração: 64,7 s
-   - enredo nº 1 (traição/mesmo jantar), Parte 2 com o final 2 (sem comentários no 1/2 até 14h); teste: abertura FLASH-FORWARD ("6 meses depois", escritório claro) em vez de celular em close; vilão humilhado com virada dupla (anel roubado da avó + garçom vira gerente dele); pergunta final SIM/NÃO; props novos anel e conta (engine.js).
-   - Capa: virou_o_jogo_traicao_dentista_p2_capa.jpg (Maçã rindo + Melancia, escritório claro, "ELE PEDIU EMPREGO PRAS EX", tag "PARTE 2"; já está no 1º quadro do mp4)
-   - Legenda: "Eu escolho você, Melancia!" 💍 Mas o anel na caixinha era da AVÓ dela 😱 As duas largaram o Pera com a conta de R$ 1.200... e 6 meses depois ele foi pedir emprego pra elas 👀 Elas fizeram certo em contratar o Pera? Comenta SIM ou NÃO 👇 Segue pra parte 2 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #traicao #vingança
-   - Legenda TikTok: Elas fizeram certo em contratar o ex? SIM ou NÃO? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
-   - Título TikTok: Você veio pedir emprego pras suas DUAS ex?!
+(vazio: a produção das 17:50 coloca o próximo para as 19:50)
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
