@@ -32,7 +32,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - 2026-12-20 17:52 virou_o_jogo_sogra_madrugada.mp4 (3D frutas, sogra Pêssego x nora Limão, segue a nora de madrugada/padaria, 87 s) | IG 18139234040506043 | FB 1465540023315570_122104195389585538 (vídeo 1831720221452619) | TT 7721492011001466132 (Buffer 6b28401c1ade8fa540c1e15c, sent 17:54) | YT iiBQqNv5AIQ via Buffer 17:52 (https://www.youtube.com/shorts/iiBQqNv5AIQ)
 - 2026-12-20 19:53 virou_o_jogo_sogra_colar.mp4 (3D frutas, sogra Pêssego x nora Limão, colar sumido/câmera/Uva culpada, 83 s) | IG 17961034974288566 | FB 1465540023315570_122104277907585538 (vídeo 1210164281539770) | TT 7721523286949088533 (Buffer 6b285c92f2c012c1b788e6bb, sent 19:55) | YT 144wBr8P88w via Make 19:56 (https://www.youtube.com/shorts/144wBr8P88w; 1º envio real do Make, cópia _leve 15 MB; o Make subiu com embeddable=false e publicStatsViewable=false: corrigido 22:58 via Zapier PUT videos?part=status)
 - 2026-12-20 22:52 virou_o_jogo_sogra_casamento.mp4 (3D frutas, sogra Dona Laranja x noiva Morango, motorista dono do salão, 84 s, COM capa própria) | IG 18395293075230289 (cover_url capa) | FB 1465540023315570_122104377843585538 (vídeo 2350775632371394) | TT 7721569460473171221 (Buffer 6b28868b544619e160522ba5, sent 22:54, thumbnailOffset 0) | YT dwK8f6SysVo via Metricool 22:56 (https://www.youtube.com/shorts/dwK8f6SysVo)
-- 2026-12-21 12:53 virou_o_jogo_traicao_dentista.mp4 (3D frutas, enredo 1 traição, PARTE 1 'escolhe o final 1 ou 2', punch, 63,7 s, COM capa própria) | IG 18000109959099321 (cover_url capa) | FB 1465540023315570_122105011005585538 (vídeo 1146532874854100) | TT Buffer 6b294b6dbf68bf060f616061 (sending 12:53, thumbnailOffset 0; confirmar id) | YT M1V0-7XDxxo via Windsor 12:53 (https://www.youtube.com/shorts/M1V0-7XDxxo)
+- 2026-12-21 12:53 virou_o_jogo_traicao_dentista.mp4 (3D frutas, enredo 1 traição, PARTE 1 'escolhe o final 1 ou 2', punch, 63,7 s, COM capa própria) | IG 18000109959099321 (cover_url capa) | FB 1465540023315570_122105011005585538 (vídeo 1146532874854100) | TT 7721785975881403669 (Buffer 6b294b6dbf68bf060f616061, sent 12:54, thumbnailOffset 0) | YT M1V0-7XDxxo via Windsor 12:53 (https://www.youtube.com/shorts/M1V0-7XDxxo)
 
 ## CAPA (postagem, desde 20/12 21h)
 Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
@@ -56,6 +56,9 @@ MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (
 (nenhum)
 
 ## O que o público gosta
+### Métricas 21/12 14:10 (execução extra fora do horário; YT API via Zapier)
+YT: traicao_dentista 54 views em 1h15 (0 curt.); sogra_casamento 927 (voltou a crescer: 697→927); heranca 1249; demais estáveis; sogra_gerente 4, sogra_madrugada 1, sogra_colar 1, LONGO sogra_ep1 0. Todos com status público/embeddable/stats OK. TT traicao confirmado (id 7721785975881403669), métricas ainda 0 no Buffer (atualiza em ~24 h).
+Obs. 14:10: esta tarefa disparou às 14:08 fora do horário; o slot das 12:50 já estava postado, então NÃO postou nada (Reserva guardada para 17:50 se a produção das 15:50 falhar). A 'longo produção' das 6:10 FALHOU por limite de uso do Claude (10:52): sem longo na fila para as 16:10.
 ### Métricas 21/12 12:55 (YT API via Zapier)
 YT: morango 1549/21 (1 coment.), marmita 1313/26, heranca 1239/22, uva 1229/30, natal 1181/20, chefe 1172/18, sogra_pudim 1133/20, sogra_casamento 697/19 (parou de crescer: 658→697 em 6 h), sogra_gerente 4, sogra_madrugada 1, sogra_colar 1, LONGO sogra_ep1 0 (confirmado travado). traicao_dentista recém-subido (Windsor 12:53). Medir na próxima se o 1º vídeo da REGRA MÁXIMA destrava o YT.
 ### ANÁLISE 21/12 05:55 (produção; YT API via Zapier, TT Windsor por vídeo)
