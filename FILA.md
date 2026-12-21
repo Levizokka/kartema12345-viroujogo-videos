@@ -17,6 +17,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - Antes de apagar no YouTube, confira status com part=status: se publicStatsViewable=false (caso do Make), corrija e espere mais 24 h em vez de apagar.
 - Se a métrica de uma rede falhar ou vier vazia, NÃO apague (sem dado = não apaga).
 - Na linha do vídeo em "Postados", acrescente "APAGADO <rede> <data> (<views> views)". Liste no relatório das 7:50 o que foi apagado.
+- Checagem 21/12 12:55: marmita, morango (YT 1549) e uva (YT 1229, IG ~139, FB alcance ~195) já têm 48 h; todos acima de 100 → nada apagado. sogra_gerente (YT 4) chega a 48 h às 19:53 de hoje.
 - Checagem 21/12 00:10: só o marmita (18/12) tinha 48 h; YT 1305, IG 220, FB alcance ~203 → nada a apagar. Primeiros a serem julgados: vídeos de 19/12 a partir de 21/12 07:53 (sogra_gerente está com 4 views no YT).
 
 ## Postados
@@ -31,6 +32,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - 2026-12-20 17:52 virou_o_jogo_sogra_madrugada.mp4 (3D frutas, sogra Pêssego x nora Limão, segue a nora de madrugada/padaria, 87 s) | IG 18139234040506043 | FB 1465540023315570_122104195389585538 (vídeo 1831720221452619) | TT 7721492011001466132 (Buffer 6b28401c1ade8fa540c1e15c, sent 17:54) | YT iiBQqNv5AIQ via Buffer 17:52 (https://www.youtube.com/shorts/iiBQqNv5AIQ)
 - 2026-12-20 19:53 virou_o_jogo_sogra_colar.mp4 (3D frutas, sogra Pêssego x nora Limão, colar sumido/câmera/Uva culpada, 83 s) | IG 17961034974288566 | FB 1465540023315570_122104277907585538 (vídeo 1210164281539770) | TT 7721523286949088533 (Buffer 6b285c92f2c012c1b788e6bb, sent 19:55) | YT 144wBr8P88w via Make 19:56 (https://www.youtube.com/shorts/144wBr8P88w; 1º envio real do Make, cópia _leve 15 MB; o Make subiu com embeddable=false e publicStatsViewable=false: corrigido 22:58 via Zapier PUT videos?part=status)
 - 2026-12-20 22:52 virou_o_jogo_sogra_casamento.mp4 (3D frutas, sogra Dona Laranja x noiva Morango, motorista dono do salão, 84 s, COM capa própria) | IG 18395293075230289 (cover_url capa) | FB 1465540023315570_122104377843585538 (vídeo 2350775632371394) | TT 7721569460473171221 (Buffer 6b28868b544619e160522ba5, sent 22:54, thumbnailOffset 0) | YT dwK8f6SysVo via Metricool 22:56 (https://www.youtube.com/shorts/dwK8f6SysVo)
+- 2026-12-21 12:53 virou_o_jogo_traicao_dentista.mp4 (3D frutas, enredo 1 traição, PARTE 1 'escolhe o final 1 ou 2', punch, 63,7 s, COM capa própria) | IG 18000109959099321 (cover_url capa) | FB 1465540023315570_122105011005585538 (vídeo 1146532874854100) | TT Buffer 6b294b6dbf68bf060f616061 (sending 12:53, thumbnailOffset 0; confirmar id) | YT M1V0-7XDxxo via Windsor 12:53 (https://www.youtube.com/shorts/M1V0-7XDxxo)
 
 ## CAPA (postagem, desde 20/12 21h)
 Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
@@ -49,11 +51,13 @@ ATENÇÃO 19/12 17:51: o Buffer TAMBÉM limita YouTube a 1 post por dia ("maximu
 Windsor grátis = só 1 upload no YouTube por dia (zera à meia-noite do Pacífico = 05:00 BRT). Quando o upload der esse erro, poste nas outras 3 redes e ponha o vídeo aqui. Canal YouTube conectado no Buffer em 19/12 (id 6b26bfcbb77058c040275b53): YouTube agora vai SEMPRE pelo Buffer, use-o (create_post com metadata.youtube {type short, title, categoryId "24", madeForKids false, isAiGenerated true}) para o vídeo atual e para estes pendentes.
 Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_gerente), Zapier (chefe).
 Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56), Zapier (LONGO sogra_ep1 16:14), Buffer (sogra_madrugada 17:52). Make (sogra_colar 19:56, FUNCIONOU: YT 144wBr8P88w). Metricool de novo (sogra_casamento 22:56, YT dwK8f6SysVo). Dia completo: 6 uploads YT (5 Shorts + 1 longo).
-Uso YouTube 21/12: (nenhum ainda). Ordem: Buffer (só após ~17:53), Windsor, Metricool, Zapier, Make.
+Uso YouTube 21/12: Windsor (traicao_dentista 12:53). Próximos: Buffer (só após ~17:53), Metricool, Zapier, Make. Obs.: a postagem das 7:50 NÃO rodou (limite de uso do Claude); nada postado às 7:50.
 MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (contagem de views fica escondida). Depois de cada envio pelo Make, corrija com Zapier execute_zapier_write_action(YouTubeV4CLIAPI, _zap_raw_request, tool_name youtube_make_api_mutating_request, method PUT, url https://www.googleapis.com/youtube/v3/videos?part=status, body {id, status:{privacyStatus public, embeddable true, publicStatsViewable true, license youtube, selfDeclaredMadeForKids false}}). Melhor ainda: ajustar o módulo do cenário (embeddable/publicStatsViewable true). Buffer: limite é janela de 24 h (próximo YT pelo Buffer só após ~17:53 de 21/12). Manter ≥1 h entre uploads no YouTube.
 (nenhum)
 
 ## O que o público gosta
+### Métricas 21/12 12:55 (YT API via Zapier)
+YT: morango 1549/21 (1 coment.), marmita 1313/26, heranca 1239/22, uva 1229/30, natal 1181/20, chefe 1172/18, sogra_pudim 1133/20, sogra_casamento 697/19 (parou de crescer: 658→697 em 6 h), sogra_gerente 4, sogra_madrugada 1, sogra_colar 1, LONGO sogra_ep1 0 (confirmado travado). traicao_dentista recém-subido (Windsor 12:53). Medir na próxima se o 1º vídeo da REGRA MÁXIMA destrava o YT.
 ### ANÁLISE 21/12 05:55 (produção; YT API via Zapier, TT Windsor por vídeo)
 | Vídeo | YT views/curt. | TT views / tempo médio / até o fim |
 |---|---|---|
@@ -200,14 +204,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-1. virou_o_jogo_traicao_dentista.mp4 (3D frutas, PARTE 1; Maçã descobre o contato "Dentista" no celular do namorado Pera, é a melhor amiga Melancia, que é NOIVA dele há 2 anos: "a outra é você"; ele marcou jantar com as duas no mesmo restaurante; termina sem resolver: "escolhe o final 1 ou 2")
-   - Título YT: Ele namorava as DUAS... e marcou jantar com elas no mesmo restaurante 😱 Qual final você escolhe? (Parte 1) #shorts
-   - Duração: 63,7 s
-   - enredo nº 1 (traição/triângulo, variações 9 e 10); teste: 1º vídeo PARTE 1 com "escolhe o final 1 ou 2" + abertura OBJETO MISTERIOSO (celular, quarto à noite) + cenário novo "restaurante" (parede vinho) + protagonista Maçã (nova)
-   - Capa: virou_o_jogo_traicao_dentista_capa.jpg (Pera em choque, close, fundo vinho, "AS DUAS NO MESMO JANTAR", tag TRAIÇÃO; já no 1º quadro do mp4)
-   - Legenda: "Quem é 'amor' no celular do MEU namorado?!" 😱 O contato se chamava "Dentista"... e era a melhor amiga dela 📱🍎 E o pior: a Melancia era NOIVA dele há 2 anos. Quem é a vítima aqui? Ele abriu a caixinha e falou UM nome... VOCÊ escolhe o final: 1️⃣ ele escolhe a Maçã ou 2️⃣ as duas largam ele na mesa? Comenta 1 ou 2 👇 Segue pra parte 2 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #traicao #melhoramiga
-   - Legenda TikTok: Ele namorava as duas 😱 Final 1 ou 2? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
-   - Título TikTok: Quem é "amor" no celular do MEU namorado?!
+(vazio após 21/12 12:53: produção das 10:50 falhou por limite de uso do Claude; se continuar vazio às 17:50, usar a Reserva)
    - PARTE 2 (a próxima produção faz ANTES de qualquer outra história; json base gerador3d/historias/traicao_dentista.json, copie o elenco inteiro): veja nos comentários (IG/FB/YT/TT) se ganhou 1 ou 2; sem comentários, use o 2. Abrir com "Na parte 1..." (1 cena: as duas na mesa, Pera com a caixinha) e revelar o nome que ele falou. Final 1: ele diz "Maçã" → a Melancia ri e mostra que o anel na caixinha era o DELA (anel da avó dela que ele "pegou emprestado") → Maçã devolve a caixinha e sai com a Melancia. Final 2: ele diz "Melancia" → as duas se levantam juntas, o garçom Seu Coco traz a conta só pra ele (jantar caro das duas) e elas saem rindo; 6 meses depois as duas abrem um negócio juntas e o Pera aparece pedindo emprego. Fechar com pergunta SIM/NÃO ("Você perdoava a amiga?").
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
