@@ -19,6 +19,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - Antes de apagar no YouTube, confira status com part=status: se publicStatsViewable=false (caso do Make), corrija e espere mais 24 h em vez de apagar.
 - Se a métrica de uma rede falhar ou vier vazia, NÃO apague (sem dado = não apaga).
 - Na linha do vídeo em "Postados", acrescente "APAGADO <rede> <data> (<views> views)". Liste no relatório das 7:50 o que foi apagado.
+- Checagem 22/12 19:58: YT conferido na API (públicos, stats visíveis) → APAGADO YT: sogra_madrugada iiBQqNv5AIQ (4 views, 74 h), sogra_colar 144wBr8P88w (1 view, 48 h), LONGO sogra_ep1 65Rdu1O3cHU (0 views, 52 h). IG do LONGO 18122579159080169 (3 views) NÃO deu para apagar: a Windsor só apaga mídia de conta ligada pelo Facebook Login e o IG está ligado pelo Instagram Login → Levi apaga no app (ou reconectar o IG na Windsor via Facebook). reality_noiva YT D2M4Zvdzi_0 (2 views) faz 48 h às 19:58 de 23/12: julgar amanhã 19:50. Demais acima de 100 em todas as redes.
 - Checagem 22/12 12:57: sogra_gerente YT Mh25KVw_BD8 (4 views, 64 h, status público/stats visíveis) → APAGADO YT. Demais vídeos com 48 h+ acima de 100 em todas as redes. Ainda sem 48 h e abaixo de 100: LONGO sogra_ep1 (YT 0, IG 3; 48 h às 16:14 de hoje), sogra_madrugada YT 6 (48 h às 17:52), sogra_colar YT 1 (48 h às 19:56) → julgar na execução das 19:50.
 - Checagem 21/12 17:55: heranca (48 h às 17:51) YT 1253, IG ~212, FB alcance ~196 → nada apagado. sogra_gerente (YT 4) faz 48 h às 19:53 e chefe (YT 1170) às 22:52: julgar na postagem das 22:50 (19:50 ainda é cedo para o gerente).
 - Checagem 21/12 12:55: marmita, morango (YT 1549) e uva (YT 1229, IG ~139, FB alcance ~195) já têm 48 h; todos acima de 100 → nada apagado. sogra_gerente (YT 4) chega a 48 h às 19:53 de hoje.
@@ -40,8 +41,8 @@ REGRAS (produção e postagem):
 - 2026-12-19 22:52 virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s) | IG 18070755506626021 | FB 1465540023315570_122103206979585538 (vídeo 2573272853148874) | TT 7721198441338113298 (Buffer 6b273519ba690c34a1126688) | YT wfFtH3npiU0 via Zapier 19/12 22:53 (https://www.youtube.com/shorts/wfFtH3npiU0)
 - 2026-12-20 07:52 virou_o_jogo_natal_presente.mp4 (3D frutas, Natal/cunhada/presente repassado, 82 s) | IG 18157624066557670 | FB 1465540023315570_122103612057585538 (vídeo 2257851071476675) | TT 7721337587012521268 (Buffer 6b27b3a1425e7504c49b8b77, sent 07:55) | YT ixN--o-yPYs via Windsor 07:54 (https://www.youtube.com/shorts/ixN--o-yPYs)
 - 2026-12-20 12:52 virou_o_jogo_sogra_pudim.mp4 (3D frutas, sogra Pêssego x nora Limão, sabotagem/pudim, 88 s) | IG 18166929496436058 | FB 1465540023315570_122103918915585538 (vídeo 2285109672035636) | TT 7721414936353574151 (Buffer 6b27f9fa544619e1601bf09c, sent 12:55) | YT llSSucDWZKQ via Metricool 12:56 (https://www.youtube.com/shorts/llSSucDWZKQ)
-- 2026-12-20 17:52 virou_o_jogo_sogra_madrugada.mp4 (3D frutas, sogra Pêssego x nora Limão, segue a nora de madrugada/padaria, 87 s) | IG 18139234040506043 | FB 1465540023315570_122104195389585538 (vídeo 1831720221452619) | TT 7721492011001466132 (Buffer 6b28401c1ade8fa540c1e15c, sent 17:54) | YT iiBQqNv5AIQ via Buffer 17:52 (https://www.youtube.com/shorts/iiBQqNv5AIQ)
-- 2026-12-20 19:53 virou_o_jogo_sogra_colar.mp4 (3D frutas, sogra Pêssego x nora Limão, colar sumido/câmera/Uva culpada, 83 s) | IG 17961034974288566 | FB 1465540023315570_122104277907585538 (vídeo 1210164281539770) | TT 7721523286949088533 (Buffer 6b285c92f2c012c1b788e6bb, sent 19:55) | YT 144wBr8P88w via Make 19:56 (https://www.youtube.com/shorts/144wBr8P88w; 1º envio real do Make, cópia _leve 15 MB; o Make subiu com embeddable=false e publicStatsViewable=false: corrigido 22:58 via Zapier PUT videos?part=status)
+- 2026-12-20 17:52 virou_o_jogo_sogra_madrugada.mp4 (3D frutas, sogra Pêssego x nora Limão, segue a nora de madrugada/padaria, 87 s) | APAGADO YT 22/12 (4 views) | IG 18139234040506043 | FB 1465540023315570_122104195389585538 (vídeo 1831720221452619) | TT 7721492011001466132 (Buffer 6b28401c1ade8fa540c1e15c, sent 17:54) | YT iiBQqNv5AIQ via Buffer 17:52 (https://www.youtube.com/shorts/iiBQqNv5AIQ)
+- 2026-12-20 19:53 virou_o_jogo_sogra_colar.mp4 (3D frutas, sogra Pêssego x nora Limão, colar sumido/câmera/Uva culpada, 83 s) | APAGADO YT 22/12 (1 view) | IG 17961034974288566 | FB 1465540023315570_122104277907585538 (vídeo 1210164281539770) | TT 7721523286949088533 (Buffer 6b285c92f2c012c1b788e6bb, sent 19:55) | YT 144wBr8P88w via Make 19:56 (https://www.youtube.com/shorts/144wBr8P88w; 1º envio real do Make, cópia _leve 15 MB; o Make subiu com embeddable=false e publicStatsViewable=false: corrigido 22:58 via Zapier PUT videos?part=status)
 - 2026-12-20 22:52 virou_o_jogo_sogra_casamento.mp4 (3D frutas, sogra Dona Laranja x noiva Morango, motorista dono do salão, 84 s, COM capa própria) | IG 18395293075230289 (cover_url capa) | FB 1465540023315570_122104377843585538 (vídeo 2350775632371394) | TT 7721569460473171221 (Buffer 6b28868b544619e160522ba5, sent 22:54, thumbnailOffset 0) | YT dwK8f6SysVo via Metricool 22:56 (https://www.youtube.com/shorts/dwK8f6SysVo)
 - 2026-12-21 12:53 virou_o_jogo_traicao_dentista.mp4 (3D frutas, enredo 1 traição, PARTE 1 'escolhe o final 1 ou 2', punch, 63,7 s, COM capa própria) | IG 18000109959099321 (cover_url capa) | FB 1465540023315570_122105011005585538 (vídeo 1146532874854100) | TT 7721785975881403669 (Buffer 6b294b6dbf68bf060f616061, sent 12:54, thumbnailOffset 0) | YT M1V0-7XDxxo via Windsor 12:53 (https://www.youtube.com/shorts/M1V0-7XDxxo) | DUPLICADO no IG e FB: a execução das 7:50 também postou (IG 18115841885624038, FB 1465540023315570_122104770411585538, 07:52) e foi cortada pelo limite de uso antes de anotar. Levi pediu 21/12 para NÃO apagar as cópias. Desde 21/12 17:47 as tarefas de postagem fazem conferência ANTI-DUPLICATA antes de postar.
 - 2026-12-21 17:52 virou_o_jogo_traicao_dentista_p2.mp4 (3D frutas, enredo 1 traição/mesmo jantar, PARTE 2 final 2, flash-forward, 64,7 s, COM capa própria) | IG 18149624428590039 (cover_url capa) | FB 1465540023315570_122105268267585538 (vídeo 1724142665985978) | TT Buffer 6b2991b11730e5eff85aa90a (sent 17:54, thumbnailOffset 0; id TikTok a confirmar pela Windsor) | YT c6-rDnPqZn4 via Buffer 17:53 (https://www.youtube.com/shorts/c6-rDnPqZn4). Anti-duplicata conferida antes (nada saído). 18:10: ligada à P1 (YT descrições, IG comentários, FB texto).
@@ -72,27 +73,29 @@ Uso YouTube 22/12: Buffer deu limite (24 h desde 21/12 17:53) → Windsor (reali
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (22/12 12:57; do que mais dá views para o que menos)
-1. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista, abertura flagra no celular): YT 1155 em 24 h, IG 1341 (+1324 da cópia), TT 104 / 8,1 s / 2,9%, 4 comentários no IG (o máximo do canal). CAMPEÃO.
-2. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1108 em 19 h (melhor ritmo do YT: ~58/h), mas IG 164 e TT 91 / 5,0 s (Parte 2 segura pouco fora do YT).
-3. Enredo 3 REALITY na mansão (reality_noiva P1): MELHOR retenção do TT (105 views / 10,8 s / 4,2% até o fim) e 1 comentário no FB; IG 141; YT 2 (travado pelo intervalo curto de upload, não pelo conteúdo). reality_noiva_p2 postado 22/12 12:54.
-4. Enredo 7 FOFOQUEIRA (fofoca_foto): na fila, ainda sem dado.
-Não testados: 2 troca de par, 4 bilionário secreto, 5 vingança da traída, 6 segredo de família, 8 bebê "de quem é?", 9 "a outra era eu".
-### ANÁLISE 22/12 12:57 (YT API via Zapier; IG/FB/TT Windsor por vídeo, cache)
-| Vídeo | enredo | abertura | protag. | dur. | YT | IG views / pulou 3 s / tempo médio | FB alcance | TT views / tempo médio / até o fim | curt. (YT/IG/TT) | coment. |
+### RANKING ATUAL DE ENREDOS (22/12 19:58; do que mais dá views para o que menos)
+1. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista, abertura flagra no celular): YT 1147, IG 1341 (+1325 da cópia), menor "pulou nos 3 s" do IG (28%), 4 comentários no IG (máximo do canal); TT 118 / 9,1 s / 3,8%. CAMPEÃO.
+2. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1109 (bom ritmo), mas IG 168 e TT 95 / 5,3 s (Parte 2 segura pouco fora do YT).
+3. Enredo 3 REALITY na mansão: MELHOR retenção do TT (P1 126 / 10,3 s / 4,7%; P2 62 / 10,0 s / 3,3% e o 1º COMENTÁRIO do canal no TikTok); IG fraco (P1 144, P2 127 com 55% pulando); YT P1 travado (2), P2 205 em 7 h (~29/h, metade do ritmo da P2 da traição).
+4. Enredo 5+1 VINGANÇA da traída (vinganca_altar): postado 22/12 19:53, sem dado.
+5. Enredo 7 FOFOQUEIRA (fofoca_foto): na fila, sem dado.
+Em produção: enredo 9 "A OUTRA ERA EU" (outra_era_eu). Não testados: 2 troca de par, 4 bilionário secreto, 6 segredo de família, 8 bebê "de quem é?".
+### ANÁLISE 22/12 19:58 (Windsor por vídeo: TT, IG, YT; YT conferido na API via Zapier; FB não consultado: alcance fixo ~200 por Reel, não decide)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT (views/h) | IG views / pulou 3 s / tempo médio | TT views / tempo médio / até o fim | curt. (YT/IG/TT) | coment. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| traicao_dentista (21/12 12:53, P1 1/2) | 1 | flagra celular | Maçã | 63,7 s | 1155 (24 h, ~48/h) | 1341 / 28% / 24,4 s | 211 | 104 / 8,1 s / 2,9% | 19/51/9 | IG 4 |
-| traicao_dentista_p2 (21/12 17:52) | 10 | flash-forward + resumo | Melancia | 64,7 s | 1108 (19 h, ~58/h) | 164 / 47% / 14,8 s | 203 | 91 / 5,0 s / 1,6% | 14/6/4 | IG 1 |
-| reality_noiva (21/12 19:53, P1 votação) | 3 | grito/confronto | Uva | 66,0 s | 2 (17 h, travado) | 141 / 38% / 15,0 s | 216 | 105 / 10,8 s / 4,2% | 0/1/8 | FB 1 |
-| sogra_casamento (20/12 22:52) | antigo | - | Morango | 83,8 s | 1310 | 127 / 39% / 53,6 s | 205 | 0 | 26/1/0 | 0 |
-| antigos (19-20/12) | sogra etc. | - | - | 66-88 s | 1172-1557 (gerente 4 APAGADO, madrugada 6, colar 1, LONGO 0) | 137-1368 | 195-262 | 61-107 / 3-9 s | - | YT morango 1 |
-Totais: YT canal 12.458 views, 25 inscritos (era 8 em 20/12); IG 4 seguidores; FB ~200 de alcance por Reel (todos iguais, sem curtidas); TT 15 vídeos, 0 comentários, 1.146 views no total.
-CONCLUSÕES 22/12 (provisório para reality_noiva, <24 h):
-1. YOUTUBE: os 4 Shorts travados (gerente 4, madrugada 6, colar 1, reality_noiva 2) foram TODOS enviados até ~2 h depois de outro upload; todos com 3 h+ de intervalo passaram de 1.000. REGRA: mínimo 3 h entre uploads no YT. Com 2 vídeos/dia (12:50 e 19:50 = 7 h) isso fica resolvido.
-2. FAZER MAIS: traição/triângulo com abertura de FLAGRA NO CELULAR (menor "pulou nos 3 s" do IG entre os novos, 28%, e mais comentários) + abertura de confronto do reality (melhor retenção do TT). Próximo vídeo: variação do enredo 1 ainda não usada (enredo 9 "a outra era eu").
-3. PARAR: Parte 2 abrindo com resumo longo (P2 da traição: TT 5,0 s, IG 47% pulam). No IG, Parte 2 dá ~1/8 da Parte 1: preferir histórias FECHADAS com pergunta "quem é a vítima? 1 ou 2" (o "escolhe 1 ou 2" da traicao_dentista foi o que mais deu comentário).
-4. FB entrega ~200 de alcance fixo para qualquer Reel (sem curtida): não decide nada; YT e IG decidem.
-5. Duração 63-66 s confirmada: melhor conclusão no TT (2,9-4,2%) que os de 83-88 s (0-1%).
+| traicao_dentista (P1 1/2) | 1 | flagra celular | Maçã | 63,7 s | 31 h | 1147 (~37/h; 1155 em 24 h) | 1341 / 28% / 24,4 s | 118 / 9,1 s / 3,8% | 19/51/9 | IG 4 |
+| traicao_dentista_p2 | 10 | flash-forward + resumo | Melancia | 64,7 s | 26 h | 1109 (~43/h) | 168 / 47% / 14,5 s | 95 / 5,3 s / 1,5% | 14/7/5 | IG 1 |
+| reality_noiva (P1 votação) | 3 | grito/confronto | Uva | 66,0 s | 24 h | 2 (travado) | 144 / 40% / 14,7 s | 126 / 10,3 s / 4,7% | 0/1/9 | IG 1, FB 1 |
+| reality_noiva_p2 (SIM/NÃO) | 3 | flash-forward + anel | Uva | 67,1 s | 7 h (provisório) | 205 (~29/h) | 127 / 55% / 8,2 s | 62 / 10,0 s / 3,3% | 3/0/1 | TT 1 (1º do TT), IG 1 |
+| vinganca_altar (SIM/NÃO) | 5+1 | flash-forward confronto | Laranja | 67,5 s | recém | 0 | 0 | - | - | - |
+| antigos 19-20/12 | sogra etc. | - | - | 66-88 s | 48 h+ | 1172-1559 | 137-1368 | 61-107 / 3-9 s | - | YT morango 1 |
+Totais TT: 16 vídeos, 1.348 views, 1 comentário. IG: traição (as 2 cópias) = 2.666 de ~6.500 views do IG.
+CONCLUSÕES 22/12 19:58:
+1. FAZER MAIS: traição/triângulo e variações (9 "a outra era eu", 10 mesmo jantar, 5 vingança) com abertura FLAGRA de 2 personagens: é o que mais segura no IG (28% pulam) e mais comenta.
+2. PARAR: Parte 2. As duas P2 renderam 1/8 a 1/10 da P1 no IG e a P2 do reality teve o pior "pulou nos 3 s" (55%). Histórias FECHADAS com pergunta de 2 opções no fim ("quem é a vítima? 1 ou 2" / SIM ou NÃO).
+3. TikTok: melhores tempos médios (9-10 s, 3,3-4,7% até o fim) são os de 63-67 s com punch e confronto logo no início; manter 62-68 s. 1º comentário veio com pergunta SIM/NÃO direta: manter pergunta curta no fim e na legenda.
+4. YOUTUBE: mínimo 3 h entre uploads (todos os travados foram enviados ≤2 h depois de outro). Com 12:50/19:50 isso fica resolvido; P2 do reality (7 h depois do anterior) já está distribuindo.
+5. FB entrega ~200 de alcance fixo para qualquer Reel: não decide nada; YT e IG decidem.
 ### Métricas TT 21/12 21:00 (produção 20:50; Windsor por vídeo)
 traicao_dentista 75 views / 8,5 s / 4,1% até o fim (segue o melhor); traicao_dentista_p2 = TT 7721863206213406004: 60 views / 4,7 s / 1,3% (P2 segura menos: o resumo inicial pode estar fazendo sair; na reality_noiva_p2 o resumo veio DEPOIS do gancho do anel); reality_noiva 20 views / 1,0 s em ~1 h (cedo); sogra_casamento 0 no TT. Comentários no TT: 0 em todos.
 ### Métricas 21/12 19:55 (YT API via Zapier)
@@ -281,7 +284,7 @@ Redes: YouTube (vídeo normal, não Short), Facebook (vídeo normal: facebook_or
    - Título YT: Ele combinou TUDO com a ex antes do reality? 😱 Mansão Tropical Ep. 1 | Novelinha de frutas
    - Legenda: "Me espera lá dentro. Do jeito que a gente combinou." 😱 O Laranjo entrou no reality da Mansão Tropical com a Morango pra ganhar 1 milhão... mas a participante surpresa era alguém que ele já conhecia 👀 Quem percebeu o detalhe quando ela chegou? A Morango devia acreditar nele? Comenta SIM ou NÃO! E VOCÊ escolhe o final: comenta 1 (fica com o Laranjo) ou 2 (troca pelo Abacaxi e perde o milhão) 👇 O mais comentado vira o Ep. 2! Segue pra não perder o próximo episódio 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #reality #traicao
 ### Longos - Postados
-- 2026-12-20 16:14 virou_o_jogo_longo_sogra_ep1.mp4 (série "A Sogra Pêssego", Ep. 1 "A sogra se mudou", 230 s = 3:50) | IG 18122579159080169 (Reel) | FB vídeo 1878052583506667 (post 1465540023315570_122104111671585538) | YT 65Rdu1O3cHU via Zapier 16:14 (https://www.youtube.com/watch?v=65Rdu1O3cHU, vídeo normal, cat. 24) | TT Buffer 6b282942544619e160308bc9 (sent 16:16) TT 7721466903817997569 — TikTok ACEITA longo de 3:50
+- 2026-12-20 16:14 virou_o_jogo_longo_sogra_ep1.mp4 (série "A Sogra Pêssego", Ep. 1 "A sogra se mudou", 230 s = 3:50) | APAGADO YT 22/12 (0 views); IG 3 views: apagar no app | IG 18122579159080169 (Reel) | FB vídeo 1878052583506667 (post 1465540023315570_122104111671585538) | YT 65Rdu1O3cHU via Zapier 16:14 (https://www.youtube.com/watch?v=65Rdu1O3cHU, vídeo normal, cat. 24) | TT Buffer 6b282942544619e160308bc9 (sent 16:16) TT 7721466903817997569 — TikTok ACEITA longo de 3:50
 ### Longos - Métricas
 - 21/12 (produção longa): sogra_ep1 YT 0 views (travado), TT 17 views / 18,1 s médio. Por isso o Ep. 1 da Mansão Tropical muda tema, elenco, abertura e põe pergunta no meio.
 ### Longos - Séries em andamento
