@@ -1,0 +1,641 @@
+{
+ "titulo_topo": "ELA PERDOA OU NÃO? 💍",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA SIM OU NÃO! 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.1
+ },
+ "cenarios": {
+  "fachada": {
+   "placa": "CASA DAS FRUTAS"
+  },
+  "sala": {
+   "parede": "#1f7a6e"
+  }
+ },
+ "capa": {
+  "cena": 9,
+  "t": 0.6,
+  "texto": "O VÍDEO FOI PRO TELÃO",
+  "tag": "PARTE 2",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#f28c28",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#c0661a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#ffffff",
+   "calca_cor": "#3a7bd5",
+   "manga_curta": true,
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "vestido",
+   "roupa_cor": "#d6246e",
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "oculos": true,
+   "sapato": "#8e1b4a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.0
+  },
+  "coco": {
+   "nome": "Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#7b2cbf",
+   "calca_cor": "#1a1a1a",
+   "terno": true,
+   "gravata": "#f2c14e",
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.08
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Eliminado e humilhado... e vim te pedir em CASAMENTO!",
+   "cenario": "fachada",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi",
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "abacaxi:dir",
+     "escala": 0.9
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Na parte 1: o Abacaxi enganou a Uva pra dividir o milhão com a noiva.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.7,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "rindo"
+    },
+    {
+     "id": "laranja",
+     "x": 0.7,
+     "z": 0.3,
+     "vira": -0.4,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "NA PARTE 1",
+   "selo_cor": "#3a7bd5"
+  },
+  {
+   "texto": "Mas a Uva gravou tudo. E vocês votaram.",
+   "cenario": "sala",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "uva:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Com 87% dos votos... quem sai da casa é...",
+   "cenario": "sala",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "RESULTADO",
+   "selo_cor": "#7b2cbf"
+  },
+  {
+   "texto": "O ABACAXI!",
+   "cenario": "sala",
+   "cam": "aberta",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -1.4,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.4,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "feliz"
+    },
+    {
+     "id": "laranja",
+     "x": 1.4,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "microfone",
+     "mao": "coco:dir"
+    }
+   ],
+   "punch": true,
+   "selo": "ELIMINADO",
+   "selo_cor": "#c0392b",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ],
+   "pausa": 0.3
+  },
+  {
+   "texto": "Isso é armação! Laranja, fala alguma coisa!",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Eu? Nem conheço esse cara direito.",
+   "cenario": "sala",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.1,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "laranja"
+  },
+  {
+   "texto": "Não conhece? Então olha o telão.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uva",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "uva:dir"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "E o Brasil inteiro viu o vídeo do quarto, ao vivo.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.7,
+     "z": 0.3,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.7,
+     "z": 0.3,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "AO VIVO NO TELÃO",
+   "selo_cor": "#c0392b",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Desliga isso! DESLIGA AGORA!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Laranja, sua marca de suco cancelou o patrocínio.",
+   "cenario": "sala",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "coco",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "coco:dir"
+    }
+   ],
+   "selo": "PATROCÍNIO CANCELADO",
+   "selo_cor": "#555555"
+  },
+  {
+   "texto": "Meu contrato... minha fama... tudo acabou!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "laranja",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "E tem mais: quem trapaceia na casa, sai junto. Você também tá fora!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "determinada"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "coco",
+   "punch": true,
+   "selo": "REGRA DA CASA",
+   "selo_cor": "#7b2cbf"
+  },
+  {
+   "texto": "Sozinha na final, a Uva levou o prêmio inteiro.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.3,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "trofeu",
+     "mao": "uva:dir"
+    }
+   ],
+   "selo": "R$ 1 MILHÃO",
+   "selo_cor": "#2a9d8f",
+   "efeitos": [
+    {
+     "tipo": "confete"
+    }
+   ]
+  },
+  {
+   "texto": "Esse milhão é meu. Sem dividir com ninguém.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uva",
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "mao": "uva:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Mas na porta da casa, alguém esperava por ela...",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.6,
+     "z": 0.3,
+     "vira": 0.3,
+     "pose": "segurar",
+     "expr": "triste"
+    },
+    {
+     "id": "uva",
+     "x": 2.4,
+     "z": 0.3,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "neutra",
+     "x_fim": 0.7,
+     "anda_ini": 0.0,
+     "anda_dur": 1.6
+    }
+   ],
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "abacaxi:dir",
+     "escala": 0.9
+    }
+   ]
+  },
+  {
+   "texto": "Eu menti pro jogo... mas me apaixonei de verdade.",
+   "cenario": "fachada",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "apaixonada"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Casa comigo? Sem câmera, sem prêmio.",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "abacaxi",
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "abacaxi:dir",
+     "escala": 0.9
+    }
+   ],
+   "punch": true,
+   "selo": "O PEDIDO",
+   "selo_cor": "#d6246e"
+  },
+  {
+   "texto": "Você quer o meu perdão... ou o meu milhão?",
+   "cenario": "fachada",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "uva",
+   "punch": true
+  },
+  {
+   "texto": "E quem reparou? Ele só voltou DEPOIS que ela ganhou. 👀",
+   "cenario": "fachada",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "abacaxi:dir",
+     "escala": 0.9
+    }
+   ],
+   "selo": "PISTA 👀",
+   "selo_cor": "#f28c28",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "A Uva devia perdoar o Abacaxi? Comenta SIM ou NÃO!",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "triste"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "anel",
+     "mao": "abacaxi:dir",
+     "escala": 0.9
+    }
+   ],
+   "selo": "PARTE 2",
+   "selo_cor": "#3a7bd5"
+  }
+ ]
+}

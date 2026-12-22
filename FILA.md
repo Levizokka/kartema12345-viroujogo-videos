@@ -66,6 +66,8 @@ MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (
 (nenhum)
 
 ## O que o público gosta
+### Métricas TT 21/12 21:00 (produção 20:50; Windsor por vídeo)
+traicao_dentista 75 views / 8,5 s / 4,1% até o fim (segue o melhor); traicao_dentista_p2 = TT 7721863206213406004: 60 views / 4,7 s / 1,3% (P2 segura menos: o resumo inicial pode estar fazendo sair; na reality_noiva_p2 o resumo veio DEPOIS do gancho do anel); reality_noiva 20 views / 1,0 s em ~1 h (cedo); sogra_casamento 0 no TT. Comentários no TT: 0 em todos.
 ### Métricas 21/12 19:55 (YT API via Zapier)
 YT: traicao_dentista P1 641 views/19 curt. em ~7 h (acelerou: 219→641), P2 c6-rDnPqZn4 296/9 em 2 h (bom ritmo); sogra_casamento 1082; morango 1554, marmita 1315, heranca 1252, uva 1228, natal 1183, chefe 1170, pudim 1125; gerente 4, madrugada 1, colar 1, LONGO 0. Comentários: 1 no total no YT. Status todos públicos/stats visíveis. LIMPEZA: sogra_gerente faz 48 h no YT às 20:55 (Metricool) → julgar às 22:50 junto com IG/FB.
 ### Métricas TT 21/12 18:00 (produção 17:50; Windsor por vídeo)
@@ -223,9 +225,17 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-> NOTA PARA A PRODUÇÃO (não é vídeo; a postagem pula esta nota): (a PARTE 2 do reality_noiva, postado 21/12 19:53, deve entrar ANTES do fofoca_foto. Instruções que estavam no item: json base gerador3d/historias/reality_noiva.json; seguir o mais votado (1 Abacaxi / 2 Laranja; sem comentários, use 1); abrir com resumo 'NA PARTE 1...'; final 1: Abacaxi eliminado, vídeo da Uva no telão, Laranja perde patrocínio, Uva ganha sozinha; final 2: Laranja eliminada revela que o Abacaxi também a enganava e as duas se unem; fechar com SIM/NÃO 'Ela devia perdoar o Abacaxi?' e selo PARTE 2; cenário de abertura diferente da piscina. Legenda: 'PARTE 2 👉 a Parte 1 está no perfil'. Postagem: YT 1ª linha '▶️ PARTE 1: https://www.youtube.com/shorts/D2M4Zvdzi_0'; IG P1 = 18033042917922282.)
+1. virou_o_jogo_reality_noiva_p2.mp4 (produção 21/12 20:50; PARTE 2 do reality_noiva, postar ANTES do fofoca_foto)
+   - Título YT: Ela devia PERDOAR o Abacaxi depois do reality? 💍😱 (Parte 2) #shorts
+   - Duração: 67,1 s
+   - enredo nº 3 (reality na mansão, votação) + 4/5 (traído ganha tudo); final 1 (sem comentários na P1): Abacaxi eliminado com 87%, vídeo no telão, Laranja perde patrocínio e é expulsa pela regra da casa, Uva leva o milhão sozinha; virada final: Abacaxi pede a Uva em casamento na porta da casa ("Você quer o meu perdão... ou o meu milhão?"); teste: abertura FLASH-FORWARD + OBJETO (close do Abacaxi com o anel na fachada) e fim com SIM/NÃO (em vez de 1/2), pista 👀 "ele só voltou depois que ela ganhou"; sala verde-petróleo (P1 era roxa).
+   - Capa: virou_o_jogo_reality_noiva_p2_capa.jpg (Laranja em choque em close, parede verde-petróleo, "O VÍDEO FOI PRO TELÃO", tag "PARTE 2"; já no 1º quadro do mp4)
+   - Legenda: PARTE 2 👉 a Parte 1 está no perfil! "Eliminado e humilhado... e vim te pedir em CASAMENTO!" 💍😱 O Brasil votou, o vídeo do quarto foi pro telão e a Uva levou o milhão sozinha... mas o Abacaxi voltou com um anel. Ele só apareceu DEPOIS que ela ganhou 👀 A Uva devia perdoar? Comenta SIM ou NÃO 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #reality #traicao
+   - Legenda TikTok: Parte 2 👉 Parte 1 no perfil. Ela devia perdoar o Abacaxi? SIM ou NÃO 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Eliminado e humilhado... e vim te pedir em CASAMENTO!
+   - Postagem: YT 1ª linha da descrição "▶️ PARTE 1: https://www.youtube.com/shorts/D2M4Zvdzi_0" e depois editar a descrição da P1 com o link da P2; IG: comentário com o link da P1 (IG P1 = 18033042917922282) e na P1 com o link da P2; FB 1ª linha "PARTE 2 — a Parte 1 é o Reel anterior na página".
 
-1. virou_o_jogo_fofoca_foto.mp4 (produção 21/12 17:50; se a PARTE 2 do reality_noiva ficar pronta, ela entra ANTES deste na fila)
+2. virou_o_jogo_fofoca_foto.mp4 (produção 21/12 17:50; se a PARTE 2 do reality_noiva ficar pronta, ela entra ANTES deste na fila)
    - Título YT: A fofoqueira espalhou a foto do noivo com OUTRA... mas quem tirou a foto? 😱 #shorts
    - Duração: 63,9 s
    - enredo nº 7 (fofoqueira vilã, separa casal e é desmascarada) + virada "a fofoqueira era a EX dele"; teste: abertura OBJETO MISTERIOSO (close da Pera com o celular, na rua), cenário loja/doceria com parede LILÁS (engine.js: loja agora aceita "parede"), história fechada com 3 viradas (a "outra" era sobrinha do vendedor e ele foi buscar a aliança → quem tirou a foto foi a Pera → ela é a ex do noivo) + dúvida final que divide ("por que o Coco escondeu que a ex morava do lado?") e pergunta SIM/NÃO. Pista escondida ("a vitrine da joalheria 👀") aos 13 s.
