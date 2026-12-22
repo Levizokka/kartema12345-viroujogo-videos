@@ -1,0 +1,633 @@
+{
+ "titulo_topo": "ELA FOI PEGAR A AMANTE... 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.1
+ },
+ "cenarios": {
+  "loja": {
+   "placa": "NOIVAS & CIA",
+   "parede": "#bfe3ff"
+  },
+  "fachada": {
+   "placa": "SALÃO DAS FLORES"
+  },
+  "quarto": {},
+  "rua": {}
+ },
+ "capa": {
+  "cena": 17,
+  "t": 0.6,
+  "texto": "AS DUAS ERAM NOIVAS DELE?",
+  "tag": "A OUTRA ERA EU",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "melancia": {
+   "nome": "Melancia",
+   "fruta": "melancia",
+   "roupa": "vestido",
+   "roupa_cor": "#f4a261",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#e76f51",
+   "sapato": "#9c4221",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "melancia2": {
+   "nome": "Melancia",
+   "fruta": "melancia",
+   "roupa": "vestido",
+   "roupa_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#e9e9e9",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "sapato": "#e9e9e9",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.15
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "calca",
+   "roupa_cor": "#222222",
+   "calca_cor": "#222222",
+   "terno": true,
+   "gravata": "#b5179e",
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Eu sou a NOIVA dele há 3 anos! E você?!",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "melancia:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "A Melancia foi ali pegar a amante do namorado...",
+   "cenario": "loja",
+   "cam": "close:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "melancia:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Mas a amante... era ELA.",
+   "cenario": "loja",
+   "cam": "close:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Sexta à noite, o Limão deixou o celular na cama.",
+   "cenario": "quarto",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "neutra"
+    }
+   ],
+   "selo": "SEXTA-FEIRA",
+   "selo_cor": "#c0392b",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "melancia:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, a prova do vestido é amanhã. Te amo!",
+   "cenario": "quarto",
+   "cam": "close:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "punch": true,
+   "selo": "NO CELULAR DELE",
+   "selo_cor": "#c0392b",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "melancia:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Vestido?! Que vestido, Limão?!",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "melancia",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "É da minha prima! E amanhã eu trabalho, viu? Sábado eu sumo.",
+   "cenario": "quarto",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "limao"
+  },
+  {
+   "texto": "No sábado cedo, ela foi até o endereço da mensagem.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -1.4,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "parada",
+     "expr": "determinada",
+     "x_fim": 0.6,
+     "anda_ini": 0.2,
+     "anda_dur": 2.0
+    }
+   ],
+   "efeitos": []
+  },
+  {
+   "texto": "Bem-vinda! Eu caso hoje à tarde!",
+   "cenario": "loja",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "pera",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Olha ele aqui, meu noivo! O Limão!",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "celular",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "parada",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "pera:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Esse é o MEU namorado! Faz um ano!",
+   "cenario": "loja",
+   "cam": "close:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "melancia",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Um ano? A gente mora junto há TRÊS!",
+   "cenario": "loja",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "pera",
+   "punch": true
+  },
+  {
+   "texto": "Quem percebeu? Ele SEMPRE sumia no sábado 👀",
+   "cenario": "loja",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "Ele mentiu pras duas. E o casamento é hoje.",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "chorar",
+     "expr": "triste"
+    },
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "melancia"
+  },
+  {
+   "texto": "Então hoje ele vai ter uma surpresa.",
+   "cenario": "loja",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "pera",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "À tarde, o Limão esperava a noiva na porta do salão.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "SÁBADO, 16H",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "Mas chegaram DUAS noivas.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 1.3,
+     "z": -0.3,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "pera",
+     "x": -0.2,
+     "z": 0.2,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "melancia2",
+     "x": -1.2,
+     "z": 0.2,
+     "vira": 0.4,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Vocês... se CONHECEM?!",
+   "cenario": "fachada",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "A gente se conheceu na prova do vestido, amor.",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "apontar",
+     "expr": "convencida"
+    },
+    {
+     "id": "melancia2",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "E a conta do salão ficou no SEU nome. Tchau!",
+   "cenario": "fachada",
+   "cam": "medio:melancia2",
+   "atores": [
+    {
+     "id": "melancia2",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "melancia"
+  },
+  {
+   "texto": "As duas foram embora juntas. Ele ficou sozinho com o bolo.",
+   "cenario": "fachada",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "bolo",
+     "x": 0.9,
+     "y": 0,
+     "z": 0.3,
+     "escala": 1.0
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Aí chegou outra mensagem: 'Amor, cadê você?' Uma TERCEIRA!",
+   "cenario": "fachada",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "punch": true,
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "limao:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Quem é a vítima? 1 a Melancia, 2 a Pera. Comenta! 👇",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "neutra"
+    },
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ]
+  }
+ ]
+}

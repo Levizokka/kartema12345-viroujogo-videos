@@ -265,6 +265,15 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Título TikTok: Olha essa foto! O noivo da Morango com OUTRA!
 
 
+2. virou_o_jogo_outra_era_eu.mp4 (produção 22/12 19:50; vídeo FECHADO, sem parte)
+   - Título YT: Ela foi pegar a AMANTE do namorado... mas a amante era ELA 😱 Quem é a vítima? #shorts
+   - Duração: 69,2 s
+   - enredo nº 9 ("a outra era eu": a traída descobre que ela é que era a amante e as duas se unem contra o traidor; variação do enredo 1); por quê: traição/triângulo é o nº 1 do ranking 22/12 19:58 (YT 1147, IG 2.666 nas 2 cópias, 4 comentários) e o enredo 9 ainda não tinha sido usado (teste de enredo novo); teste: abertura FLAGRA em dupla na loja de noivas (a noiva grita "Eu sou a NOIVA dele há 3 anos!", 1ª revelação aos ~6 s "a amante era ELA"), história FECHADA com pergunta de 2 opções "Quem é a vítima? 1 a Melancia, 2 a Pera" (o 1/2 da traicao_dentista foi o que mais comentou; Parte 2 parada), pista 👀 ("ele sempre sumia no sábado", dita por ele aos ~17 s), final com 3ª mensagem; elenco novo (Melancia de vestido laranja, Pera noiva, Limão HOMEM de terno preto e gravata roxa), cenários loja "NOIVAS & CIA" parede azul-claro + quarto noite + rua + fachada "SALÃO DAS FLORES".
+   - Capa: virou_o_jogo_outra_era_eu_capa.jpg (Limão em choque em close na porta do salão, "AS DUAS ERAM NOIVAS DELE?", tag "A OUTRA ERA EU"; já no 1º quadro do mp4)
+   - Legenda: "Eu sou a NOIVA dele há 3 anos! E você?!" 😱 A Melancia achou o recado "a prova do vestido é amanhã" no celular do namorado e foi pegar a amante... mas a amante era ELA 💍 As duas se juntaram e no sábado o Limão recebeu DUAS noivas no salão 👰👰 Quem é a vítima? Comenta 1 (Melancia) ou 2 (Pera) 👇 Quem percebeu por que ele sempre sumia no sábado? 👀 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #traicao #amante
+   - Legenda TikTok: Ela foi pegar a amante... e a amante era ELA 😱 Quem é a vítima? 1 ou 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Eu sou a NOIVA dele há 3 anos! E você?!
+
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
 Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.
