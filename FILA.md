@@ -260,6 +260,15 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Legenda TikTok: Você casava com ele mesmo assim? SIM ou NÃO? Comenta 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Olha essa foto! O noivo da Morango com OUTRA!
 
+2. virou_o_jogo_vinganca_altar.mp4 (produção 22/12 12:50; vídeo FECHADO, sem parte)
+   - Título YT: Largada no altar POR MENSAGEM... 1 ano depois ela virou a CHEFE dele 😱 Segunda chance? #shorts
+   - Duração: 67,5 s
+   - enredo nº 5 (vingança da traída que volta poderosa) + 1 (traição: noivo larga por mensagem pela filha do dono); por quê: traição/triângulo é o nº 1 do ranking 22/12 (YT 1155, IG 1341, 4 comentários) e o enredo 5 (variação dele) ainda não tinha sido usado; teste: abertura FLASH-FORWARD em confronto ("VOCÊ é a nova dona da empresa?!", sem resumo e sem grito em close), história FECHADA com pergunta SIM/NÃO (em vez de Parte 1/2, porque Parte 2 rende 1/8 no IG), pista 👀 (o Abacaxi aparece no fundo do casamento aos ~7 s), elenco novo (Laranja noiva/empresária, Coco noivo, Maçã de óculos vilã, Seu Abacaxi sócio), cenários escritório + fachada "SALÃO JARDIM" + rua + loja verde-claro "SUCO DA LARANJA".
+   - Capa: virou_o_jogo_vinganca_altar_capa.jpg (Maçã e Coco em choque no escritório, "A EX VIROU A DONA DA EMPRESA", tag "VINGANÇA"; já no 1º quadro do mp4)
+   - Legenda: "VOCÊ é a nova dona da empresa?!" 😱 O Coco largou a Laranja no altar POR MENSAGEM pra casar com a filha do dono... ela vendeu suco na calçada de vestido de noiva e, 1 ano depois, comprou a empresa inteira 🍊💼 Agora ele voltou de joelhos com o anel. Ela devia dar uma segunda chance? Comenta SIM ou NÃO 👇 Quem percebeu o Abacaxi no casamento? 👀 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #vinganca #traicao
+   - Legenda TikTok: Largada no altar por mensagem... e virou a chefe dele. Segunda chance? SIM ou NÃO 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: VOCÊ é a nova dona da empresa?!
+
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
 Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.

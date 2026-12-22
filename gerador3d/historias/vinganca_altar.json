@@ -1,0 +1,595 @@
+{
+ "titulo_topo": "LARGADA NO ALTAR... POR MENSAGEM 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA SIM OU NÃO 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.1
+ },
+ "cenarios": {
+  "escritorio": {},
+  "fachada": {
+   "placa": "SALÃO JARDIM"
+  },
+  "rua": {},
+  "loja": {
+   "placa": "SUCO DA LARANJA",
+   "parede": "#cdeccf"
+  }
+ },
+ "capa": {
+  "cena": 14,
+  "t": 0.6,
+  "texto": "A EX VIROU A DONA DA EMPRESA",
+  "tag": "VINGANÇA",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "vestido",
+   "roupa_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#e9e9e9",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "laranja2": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#1d3557",
+   "calca_cor": "#1d3557",
+   "terno": true,
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "sapato": "#111111",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "coco": {
+   "nome": "Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#3a86ff",
+   "calca_cor": "#3d405b",
+   "manga_curta": false,
+   "sapato": "#3b2a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.02,
+   "gravata": "#14213d"
+  },
+  "maca": {
+   "nome": "Maçã",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#ff4d8d",
+   "cilios": true,
+   "batom": true,
+   "oculos": true,
+   "colar": true,
+   "sapato": "#c9184a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.15
+  },
+  "abacaxi": {
+   "nome": "Seu Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#2b2d42",
+   "calca_cor": "#2b2d42",
+   "terno": true,
+   "gravata": "#e9c46a",
+   "bigode": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 0.95
+  }
+ },
+ "cenas": [
+  {
+   "texto": "VOCÊ é a nova dona da empresa?!",
+   "fala": "coco",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "punch": true,
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "laranja2",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "O mesmo Coco que largou ela no altar... por mensagem.",
+   "cenario": "escritorio",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "1 ANO DEPOIS",
+   "selo_cor": "#c0392b"
+  },
+  {
+   "texto": "Um ano antes, a Laranja esperava o noivo na porta do salão.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.2,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.5,
+     "z": -0.6,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Aí o celular vibrou.",
+   "cenario": "fachada",
+   "cam": "close:laranja",
+   "punch": true,
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "neutra"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranja:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Desculpa. Vou casar com a Maçã. O pai dela é dono da empresa.",
+   "fala": "coco",
+   "cenario": "fachada",
+   "cam": "close:laranja",
+   "punch": true,
+   "selo": "MENSAGEM DO NOIVO",
+   "selo_cor": "#c0392b",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranja:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Por mensagem?! Dez minutos antes do casamento?!",
+   "fala": "laranja",
+   "cenario": "fachada",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "E na mesma hora, a Maçã postou: noivo novo, anel novo.",
+   "cenario": "rua",
+   "cam": "medio:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "maca:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Quem casa de vestido branco e sem noivo? Que vergonha!",
+   "fala": "maca",
+   "cenario": "rua",
+   "cam": "dupla",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "apontar",
+     "expr": "rindo"
+    },
+    {
+     "id": "laranja",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Então eu vou vender. Uma por uma.",
+   "fala": "laranja",
+   "cenario": "rua",
+   "cam": "close:laranja",
+   "punch": true,
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "No dia seguinte, ela abriu uma barraca de suco. De vestido de noiva.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "oferecer",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "laranja:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Eu vi seu casamento. E esse suco vale milhões.",
+   "fala": "abacaxi",
+   "cenario": "rua",
+   "cam": "medio:abacaxi",
+   "punch": true,
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "Ele virou sócio. Em seis meses, o suco estava em todo mercado.",
+   "cenario": "loja",
+   "cam": "geral",
+   "selo": "6 MESES DEPOIS",
+   "selo_cor": "#2a9d8f",
+   "atores": [
+    {
+     "id": "laranja2",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "laranja2"
+    }
+   ]
+  },
+  {
+   "texto": "Aí a empresa do pai da Maçã quebrou... e foi vendida.",
+   "cenario": "escritorio",
+   "cam": "medio:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "maca:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Bom dia. Eu sou a nova dona.",
+   "fala": "laranja2",
+   "cenario": "escritorio",
+   "cam": "medio:laranja2",
+   "punch": true,
+   "atores": [
+    {
+     "id": "laranja2",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "laranja2"
+    }
+   ]
+  },
+  {
+   "texto": "LARANJA?!",
+   "fala": "maca",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "coco",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "maca"
+    },
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Amor... eu sempre te amei. Só casei com ela pela empresa!",
+   "fala": "coco",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "laranja2",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ]
+  },
+  {
+   "texto": "PELA EMPRESA?! Você disse isso na minha frente?!",
+   "fala": "maca",
+   "cenario": "escritorio",
+   "cam": "close:maca",
+   "punch": true,
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Você casou por dinheiro, Coco. Agora o dinheiro é meu.",
+   "fala": "laranja2",
+   "cenario": "escritorio",
+   "cam": "medio:laranja2",
+   "atores": [
+    {
+     "id": "laranja2",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "E a única vaga aberta... é descascar laranja.",
+   "fala": "laranja2",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja2",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "No fim do dia, o Coco voltou de joelhos com o anel.",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "triste"
+    },
+    {
+     "id": "laranja2",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Segunda chance pro Coco? Comenta SIM ou NÃO! 👀",
+   "cenario": "loja",
+   "cam": "close:laranja2",
+   "atores": [
+    {
+     "id": "laranja2",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ]
+  }
+ ]
+}
