@@ -19,6 +19,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - Antes de apagar no YouTube, confira status com part=status: se publicStatsViewable=false (caso do Make), corrija e espere mais 24 h em vez de apagar.
 - Se a métrica de uma rede falhar ou vier vazia, NÃO apague (sem dado = não apaga).
 - Na linha do vídeo em "Postados", acrescente "APAGADO <rede> <data> (<views> views)". Liste no relatório das 7:50 o que foi apagado.
+- Checagem 22/12 12:57: sogra_gerente YT Mh25KVw_BD8 (4 views, 64 h, status público/stats visíveis) → APAGADO YT. Demais vídeos com 48 h+ acima de 100 em todas as redes. Ainda sem 48 h e abaixo de 100: LONGO sogra_ep1 (YT 0, IG 3; 48 h às 16:14 de hoje), sogra_madrugada YT 6 (48 h às 17:52), sogra_colar YT 1 (48 h às 19:56) → julgar na execução das 19:50.
 - Checagem 21/12 17:55: heranca (48 h às 17:51) YT 1253, IG ~212, FB alcance ~196 → nada apagado. sogra_gerente (YT 4) faz 48 h às 19:53 e chefe (YT 1170) às 22:52: julgar na postagem das 22:50 (19:50 ainda é cedo para o gerente).
 - Checagem 21/12 12:55: marmita, morango (YT 1549) e uva (YT 1229, IG ~139, FB alcance ~195) já têm 48 h; todos acima de 100 → nada apagado. sogra_gerente (YT 4) chega a 48 h às 19:53 de hoje.
 - Checagem 21/12 00:10: só o marmita (18/12) tinha 48 h; YT 1305, IG 220, FB alcance ~203 → nada a apagar. Primeiros a serem julgados: vídeos de 19/12 a partir de 21/12 07:53 (sogra_gerente está com 4 views no YT).
@@ -35,7 +36,7 @@ REGRAS (produção e postagem):
 - 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
 - 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT h46sIe35ZzM via Buffer 19/12 14:34 (post 6b26c017ba690c34a1ea7b74; atrasado pelo limite do Windsor) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
 - 2026-12-19 17:51 virou_o_jogo_heranca_horta.mp4 (3D frutas, herança/horta, 71 s) | IG 18102511616669021 | FB 1465540023315570_122103024411585538 (vídeo 1899218514541047) | TT 7721120791886187828 (Buffer 6b26ee7ccdca2b4c2a3a2b9f) | YT 25xa1EE6hYY via Metricool 19/12 20:47 (https://www.youtube.com/shorts/25xa1EE6hYY)
-- 2026-12-19 19:53 virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s) | IG 17924478447536944 | FB 1465540023315570_122103104403585538 (vídeo 2761568164262924) | TT 7721152107570547988 (Buffer 6b270af58853afb10bf090a9, sent 19:55) | YT Mh25KVw_BD8 via Metricool 19/12 20:55 
+- 2026-12-19 19:53 virou_o_jogo_sogra_gerente.mp4 (3D frutas, sogra/nora/banco, 71 s) | APAGADO YT 22/12 (4 views) | IG 17924478447536944 | FB 1465540023315570_122103104403585538 (vídeo 2761568164262924) | TT 7721152107570547988 (Buffer 6b270af58853afb10bf090a9, sent 19:55) | YT Mh25KVw_BD8 via Metricool 19/12 20:55 
 - 2026-12-19 22:52 virou_o_jogo_chefe_estagiario.mp4 (3D frutas, chefe/estagiário/dono disfarçado, 82 s) | IG 18070755506626021 | FB 1465540023315570_122103206979585538 (vídeo 2573272853148874) | TT 7721198441338113298 (Buffer 6b273519ba690c34a1126688) | YT wfFtH3npiU0 via Zapier 19/12 22:53 (https://www.youtube.com/shorts/wfFtH3npiU0)
 - 2026-12-20 07:52 virou_o_jogo_natal_presente.mp4 (3D frutas, Natal/cunhada/presente repassado, 82 s) | IG 18157624066557670 | FB 1465540023315570_122103612057585538 (vídeo 2257851071476675) | TT 7721337587012521268 (Buffer 6b27b3a1425e7504c49b8b77, sent 07:55) | YT ixN--o-yPYs via Windsor 07:54 (https://www.youtube.com/shorts/ixN--o-yPYs)
 - 2026-12-20 12:52 virou_o_jogo_sogra_pudim.mp4 (3D frutas, sogra Pêssego x nora Limão, sabotagem/pudim, 88 s) | IG 18166929496436058 | FB 1465540023315570_122103918915585538 (vídeo 2285109672035636) | TT 7721414936353574151 (Buffer 6b27f9fa544619e1601bf09c, sent 12:55) | YT llSSucDWZKQ via Metricool 12:56 (https://www.youtube.com/shorts/llSSucDWZKQ)
@@ -46,6 +47,7 @@ REGRAS (produção e postagem):
 - 2026-12-21 17:52 virou_o_jogo_traicao_dentista_p2.mp4 (3D frutas, enredo 1 traição/mesmo jantar, PARTE 2 final 2, flash-forward, 64,7 s, COM capa própria) | IG 18149624428590039 (cover_url capa) | FB 1465540023315570_122105268267585538 (vídeo 1724142665985978) | TT Buffer 6b2991b11730e5eff85aa90a (sent 17:54, thumbnailOffset 0; id TikTok a confirmar pela Windsor) | YT c6-rDnPqZn4 via Buffer 17:53 (https://www.youtube.com/shorts/c6-rDnPqZn4). Anti-duplicata conferida antes (nada saído). 18:10: ligada à P1 (YT descrições, IG comentários, FB texto).
 - 2026-12-21 19:53 virou_o_jogo_reality_noiva.mp4 (3D frutas, enredo 3 reality na mansão + 1 noiva escondida, PARTE 1 votação 1/2, 66,0 s, COM capa própria) | IG 18033042917922282 (cover_url capa) | FB 1465540023315570_122105354547585538 (vídeo 1860877455123255) | TT 7721894465375390997 (Buffer 6b29ae1e0c4260396de09083, sent 19:56, thumbnailOffset 0) | YT D2M4Zvdzi_0 via Metricool 19:58 (https://www.youtube.com/shorts/D2M4Zvdzi_0). Anti-duplicata conferida antes (nada saído).
 
+- 2026-12-22 12:54 virou_o_jogo_reality_noiva_p2.mp4 (3D frutas, enredo 3 reality + 4/5, PARTE 2 final 1, flash-forward + objeto (anel), SIM/NÃO, 67,1 s, COM capa própria) | motivo: Parte 2 cuja P1 saiu ontem 19:53 (regra: P2 primeiro, até ~1 dia) | IG 18109314521659700 (cover_url capa) | FB 1465540023315570_122106103989585538 (vídeo 3347987648743926) | TT Buffer 6b2a9d48c93c0e90e2725727 (shareNow 12:54, thumbnailOffset 0) | YT irzBf7G6OlE via Windsor 12:56 (Buffer deu limite diário; https://www.youtube.com/shorts/irzBf7G6OlE). Anti-duplicata conferida antes (nada saído). Ligada à P1: descrição do YT da P1 editada com link da P2; comentários IG nas duas; FB 1ª linha "PARTE 2".
 ## CAPA (postagem, desde 20/12 21h)
 Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
 - Instagram: instagram_create_video_post com cover_url = https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/virou_o_jogo_NOME_capa.jpg (confira 200 com curl antes).
@@ -65,9 +67,31 @@ Uso YouTube 19/12: Windsor (morango), Buffer (uva), Metricool (heranca, sogra_ge
 Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56), Zapier (LONGO sogra_ep1 16:14), Buffer (sogra_madrugada 17:52). Make (sogra_colar 19:56, FUNCIONOU: YT 144wBr8P88w). Metricool de novo (sogra_casamento 22:56, YT dwK8f6SysVo). Dia completo: 6 uploads YT (5 Shorts + 1 longo).
 Uso YouTube 21/12: Windsor (traicao_dentista 12:53), Buffer (traicao_dentista_p2 17:53, YT c6-rDnPqZn4), Metricool (reality_noiva 19:58, YT D2M4Zvdzi_0). Próximos: Zapier (22:50), Make. Obs.: a postagem das 7:50 foi cortada pelo limite de uso, mas CHEGOU a postar o traicao_dentista no IG e no FB (07:52) sem anotar; a das 12:50 postou de novo (duplicado no IG/FB).
 MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (contagem de views fica escondida). Depois de cada envio pelo Make, corrija com Zapier execute_zapier_write_action(YouTubeV4CLIAPI, _zap_raw_request, tool_name youtube_make_api_mutating_request, method PUT, url https://www.googleapis.com/youtube/v3/videos?part=status, body {id, status:{privacyStatus public, embeddable true, publicStatsViewable true, license youtube, selfDeclaredMadeForKids false}}). Melhor ainda: ajustar o módulo do cenário (embeddable/publicStatsViewable true). Buffer: limite é janela de 24 h (próximo YT pelo Buffer só após ~17:53 de 21/12). Manter ≥1 h entre uploads no YouTube.
+Uso YouTube 22/12: Buffer deu limite (24 h desde 21/12 17:53) → Windsor (reality_noiva_p2 12:56, irzBf7G6OlE). Às 19:50 usar Buffer (livre depois de 17:53) e, se der erro, Zapier/Metricool.
 (nenhum)
 
 ## O que o público gosta
+### RANKING ATUAL DE ENREDOS (22/12 12:57; do que mais dá views para o que menos)
+1. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista, abertura flagra no celular): YT 1155 em 24 h, IG 1341 (+1324 da cópia), TT 104 / 8,1 s / 2,9%, 4 comentários no IG (o máximo do canal). CAMPEÃO.
+2. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1108 em 19 h (melhor ritmo do YT: ~58/h), mas IG 164 e TT 91 / 5,0 s (Parte 2 segura pouco fora do YT).
+3. Enredo 3 REALITY na mansão (reality_noiva P1): MELHOR retenção do TT (105 views / 10,8 s / 4,2% até o fim) e 1 comentário no FB; IG 141; YT 2 (travado pelo intervalo curto de upload, não pelo conteúdo). reality_noiva_p2 postado 22/12 12:54.
+4. Enredo 7 FOFOQUEIRA (fofoca_foto): na fila, ainda sem dado.
+Não testados: 2 troca de par, 4 bilionário secreto, 5 vingança da traída, 6 segredo de família, 8 bebê "de quem é?", 9 "a outra era eu".
+### ANÁLISE 22/12 12:57 (YT API via Zapier; IG/FB/TT Windsor por vídeo, cache)
+| Vídeo | enredo | abertura | protag. | dur. | YT | IG views / pulou 3 s / tempo médio | FB alcance | TT views / tempo médio / até o fim | curt. (YT/IG/TT) | coment. |
+|---|---|---|---|---|---|---|---|---|---|---|
+| traicao_dentista (21/12 12:53, P1 1/2) | 1 | flagra celular | Maçã | 63,7 s | 1155 (24 h, ~48/h) | 1341 / 28% / 24,4 s | 211 | 104 / 8,1 s / 2,9% | 19/51/9 | IG 4 |
+| traicao_dentista_p2 (21/12 17:52) | 10 | flash-forward + resumo | Melancia | 64,7 s | 1108 (19 h, ~58/h) | 164 / 47% / 14,8 s | 203 | 91 / 5,0 s / 1,6% | 14/6/4 | IG 1 |
+| reality_noiva (21/12 19:53, P1 votação) | 3 | grito/confronto | Uva | 66,0 s | 2 (17 h, travado) | 141 / 38% / 15,0 s | 216 | 105 / 10,8 s / 4,2% | 0/1/8 | FB 1 |
+| sogra_casamento (20/12 22:52) | antigo | - | Morango | 83,8 s | 1310 | 127 / 39% / 53,6 s | 205 | 0 | 26/1/0 | 0 |
+| antigos (19-20/12) | sogra etc. | - | - | 66-88 s | 1172-1557 (gerente 4 APAGADO, madrugada 6, colar 1, LONGO 0) | 137-1368 | 195-262 | 61-107 / 3-9 s | - | YT morango 1 |
+Totais: YT canal 12.458 views, 25 inscritos (era 8 em 20/12); IG 4 seguidores; FB ~200 de alcance por Reel (todos iguais, sem curtidas); TT 15 vídeos, 0 comentários, 1.146 views no total.
+CONCLUSÕES 22/12 (provisório para reality_noiva, <24 h):
+1. YOUTUBE: os 4 Shorts travados (gerente 4, madrugada 6, colar 1, reality_noiva 2) foram TODOS enviados até ~2 h depois de outro upload; todos com 3 h+ de intervalo passaram de 1.000. REGRA: mínimo 3 h entre uploads no YT. Com 2 vídeos/dia (12:50 e 19:50 = 7 h) isso fica resolvido.
+2. FAZER MAIS: traição/triângulo com abertura de FLAGRA NO CELULAR (menor "pulou nos 3 s" do IG entre os novos, 28%, e mais comentários) + abertura de confronto do reality (melhor retenção do TT). Próximo vídeo: variação do enredo 1 ainda não usada (enredo 9 "a outra era eu").
+3. PARAR: Parte 2 abrindo com resumo longo (P2 da traição: TT 5,0 s, IG 47% pulam). No IG, Parte 2 dá ~1/8 da Parte 1: preferir histórias FECHADAS com pergunta "quem é a vítima? 1 ou 2" (o "escolhe 1 ou 2" da traicao_dentista foi o que mais deu comentário).
+4. FB entrega ~200 de alcance fixo para qualquer Reel (sem curtida): não decide nada; YT e IG decidem.
+5. Duração 63-66 s confirmada: melhor conclusão no TT (2,9-4,2%) que os de 83-88 s (0-1%).
 ### Métricas TT 21/12 21:00 (produção 20:50; Windsor por vídeo)
 traicao_dentista 75 views / 8,5 s / 4,1% até o fim (segue o melhor); traicao_dentista_p2 = TT 7721863206213406004: 60 views / 4,7 s / 1,3% (P2 segura menos: o resumo inicial pode estar fazendo sair; na reality_noiva_p2 o resumo veio DEPOIS do gancho do anel); reality_noiva 20 views / 1,0 s em ~1 h (cedo); sogra_casamento 0 no TT. Comentários no TT: 0 em todos.
 ### Métricas 21/12 19:55 (YT API via Zapier)
@@ -227,17 +251,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-1. virou_o_jogo_reality_noiva_p2.mp4 (produção 21/12 20:50; PARTE 2 do reality_noiva, postar ANTES do fofoca_foto)
-   - Título YT: Ela devia PERDOAR o Abacaxi depois do reality? 💍😱 (Parte 2) #shorts
-   - Duração: 67,1 s
-   - enredo nº 3 (reality na mansão, votação) + 4/5 (traído ganha tudo); final 1 (sem comentários na P1): Abacaxi eliminado com 87%, vídeo no telão, Laranja perde patrocínio e é expulsa pela regra da casa, Uva leva o milhão sozinha; virada final: Abacaxi pede a Uva em casamento na porta da casa ("Você quer o meu perdão... ou o meu milhão?"); teste: abertura FLASH-FORWARD + OBJETO (close do Abacaxi com o anel na fachada) e fim com SIM/NÃO (em vez de 1/2), pista 👀 "ele só voltou depois que ela ganhou"; sala verde-petróleo (P1 era roxa).
-   - Capa: virou_o_jogo_reality_noiva_p2_capa.jpg (Laranja em choque em close, parede verde-petróleo, "O VÍDEO FOI PRO TELÃO", tag "PARTE 2"; já no 1º quadro do mp4)
-   - Legenda: PARTE 2 👉 a Parte 1 está no perfil! "Eliminado e humilhado... e vim te pedir em CASAMENTO!" 💍😱 O Brasil votou, o vídeo do quarto foi pro telão e a Uva levou o milhão sozinha... mas o Abacaxi voltou com um anel. Ele só apareceu DEPOIS que ela ganhou 👀 A Uva devia perdoar? Comenta SIM ou NÃO 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #reality #traicao
-   - Legenda TikTok: Parte 2 👉 Parte 1 no perfil. Ela devia perdoar o Abacaxi? SIM ou NÃO 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
-   - Título TikTok: Eliminado e humilhado... e vim te pedir em CASAMENTO!
-   - Postagem: YT 1ª linha da descrição "▶️ PARTE 1: https://www.youtube.com/shorts/D2M4Zvdzi_0" e depois editar a descrição da P1 com o link da P2; IG: comentário com o link da P1 (IG P1 = 18033042917922282) e na P1 com o link da P2; FB 1ª linha "PARTE 2 — a Parte 1 é o Reel anterior na página".
-
-2. virou_o_jogo_fofoca_foto.mp4 (produção 21/12 17:50; se a PARTE 2 do reality_noiva ficar pronta, ela entra ANTES deste na fila)
+1. virou_o_jogo_fofoca_foto.mp4 (produção 21/12 17:50)
    - Título YT: A fofoqueira espalhou a foto do noivo com OUTRA... mas quem tirou a foto? 😱 #shorts
    - Duração: 63,9 s
    - enredo nº 7 (fofoqueira vilã, separa casal e é desmascarada) + virada "a fofoqueira era a EX dele"; teste: abertura OBJETO MISTERIOSO (close da Pera com o celular, na rua), cenário loja/doceria com parede LILÁS (engine.js: loja agora aceita "parede"), história fechada com 3 viradas (a "outra" era sobrinha do vendedor e ele foi buscar a aliança → quem tirou a foto foi a Pera → ela é a ex do noivo) + dúvida final que divide ("por que o Coco escondeu que a ex morava do lado?") e pergunta SIM/NÃO. Pista escondida ("a vitrine da joalheria 👀") aos 13 s.
