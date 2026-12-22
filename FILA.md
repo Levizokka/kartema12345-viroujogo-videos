@@ -1,5 +1,7 @@
 # Fila de postagens - Virou o Jogo
 
+> **NOVO (Levi, 21/12 22h): 2 Reels por dia, às 12:50 e 19:50 (Brasília). VÍDEO LONGO CANCELADO.** Uma única tarefa ("Virou o Jogo - 2 Reels por dia (cria e posta)") posta o 1º de "Próximos" e depois cria o próximo vídeo. As antigas tarefas de postagem (5/dia) e dos longos foram apagadas. YouTube: 12:50 pelo Buffer, 19:50 pela Windsor. Relatório diário na execução das 12:50.
+
 > **REGRA MÁXIMA (Levi, 21/12 madrugada): "Aplique tudo para os próximos vídeos, não use a mesma ideia antiga, somente as novas."**
 > A partir de 21/12, TODO vídeo novo (curto e longo) segue SÓ estas seções: "TEMAS QUE MAIS DÃO VIEWS NA INTERNET", "ANÁLISE TIKTOK 21/12", "DIREÇÃO DO LEVI 21/12 PARA OS CURTOS" e "Longos - DIREÇÃO DO LEVI 21/12".
 > PROIBIDO a partir de agora: sogra x nora, Dona Pêssego/Limão, cunhada, presente de Natal, sabotagem de comida, e continuar a série longa "A Sogra Pêssego" (ENCERRADA). As regras antigas ("~70% sogra", "cena 1 = grito em close", alvo 65-80 s etc.) NÃO valem mais; servem só como histórico de métricas.
