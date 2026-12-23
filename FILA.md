@@ -304,6 +304,14 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Legenda TikTok: Você casava com ele mesmo assim? SIM ou NÃO? Comenta 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Olha essa foto! O noivo da Morango com OUTRA!
 
+2. virou_o_jogo_tres_namorados.mp4 (produção 23/12 19:50; vídeo FECHADO, final 1/2 com nomes)
+   - Título YT: Ele foi tirar satisfação com o "outro"... e ela tinha TRÊS? 😱 Quem devia perdoar? #shorts
+   - Duração: 68,2 s (render de 70,5 s acelerado 3,5% para ficar abaixo de 70 s)
+   - enredo nº 9 invertido ("a outra era eu" com homens: o traído vai brigar com o "amante" e descobre que o amante é o NOIVO dela; os dois se unem e aparecem juntos no aniversário) + virada final do enredo 1 (chega um 3º com anel: casamento amanhã); por quê: enredo 9 virou o nº 1 da análise 23/12 19:55 (outra_era_eu YT 1019 em 7 h, IG 252 com 37% pulando, TT 12,5 s), então variação nova do campeão com elenco, cenário e virada diferentes; teste: abertura OBJETO MISTERIOSO (close do Coco com o celular no quarto à noite; as 2 anteriores foram flagra), protagonista HOMEM pela 1ª vez, 1ª revelação aos ~8 s ("A Laranja é minha NOIVA há dois anos!"), pista 👀 aos ~25 s ("ela NUNCA fala o nome deles"), pergunta final mais polêmica ("se ela pedisse perdão, quem devia aceitar? 1 Coco ou 2 Abacaxi"); elenco novo (Coco camisa verde, Abacaxi de terno azul, Laranja de vestido roxo com óculos e colar, Pera de bigode e camisa vermelha); cenários quarto noite + café parede verde-escura + sala parede azul-clara; 21 cenas.
+   - Capa: virou_o_jogo_tres_namorados_capa.jpg (Coco e Abacaxi em choque lado a lado, sala azul-clara, "ELA TINHA TRÊS?!", tag "TRAIÇÃO"; já no 1º quadro do mp4)
+   - Legenda: "Fica longe da MINHA namorada!" 😱 O Coco foi tirar satisfação com o cara da foto... e ouviu: "Namorada?! Ela é minha NOIVA há dois anos!" 💍 Os dois se juntaram e apareceram JUNTOS no aniversário da Laranja 🎁 Mas aí a campainha tocou de novo 👀 Quem percebeu que ela nunca falava o nome deles? Se ela pedisse perdão, quem devia aceitar? Comenta 1 (Coco) ou 2 (Abacaxi) 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #traicao #namorada
+   - Legenda TikTok: Ela tinha TRÊS namorados 😱 Se pedisse perdão, quem aceitava? 1 Coco ou 2 Abacaxi? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Namorada?! A Laranja é minha NOIVA há dois anos!
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.

@@ -1,0 +1,623 @@
+{
+ "titulo_topo": "ELE FOI TIRAR SATISFAÇÃO 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "quarto": {},
+  "loja": {
+   "placa": "CAFÉ",
+   "parede": "#3a5a40"
+  },
+  "sala": {
+   "parede": "#9ad0ec"
+  }
+ },
+ "capa": {
+  "cena": 17,
+  "t": 0.6,
+  "texto": "ELA TINHA TRÊS?!",
+  "tag": "TRAIÇÃO",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "coco": {
+   "nome": "Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#6a994e",
+   "calca_cor": "#d8c8a8",
+   "manga_curta": true,
+   "sobrancelha": true,
+   "sapato": "#3b2a20",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.0
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#1f3a68",
+   "calca_cor": "#1f3a68",
+   "terno": true,
+   "gravata": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.02
+  },
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2cbf",
+   "cilios": true,
+   "batom": true,
+   "oculos": true,
+   "colar": true,
+   "sapato": "#4a1a7a",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.1
+  },
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "calca",
+   "roupa_cor": "#c0392b",
+   "calca_cor": "#2b2b2b",
+   "bigode": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.12
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Ela marcou OUTRO cara como 'amor'?!",
+   "cenario": "quarto",
+   "cam": "close:coco",
+   "fala": "coco",
+   "punch": true,
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "coco:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Às duas da manhã, o Coco achou a foto e foi atrás do cara.",
+   "cenario": "loja",
+   "cam": "geral",
+   "selo": "NO DIA SEGUINTE",
+   "selo_cor": "#3a5a40",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -1.5,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "parada",
+     "expr": "brava",
+     "x_fim": -0.6,
+     "anda_ini": 0.1,
+     "anda_dur": 1.5
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Fica longe da MINHA namorada!",
+   "cenario": "loja",
+   "cam": "dupla",
+   "fala": "coco",
+   "punch": true,
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Namorada?! A Laranja é minha NOIVA há dois anos!",
+   "cenario": "loja",
+   "cam": "close:abacaxi",
+   "fala": "abacaxi",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Noiva?! Pra mim ela disse que era solteira!",
+   "cenario": "loja",
+   "cam": "close:coco",
+   "fala": "coco",
+   "punch": true,
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "E pra mim ela disse que trabalhava à noite...",
+   "cenario": "loja",
+   "cam": "medio:abacaxi",
+   "fala": "abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "Os dois fizeram as contas: de dia com um, de noite com o outro.",
+   "cenario": "loja",
+   "cam": "dupla",
+   "selo": "AS CONTAS",
+   "selo_cor": "#e76f51",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "brava"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ]
+  },
+  {
+   "texto": "Oi, amorzinho! Hoje não dá, tô no trabalho, tá?",
+   "cenario": "sala",
+   "cam": "medio:laranja",
+   "fala": "laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranja:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu? Ela NUNCA fala o nome deles 👀",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "rindo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranja:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Sábado é o aniversário dela. A gente vai junto.",
+   "cenario": "loja",
+   "cam": "medio:coco",
+   "fala": "coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "No sábado, a Laranja abriu a porta esperando um só.",
+   "cenario": "sala",
+   "cam": "geral",
+   "selo": "SÁBADO",
+   "selo_cor": "#7b2cbf",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 1.2,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "coco",
+     "x": -1.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "segurar",
+     "expr": "convencida",
+     "x_fim": -1.2,
+     "anda_ini": 0.2,
+     "anda_dur": 1.5
+    },
+    {
+     "id": "abacaxi",
+     "x": -2.4,
+     "z": 0.0,
+     "vira": 0.5,
+     "pose": "segurar",
+     "expr": "convencida",
+     "x_fim": -0.1,
+     "anda_ini": 0.2,
+     "anda_dur": 1.5
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "coco:dir"
+    },
+    {
+     "tipo": "presente",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "E os dois disseram juntos: FELIZ ANIVERSÁRIO, AMOR!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "punch": true,
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "oferecer",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "coco:dir"
+    },
+    {
+     "tipo": "presente",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Vocês dois... se CONHECEM?!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "fala": "laranja",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Desde terça. A gente comparou as suas fotos, Laranja.",
+   "cenario": "sala",
+   "cam": "medio:coco",
+   "fala": "coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "Eu ia escolher um de vocês, eu juro!",
+   "cenario": "sala",
+   "cam": "medio:laranja",
+   "fala": "laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Aí a campainha tocou de novo. Era o Pera... com um anel.",
+   "cenario": "sala",
+   "cam": "geral",
+   "punch": true,
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "pera",
+     "x": 1.9,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "oferecer",
+     "expr": "apaixonada",
+     "x_fim": 1.0,
+     "anda_ini": 0.2,
+     "anda_dur": 1.5
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "pera:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Amor! Nosso casamento é AMANHÃ, cadê o vestido?",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "fala": "pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "CASAMENTO?! Ela tinha TRÊS?!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "fala": "abacaxi",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    },
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Então eu era o terceiro? Pode ficar com o anel. Tô fora!",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "fala": "pera",
+   "punch": true,
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Os três foram embora juntos. E a Laranja ficou sozinha na própria festa.",
+   "cenario": "sala",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Se ela pedisse perdão, quem devia aceitar? 1 Coco ou 2 Abacaxi? 👇",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "pensar",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ]
+  }
+ ]
+}
