@@ -50,6 +50,7 @@ REGRAS (produção e postagem):
 
 - 2026-12-22 12:54 virou_o_jogo_reality_noiva_p2.mp4 (3D frutas, enredo 3 reality + 4/5, PARTE 2 final 1, flash-forward + objeto (anel), SIM/NÃO, 67,1 s, COM capa própria) | motivo: Parte 2 cuja P1 saiu ontem 19:53 (regra: P2 primeiro, até ~1 dia) | IG 18109314521659700 (cover_url capa) | FB 1465540023315570_122106103989585538 (vídeo 3347987648743926) | TT Buffer 6b2a9d48c93c0e90e2725727 (shareNow 12:54, thumbnailOffset 0) | YT irzBf7G6OlE via Windsor 12:56 (Buffer deu limite diário; https://www.youtube.com/shorts/irzBf7G6OlE). Anti-duplicata conferida antes (nada saído). Ligada à P1: descrição do YT da P1 editada com link da P2; comentários IG nas duas; FB 1ª linha "PARTE 2".
 - 2026-12-22 19:53 virou_o_jogo_vinganca_altar.mp4 (3D frutas, enredo 5 vingança + 1 traição, FECHADO SIM/NÃO, flash-forward confronto, Laranja protagonista, 67,5 s, COM capa própria) | motivo: traição/triângulo = nº 1 do ranking 22/12 (fofoca_foto = enredo 7, sem dado); último postado foi reality (Uva/Abacaxi), então enredo e elenco diferentes | IG 18122113774802939 (cover_url capa) | FB 1465540023315570_122106505077585538 (vídeo 1482367346744768) | TT 7722265446363221269 (Buffer 6b2aff8626d3a0dbe54721a3, sent 19:54, thumbnailOffset 0) | YT oTO2imXgqFA via Buffer 19:54 (https://www.youtube.com/shorts/oTO2imXgqFA; Windsor já usado hoje). Anti-duplicata conferida antes (nada saído).
+- 2026-12-23 12:54 virou_o_jogo_outra_era_eu.mp4 (3D frutas, enredo 9 "a outra era eu" (família traição), FECHADO 1/2 "quem é a vítima?", abertura flagra em dupla na loja de noivas, Melancia protagonista, 69,2 s, COM capa própria) | motivo: família traição = nº 1 do ranking 23/12 12:55 (traicao_dentista YT 1216/IG 1342+1325/4 coment.; vinganca_altar YT 625 em 17 h) e abertura FLAGRA é a que menos pula no IG (28%); último postado (vinganca, Laranja, enredo 5+1) tem enredo e elenco diferentes | IG 18133040584917242 (cover_url capa) | FB 1465540023315570_122107170051585538 (vídeo 1837747547461560) | TT Buffer 6b2beec0b0bc44edf8c38832 (shareNow 12:54, thumbnailOffset 0) | YT Axr-U-QOpUQ via Windsor 12:55 (https://www.youtube.com/shorts/Axr-U-QOpUQ). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
 ## CAPA (postagem, desde 20/12 21h)
 Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
 - Instagram: instagram_create_video_post com cover_url = https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/virou_o_jogo_NOME_capa.jpg (confira 200 com curl antes).
@@ -70,6 +71,7 @@ Uso YouTube 20/12: Windsor (natal_presente 07:54), Metricool (sogra_pudim 12:56)
 Uso YouTube 21/12: Windsor (traicao_dentista 12:53), Buffer (traicao_dentista_p2 17:53, YT c6-rDnPqZn4), Metricool (reality_noiva 19:58, YT D2M4Zvdzi_0). Próximos: Zapier (22:50), Make. Obs.: a postagem das 7:50 foi cortada pelo limite de uso, mas CHEGOU a postar o traicao_dentista no IG e no FB (07:52) sem anotar; a das 12:50 postou de novo (duplicado no IG/FB).
 MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (contagem de views fica escondida). Depois de cada envio pelo Make, corrija com Zapier execute_zapier_write_action(YouTubeV4CLIAPI, _zap_raw_request, tool_name youtube_make_api_mutating_request, method PUT, url https://www.googleapis.com/youtube/v3/videos?part=status, body {id, status:{privacyStatus public, embeddable true, publicStatsViewable true, license youtube, selfDeclaredMadeForKids false}}). Melhor ainda: ajustar o módulo do cenário (embeddable/publicStatsViewable true). Buffer: limite é janela de 24 h (próximo YT pelo Buffer só após ~17:53 de 21/12). Manter ≥1 h entre uploads no YouTube.
 Uso YouTube 22/12: Buffer deu limite (24 h desde 21/12 17:53) → Windsor (reality_noiva_p2 12:56, irzBf7G6OlE). 19:54 Buffer (vinganca_altar, oTO2imXgqFA). 23/12: Buffer só depois de 19:54 → 12:50 usar Windsor (zera 05:00 BRT); 19:50 Buffer.
+Uso YouTube 23/12: Windsor (outra_era_eu 12:55, Axr-U-QOpUQ). 19:50: Buffer (24 h desde 22/12 19:54 → liberado às ~19:55; se der limite, tentar Metricool/Zapier).
 (nenhum)
 
 ## O que o público gosta
@@ -255,7 +257,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-1. virou_o_jogo_fofoca_foto.mp4 (produção 21/12 17:50)
+1. virou_o_jogo_fofoca_foto.mp4 (produção 21/12 17:50) — próximo: 19:50 de 23/12 (enredo 7, protagonista Morango, diferente do outra_era_eu)
    - Título YT: A fofoqueira espalhou a foto do noivo com OUTRA... mas quem tirou a foto? 😱 #shorts
    - Duração: 63,9 s
    - enredo nº 7 (fofoqueira vilã, separa casal e é desmascarada) + virada "a fofoqueira era a EX dele"; teste: abertura OBJETO MISTERIOSO (close da Pera com o celular, na rua), cenário loja/doceria com parede LILÁS (engine.js: loja agora aceita "parede"), história fechada com 3 viradas (a "outra" era sobrinha do vendedor e ele foi buscar a aliança → quem tirou a foto foi a Pera → ela é a ex do noivo) + dúvida final que divide ("por que o Coco escondeu que a ex morava do lado?") e pergunta SIM/NÃO. Pista escondida ("a vitrine da joalheria 👀") aos 13 s.
@@ -264,15 +266,6 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Legenda TikTok: Você casava com ele mesmo assim? SIM ou NÃO? Comenta 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Olha essa foto! O noivo da Morango com OUTRA!
 
-
-2. virou_o_jogo_outra_era_eu.mp4 (produção 22/12 19:50; vídeo FECHADO, sem parte)
-   - Título YT: Ela foi pegar a AMANTE do namorado... mas a amante era ELA 😱 Quem é a vítima? #shorts
-   - Duração: 69,2 s
-   - enredo nº 9 ("a outra era eu": a traída descobre que ela é que era a amante e as duas se unem contra o traidor; variação do enredo 1); por quê: traição/triângulo é o nº 1 do ranking 22/12 19:58 (YT 1147, IG 2.666 nas 2 cópias, 4 comentários) e o enredo 9 ainda não tinha sido usado (teste de enredo novo); teste: abertura FLAGRA em dupla na loja de noivas (a noiva grita "Eu sou a NOIVA dele há 3 anos!", 1ª revelação aos ~6 s "a amante era ELA"), história FECHADA com pergunta de 2 opções "Quem é a vítima? 1 a Melancia, 2 a Pera" (o 1/2 da traicao_dentista foi o que mais comentou; Parte 2 parada), pista 👀 ("ele sempre sumia no sábado", dita por ele aos ~17 s), final com 3ª mensagem; elenco novo (Melancia de vestido laranja, Pera noiva, Limão HOMEM de terno preto e gravata roxa), cenários loja "NOIVAS & CIA" parede azul-claro + quarto noite + rua + fachada "SALÃO DAS FLORES".
-   - Capa: virou_o_jogo_outra_era_eu_capa.jpg (Limão em choque em close na porta do salão, "AS DUAS ERAM NOIVAS DELE?", tag "A OUTRA ERA EU"; já no 1º quadro do mp4)
-   - Legenda: "Eu sou a NOIVA dele há 3 anos! E você?!" 😱 A Melancia achou o recado "a prova do vestido é amanhã" no celular do namorado e foi pegar a amante... mas a amante era ELA 💍 As duas se juntaram e no sábado o Limão recebeu DUAS noivas no salão 👰👰 Quem é a vítima? Comenta 1 (Melancia) ou 2 (Pera) 👇 Quem percebeu por que ele sempre sumia no sábado? 👀 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #traicao #amante
-   - Legenda TikTok: Ela foi pegar a amante... e a amante era ELA 😱 Quem é a vítima? 1 ou 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
-   - Título TikTok: Eu sou a NOIVA dele há 3 anos! E você?!
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
