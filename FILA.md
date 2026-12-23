@@ -75,13 +75,31 @@ Uso YouTube 23/12: Windsor (outra_era_eu 12:55, Axr-U-QOpUQ). 19:50: Buffer (24 
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (22/12 19:58; do que mais dá views para o que menos)
-1. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista, abertura flagra no celular): YT 1147, IG 1341 (+1325 da cópia), menor "pulou nos 3 s" do IG (28%), 4 comentários no IG (máximo do canal); TT 118 / 9,1 s / 3,8%. CAMPEÃO.
-2. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1109 (bom ritmo), mas IG 168 e TT 95 / 5,3 s (Parte 2 segura pouco fora do YT).
-3. Enredo 3 REALITY na mansão: MELHOR retenção do TT (P1 126 / 10,3 s / 4,7%; P2 62 / 10,0 s / 3,3% e o 1º COMENTÁRIO do canal no TikTok); IG fraco (P1 144, P2 127 com 55% pulando); YT P1 travado (2), P2 205 em 7 h (~29/h, metade do ritmo da P2 da traição).
-4. Enredo 5+1 VINGANÇA da traída (vinganca_altar): postado 22/12 19:53, sem dado.
-5. Enredo 7 FOFOQUEIRA (fofoca_foto): na fila, sem dado.
-Em produção: enredo 9 "A OUTRA ERA EU" (outra_era_eu). Não testados: 2 troca de par, 4 bilionário secreto, 6 segredo de família, 8 bebê "de quem é?".
+### RANKING ATUAL DE ENREDOS (23/12 12:55; do que mais dá views para o que menos)
+1. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista, abertura FLAGRA no celular): YT 1216, IG 1342 (+1325 da cópia), só 28% pulam no IG, 4 comentários no IG (máximo do canal); TT 118 / 9,1 s / 3,8%. CAMPEÃO.
+2. Enredo 5+1 VINGANÇA da traída (vinganca_altar): YT 625 em 17 h (~37/h = mesmo ritmo da traição P1), mas IG 124 com 49,5% pulando e TT 67 / 8,2 s / 3,1%; 0 comentários (SIM/NÃO). Provisório.
+3. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1121; IG 168 (47% pulam); TT 95 / 5,3 s.
+4. Enredo 3 REALITY: melhor retenção do TT (P1 130 / 10,7 s / 4,5%; P2 88 / 10,9 s / 4,5%, 1 coment. no TT); YT P1 travado (2) e P2 parou em 215; IG 132-144 (40-55% pulam).
+5. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): postado 23/12 12:54, sem dado.
+6. Enredo 7 FOFOQUEIRA (fofoca_foto): na fila (19:50 de 23/12), sem dado.
+Em produção 23/12: enredo 2 TROCA DE PAR (teste de enredo novo). Não testados: 4 bilionário secreto, 6 segredo de família, 8 bebê "de quem é?".
+### ANÁLISE 23/12 12:55 (Windsor por vídeo: TT (cache de ~1 dia), IG, YT, FB alcance)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT (views/h) | IG views / pulou 3 s / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| traicao_dentista (P1 1/2) | 1 | flagra celular | Maçã | 63,7 s | 48 h | 1216 (~25/h; 1155 nas 1as 24 h) | 1342 / 28% / 24,4 s | 118 / 9,1 s / 3,8% | 211 | 22/51/9 | IG 4 |
+| traicao_dentista_p2 | 10 | flash-forward + resumo | Melancia | 64,7 s | 43 h | 1121 (~26/h) | 168 / 47% / 14,5 s | 95 / 5,3 s / 1,5% | 204 | 14/7/5 | IG 1 |
+| reality_noiva (P1 1/2) | 3 | grito/confronto | Uva | 66,0 s | 41 h | 2 (travado) | 144 / 40% / 14,7 s | 130 / 10,7 s / 4,5% | 217 | 0/1/9 | IG 1, FB 1 |
+| reality_noiva_p2 (SIM/NÃO) | 3 | flash-forward + anel | Uva | 67,1 s | 24 h | 215 (parou: 205 em 7 h) | 132 / 55% / 9,0 s | 88 / 10,9 s / 4,5% | 202 | 3/0/2 | TT 1, IG 1 |
+| vinganca_altar (SIM/NÃO) | 5+1 | flash-forward confronto | Laranja | 67,5 s | 17 h (provisório) | 625 (~37/h) | 124 / 49,5% / 14,1 s | 67 / 8,2 s / 3,1% | 202 | 12/1/1 | 0 |
+| outra_era_eu (1/2) | 9 | flagra em dupla | Melancia | 69,2 s | recém | - | - | - | - | - | - |
+| antigos 19-20/12 (sogra etc., proibidos) | - | - | - | 66-88 s | 48 h+ | 1173-1559 | 137-1368 (sogra_madrugada subiu p/ 1299 e sogra_colar p/ 1006 no IG depois de 48 h) | 61-107 / 3-9 s | ~200 | - | YT morango 1 |
+Totais 23/12 12:55: YT ~13.400 views nos Shorts no ar, 25 inscritos | IG ~9.180 views, 4 seguidores | FB ~200 de alcance por Reel, 5 seguidores | TT 1.245 views (17 vídeos, cache), 1 comentário.
+CONCLUSÕES 23/12 12:55:
+1. FAZER MAIS: família traição (1, 5, 9, 10) com noiva/casamento: é o que o YT distribui (vinganca 625 em 17 h, mesmo ritmo da traição P1).
+2. PARAR: abertura FLASH-FORWARD. Todas as aberturas flash-forward tiveram 47-55% pulando nos 3 s no IG (traicao_p2 47%, vinganca 49,5%, reality_p2 55%) contra 28% da abertura FLAGRA (traicao_dentista). Abrir com FLAGRA/objeto/confronto acontecendo agora, não com cena do futuro.
+3. COMENTÁRIOS: a pergunta "1 ou 2" com os NOMES (traicao_dentista: 4 no IG) comenta mais que SIM/NÃO (vinganca 0, reality_p2 1). Manter fim "Comenta 1 (nome) ou 2 (nome)".
+4. TikTok: melhores tempos (10,7-10,9 s, 4,5% até o fim) são do reality, com confronto em grupo e várias vozes; 62-68 s.
+5. IG entrega tarde: vídeos antigos passaram de 1.000 depois de 48 h; não julgar IG antes de 48 h.
 ### ANÁLISE 22/12 19:58 (Windsor por vídeo: TT, IG, YT; YT conferido na API via Zapier; FB não consultado: alcance fixo ~200 por Reel, não decide)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT (views/h) | IG views / pulou 3 s / tempo médio | TT views / tempo médio / até o fim | curt. (YT/IG/TT) | coment. |
 |---|---|---|---|---|---|---|---|---|---|---|
