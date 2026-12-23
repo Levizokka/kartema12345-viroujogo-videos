@@ -285,6 +285,15 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Título TikTok: Olha essa foto! O noivo da Morango com OUTRA!
 
 
+2. virou_o_jogo_troca_par.mp4 (produção 23/12 12:50; vídeo FECHADO, final 1/2)
+   - Título YT: Ela trocou o namorado FIEL pelo galã... e a ex dele voltou com QUEM? 😱 #shorts
+   - Duração: 67,8 s
+   - enredo nº 2 (TROCA DE PAR: a mocinha larga o namorado certinho pelo galã problemático → fofoca/foto → barraco → arrependimento) + virada dupla (o galã só usava ela pra fazer ciúme na ex; a ex chega namorando o ex-namorado fiel dela); por quê: família traição/triângulo é o nº 1 do ranking 23/12 12:55 e o enredo 2 ainda não tinha sido testado (1 teste de enredo novo a cada 4); teste: abertura FLAGRA/confronto acontecendo agora na PISCINA (nada de flash-forward, que teve 47-55% pulando no IG), 1ª revelação já na 1ª fala, final "1 (nome) ou 2 (nome)" (o que mais comentou), pista 👀 aos ~25 s ("ele marcava SEMPRE a mesma pessoa"); elenco novo (Maçã de vestido verde-água, Coco de óculos e camisa azul-clara, Abacaxi de preto com corrente, Uva de rosa e óculos); cenários piscina + sala parede AMARELA + rua; 20 cenas (cortadas de 24 para caber em 62-70 s).
+   - Capa: virou_o_jogo_troca_par_capa.jpg (Abacaxi em choque em close, fundo claro da piscina, "A EX VOLTOU COM QUEM?", tag "TROCA DE PAR"; já no 1º quadro do mp4)
+   - Legenda: "Larguei meu namorado por você... e era tudo pra fazer CIÚME na sua ex?!" 😱 A Maçã trocou o Coco, o namorado mais fiel do bairro, pelo galã Abacaxi... mas na festa da piscina a ex dele apareceu. E chegou de mãos dadas com QUEM? 👀 Quem percebeu quem o Abacaxi marcava em toda foto? O Coco devia voltar? Comenta 1 (volta com a Maçã) ou 2 (fica com a Uva) 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #trocadepar #traicao
+   - Legenda TikTok: Ela trocou o fiel pelo galã... e se deu mal 😱 O Coco volta? 1 Maçã ou 2 Uva? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Larguei meu namorado por você... e era tudo pra fazer CIÚME na sua ex?!
+
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
 Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.

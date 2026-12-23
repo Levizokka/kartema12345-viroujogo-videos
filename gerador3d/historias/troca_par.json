@@ -1,0 +1,559 @@
+{
+ "titulo_topo": "ELA TROCOU O FIEL PELO GALÃ 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#ffe29a"
+  },
+  "piscina": {},
+  "rua": {}
+ },
+ "capa": {
+  "cena": 15,
+  "t": 0.6,
+  "texto": "A EX VOLTOU COM QUEM?",
+  "tag": "TROCA DE PAR",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "maca": {
+   "nome": "Maçã",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#2a9d8f",
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#1d5c55",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.06
+  },
+  "coco": {
+   "nome": "Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#9fd3ff",
+   "calca_cor": "#3d4a5c",
+   "manga_curta": true,
+   "oculos": true,
+   "sapato": "#3b2a20",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 0.98
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#1d1d1d",
+   "calca_cor": "#2b2b2b",
+   "colar": true,
+   "sobrancelha": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.1
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#ff4d9d",
+   "cilios": true,
+   "batom": true,
+   "oculos": true,
+   "colar": true,
+   "sapato": "#c2185b",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.16
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Larguei meu namorado por você... e era tudo pra fazer CIÚME na sua ex?!",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "celular",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "maca",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Uma semana antes, a Maçã tinha o namorado mais fiel do bairro.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "bracos_cruzados",
+     "expr": "neutra"
+    },
+    {
+     "id": "coco",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    }
+   ],
+   "selo": "1 SEMANA ANTES",
+   "selo_cor": "#2a9d8f",
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "coco:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Coco, você é certinho DEMAIS. Que tédio.",
+   "cenario": "sala",
+   "cam": "close:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "maca"
+  },
+  {
+   "texto": "Aí apareceu o Abacaxi. Moto, corrente e muita conversa.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -1.4,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "acenar",
+     "expr": "convencida",
+     "x_fim": 0.4,
+     "anda_ini": 0.1,
+     "anda_dur": 1.8
+    }
+   ]
+  },
+  {
+   "texto": "Gata, larga esse chato. Comigo é festa todo dia!",
+   "cenario": "rua",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Coco, acabou. Eu vou ficar com o Abacaxi.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    },
+    {
+     "id": "coco",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "maca",
+   "punch": true,
+   "selo": "NO DIA SEGUINTE",
+   "selo_cor": "#c0392b",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Ela postou foto com o Abacaxi. O bairro inteiro comentou.",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "celular",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "MIL COMENTÁRIOS",
+   "selo_cor": "#e76f51",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "maca:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu? Ele marcava SEMPRE a mesma pessoa 👀",
+   "cenario": "rua",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "No sábado, festa na piscina. Até que chegou a Uva.",
+   "cenario": "piscina",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.2,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "parada",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "parada",
+     "expr": "feliz"
+    },
+    {
+     "id": "uva",
+     "x": 1.6,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "convencida",
+     "x_fim": 0.9,
+     "anda_ini": 0.2,
+     "anda_dur": 1.6
+    }
+   ],
+   "selo": "SÁBADO",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "Oi, Abacaxi. Vi suas fotos. Tá com ciúme de mim, é?",
+   "cenario": "piscina",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "Uva! Eu sabia que você ia voltar!",
+   "cenario": "piscina",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "apaixonada"
+    }
+   ],
+   "fala": "abacaxi",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Voltar?! E eu sou o quê, então?!",
+   "cenario": "piscina",
+   "cam": "close:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "maca",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Você? Você era só a foto pra ela ver.",
+   "cenario": "piscina",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "abacaxi",
+   "punch": true
+  },
+  {
+   "texto": "Calma, Abacaxi. Eu vim te apresentar meu namorado novo.",
+   "cenario": "piscina",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "E quem chegou de mãos dadas com ela... foi o COCO!",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "parada",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "coco",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "O COCO?! Aquele chato?!",
+   "cenario": "piscina",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "abacaxi",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "A gente se conheceu nos comentários da SUA foto.",
+   "cenario": "piscina",
+   "cam": "medio:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "coco"
+  },
+  {
+   "texto": "Chato não. FIEL. Coisa que você nunca foi.",
+   "cenario": "piscina",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "uva",
+   "punch": true
+  },
+  {
+   "texto": "Você me trocou por uma foto. Agora quem escolhe sou eu.",
+   "cenario": "piscina",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "coco",
+   "punch": true
+  },
+  {
+   "texto": "Ele volta? 1 com a Maçã, 2 com a Uva. Comenta! 👇",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "triste"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ]
+  }
+ ]
+}
