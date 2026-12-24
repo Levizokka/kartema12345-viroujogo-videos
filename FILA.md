@@ -19,6 +19,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - Antes de apagar no YouTube, confira status com part=status: se publicStatsViewable=false (caso do Make), corrija e espere mais 24 h em vez de apagar.
 - Se a métrica de uma rede falhar ou vier vazia, NÃO apague (sem dado = não apaga).
 - Na linha do vídeo em "Postados", acrescente "APAGADO <rede> <data> (<views> views)". Liste no relatório das 7:50 o que foi apagado.
+- Checagem 24/12 12:58: com 48 h+: reality_noiva_p2 (48 h) YT 240, IG 133, FB 204; traicao_dentista(+p2), reality_noiva IG/FB/TT, antigos: todos ≥100 → nada apagado. vinganca_altar faz 48 h às 19:53 (YT 802, IG 128, FB 203: acima de 100).
 - Checagem 23/12 19:59: reality_noiva YT D2M4Zvdzi_0 (2 views, 48 h, público/stats visíveis) → APAGADO YT (a descrição da P2 irzBf7G6OlE ainda aponta para ela; P1 segue no IG/FB/TT). Demais com 48 h+: IG 127-1368, FB alcance 188-227, YT 1170+ → nada mais a apagar. IG do LONGO (3 views) segue: só pelo app.
 - Checagem 22/12 19:58: YT conferido na API (públicos, stats visíveis) → APAGADO YT: sogra_madrugada iiBQqNv5AIQ (4 views, 74 h), sogra_colar 144wBr8P88w (1 view, 48 h), LONGO sogra_ep1 65Rdu1O3cHU (0 views, 52 h). IG do LONGO 18122579159080169 (3 views) NÃO deu para apagar: a Windsor só apaga mídia de conta ligada pelo Facebook Login e o IG está ligado pelo Instagram Login → Levi apaga no app (ou reconectar o IG na Windsor via Facebook). reality_noiva YT D2M4Zvdzi_0 (2 views) faz 48 h às 19:58 de 23/12: julgar amanhã 19:50. Demais acima de 100 em todas as redes.
 - Checagem 22/12 12:57: sogra_gerente YT Mh25KVw_BD8 (4 views, 64 h, status público/stats visíveis) → APAGADO YT. Demais vídeos com 48 h+ acima de 100 em todas as redes. Ainda sem 48 h e abaixo de 100: LONGO sogra_ep1 (YT 0, IG 3; 48 h às 16:14 de hoje), sogra_madrugada YT 6 (48 h às 17:52), sogra_colar YT 1 (48 h às 19:56) → julgar na execução das 19:50.
@@ -53,7 +54,7 @@ REGRAS (produção e postagem):
 - 2026-12-22 19:53 virou_o_jogo_vinganca_altar.mp4 (3D frutas, enredo 5 vingança + 1 traição, FECHADO SIM/NÃO, flash-forward confronto, Laranja protagonista, 67,5 s, COM capa própria) | motivo: traição/triângulo = nº 1 do ranking 22/12 (fofoca_foto = enredo 7, sem dado); último postado foi reality (Uva/Abacaxi), então enredo e elenco diferentes | IG 18122113774802939 (cover_url capa) | FB 1465540023315570_122106505077585538 (vídeo 1482367346744768) | TT 7722265446363221269 (Buffer 6b2aff8626d3a0dbe54721a3, sent 19:54, thumbnailOffset 0) | YT oTO2imXgqFA via Buffer 19:54 (https://www.youtube.com/shorts/oTO2imXgqFA; Windsor já usado hoje). Anti-duplicata conferida antes (nada saído).
 - 2026-12-23 12:54 virou_o_jogo_outra_era_eu.mp4 (3D frutas, enredo 9 "a outra era eu" (família traição), FECHADO 1/2 "quem é a vítima?", abertura flagra em dupla na loja de noivas, Melancia protagonista, 69,2 s, COM capa própria) | motivo: família traição = nº 1 do ranking 23/12 12:55 (traicao_dentista YT 1216/IG 1342+1325/4 coment.; vinganca_altar YT 625 em 17 h) e abertura FLAGRA é a que menos pula no IG (28%); último postado (vinganca, Laranja, enredo 5+1) tem enredo e elenco diferentes | IG 18133040584917242 (cover_url capa) | FB 1465540023315570_122107170051585538 (vídeo 1837747547461560) | TT Buffer 6b2beec0b0bc44edf8c38832 (shareNow 12:54, thumbnailOffset 0) | YT Axr-U-QOpUQ via Windsor 12:55 (https://www.youtube.com/shorts/Axr-U-QOpUQ). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
 - 2026-12-23 19:54 virou_o_jogo_troca_par.mp4 (3D frutas, enredo 2 TROCA DE PAR + triângulo, FECHADO 1/2 com nomes, abertura FLAGRA/confronto na piscina, Maçã protagonista, 67,8 s, COM capa própria) | motivo: família traição/triângulo segue nº 1 (outra_era_eu YT 1019 em 7 h = recorde, IG 252 em 7 h com 37% pulando, TT 12,5 s = melhor tempo médio) e o troca_par é triângulo + abertura FLAGRA + final 1/2 com nomes (tudo do topo do ranking); fofoca_foto (enredo 7, abertura objeto, SIM/NÃO) fica para depois; elenco diferente do último (Melancia/Pera/Limão) | IG 18036428582858583 (cover_url capa) | FB 1465540023315570_122107282995585538 (vídeo 1469352768614265) | TT Buffer 6b2c512b2880381f191c02ab (shareNow 19:54, thumbnailOffset 0) | YT via Buffer 19:54 (post 6b2c5135a67e7d5caa569e13; https://www.youtube.com/shorts/vx6eopoq-S4). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
-- 2026-12-24 12:53 virou_o_jogo_fofoca_foto.mp4 (postando) | IG 17993348246882203 | FB 1465540023315570_122107583565585538 (vídeo 1182815311237392) | TT ... | YT ...
+- 2026-12-24 12:53 virou_o_jogo_fofoca_foto.mp4 (3D frutas, enredo 7 FOFOQUEIRA VILÃ + virada 'a fofoqueira era a ex', FECHADO SIM/NÃO, abertura OBJETO MISTERIOSO (Pera com celular na rua), Morango protagonista, 63,9 s, COM capa própria) | motivo: o 1º da fila pelo ranking seria o tres_namorados (enredo 9 = nº 1), mas ele tem o MESMO par Coco x Abacaxi do último postado (troca_par) e a capa com Abacaxi logo depois de uma capa de Abacaxi (regra do Levi: nada de vídeo/capa parecida); troca_par travou no YT (230 em 17 h). fofoca_foto tem elenco, capa (Morango, parede lilás) e enredo diferentes e testa o enredo 7; tres_namorados vai às 19:50 | IG 17993348246882203 (cover_url capa) | FB 1465540023315570_122107583565585538 (vídeo 1182815311237392) | TT Buffer 6b2d40bd780f48bf2a69d85d (shareNow 12:56, thumbnailOffset 0) | YT a6BtCXHzpMI via Windsor 12:57 (https://www.youtube.com/shorts/a6BtCXHzpMI). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
 ## CAPA (postagem, desde 20/12 21h)
 Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
 - Instagram: instagram_create_video_post com cover_url = https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/virou_o_jogo_NOME_capa.jpg (confira 200 com curl antes).
@@ -75,18 +76,36 @@ Uso YouTube 21/12: Windsor (traicao_dentista 12:53), Buffer (traicao_dentista_p2
 MAKE: o cenário 7521188 sobe com embeddable=false e publicStatsViewable=false (contagem de views fica escondida). Depois de cada envio pelo Make, corrija com Zapier execute_zapier_write_action(YouTubeV4CLIAPI, _zap_raw_request, tool_name youtube_make_api_mutating_request, method PUT, url https://www.googleapis.com/youtube/v3/videos?part=status, body {id, status:{privacyStatus public, embeddable true, publicStatsViewable true, license youtube, selfDeclaredMadeForKids false}}). Melhor ainda: ajustar o módulo do cenário (embeddable/publicStatsViewable true). Buffer: limite é janela de 24 h (próximo YT pelo Buffer só após ~17:53 de 21/12). Manter ≥1 h entre uploads no YouTube.
 Uso YouTube 22/12: Buffer deu limite (24 h desde 21/12 17:53) → Windsor (reality_noiva_p2 12:56, irzBf7G6OlE). 19:54 Buffer (vinganca_altar, oTO2imXgqFA). 23/12: Buffer só depois de 19:54 → 12:50 usar Windsor (zera 05:00 BRT); 19:50 Buffer.
 Uso YouTube 23/12: Windsor (outra_era_eu 12:55, Axr-U-QOpUQ). Buffer (troca_par 19:54, OK). 24/12: 12:50 Windsor (zera 05:00 BRT); 19:50 Buffer (24 h desde 23/12 19:54 → liberado ~19:55).
+Uso YouTube 24/12: Windsor (fofoca_foto 12:57, a6BtCXHzpMI). 19:50: Buffer (liberado ~19:55; se der limite, Metricool).
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (23/12 19:55; do que mais dá views para o que menos)
-1. Enredo 9 "A OUTRA ERA EU" (outra_era_eu, abertura FLAGRA em dupla, noiva/casamento, final 1/2 com nomes): YT 1019 em 7 h (~145/h = recorde, 4x a traição P1), IG 252 em 7 h (37% pulam, 22,7 s), TT 105 / 12,5 s (melhor tempo médio do canal). NOVO CAMPEÃO (provisório, <24 h).
-2. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista, FLAGRA no celular): YT 1216, IG 1342 (+1325 da cópia), 28% pulam, 4 coment. no IG; TT 119 / 9,0 s / 3,8%.
-3. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1170; IG 168 (47% pulam); TT 95 / 5,3 s.
-4. Enredo 5+1 VINGANÇA (vinganca_altar, flash-forward): YT 736 em 24 h; IG 127 (49% pulam); TT 70 / 8,5 s; 0 coment.
-5. Enredo 3 REALITY: TT bom (130 / 10,7 s; P2 97 / 10,7 s, 1 coment.), mas YT P1 travou (2 → APAGADO) e P2 233; IG 132-144.
-6. Enredo 2 TROCA DE PAR (troca_par): postado 23/12 19:54, sem dado.
-7. Enredo 7 FOFOQUEIRA (fofoca_foto): na fila, sem dado.
-Em produção 23/12 19:50: tres_namorados (enredo 9 invertido: os traídos são homens). Não testados: 4 bilionário secreto, 6 segredo de família, 8 bebê "de quem é?" (próximo teste).
+### RANKING ATUAL DE ENREDOS (24/12 12:58; do que mais dá views para o que menos)
+1. Enredo 9 "A OUTRA ERA EU" (outra_era_eu, flagra em dupla, noiva, 1/2 com nomes): em 24 h YT 1053 (1019 nas 1as 7 h), IG 429 (35% pulam, 22,6 s), TT 280 / 11,7 s = RECORDE do TT. CAMPEÃO CONFIRMADO em 24 h.
+2. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista): YT 1216, IG 1343 (+1326 cópia), 4 coment. IG; TT 119 / 9,0 s.
+3. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1170; IG 169; TT 95 / 5,3 s.
+4. Enredo 5+1 VINGANÇA (vinganca_altar, flash-forward): YT 802 em 41 h; IG 128 (50% pulam); TT 72 / 9,2 s.
+5. Enredo 2 TROCA DE PAR (troca_par, flagra piscina): YT 230 em 17 h (TRAVOU), IG 130 (42% pulam, 19,1 s), TT 128 / 10,0 s / 3,1% (bom no TT).
+6. Enredo 3 REALITY: TT bom (130 e 97 / 10,7 s), YT P1 travou (apagado) e P2 240; IG 133-145.
+7. Enredo 7 FOFOQUEIRA (fofoca_foto): postado 24/12 12:53, sem dado.
+Na fila: tres_namorados (9 invertido). Em produção 24/12 12:50: bebe_cha (enredo 8 bebê "de quem é?" + 6 segredo de família/testamento; 1º teste do 8). Não testados: 4 bilionário secreto, 6 segredo de família (puro).
+### ANÁLISE 24/12 12:58 (Windsor por vídeo: TT cache, IG, FB alcance; YT pela API via Zapier)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT (views/h) | IG views / pulou 3 s / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| traicao_dentista (P1 1/2) | 1 | flagra celular | Maçã | 63,7 s | 72 h | 1216 (parado) | 1343 / 28% / 24,4 s | 119 / 9,0 s / 3,8% | 211 | 22/51/9 | IG 4 |
+| traicao_dentista_p2 | 10 | flash-forward + resumo | Melancia | 64,7 s | 67 h | 1170 (parado) | 169 / 47% / 14,5 s | 95 / 5,3 s / 1,5% | 204 | 16/7/5 | IG 1 |
+| reality_noiva_p2 (SIM/NÃO) | 3 | flash-forward + anel | Uva | 67,1 s | 48 h | 240 | 133 / 55% / 8,9 s | 97 / 10,7 s / 4,1% | 204 | 4/0/2 | TT 1, IG 1 |
+| vinganca_altar (SIM/NÃO) | 5+1 | flash-forward confronto | Laranja | 67,5 s | 41 h | 802 (~20/h; 736 nas 1as 24 h) | 128 / 50% / 14,5 s | 72 / 9,2 s / 3,9% | 203 | 12/1/2 | 0 |
+| outra_era_eu (1/2 nomes) | 9 | flagra em dupla (loja de noivas) | Melancia | 69,2 s | 24 h | 1053 (1019 nas 1as 7 h = 1as 24 h 1053) | 429 / 35% / 22,6 s | 280 / 11,7 s / 2,2% | 191 | 18/12/12 | 0 |
+| troca_par (1/2 nomes) | 2 | flagra/confronto piscina | Maçã | 67,8 s | 17 h (provisório) | 230 (~14/h, travou) | 130 / 42% / 19,1 s | 128 / 10,0 s / 3,1% | 212 | 2/2/9 | 0 |
+| fofoca_foto (SIM/NÃO) | 7 | objeto (celular na rua) | Morango | 63,9 s | recém | - | - | - | - | - | - |
+Totais 24/12 12:58: YT 14.663 views no canal, 26 inscritos | IG ~9.750 views (20 Reels) | FB ~200 de alcance por Reel | TT 1.671 views (19 vídeos, cache), 1 comentário no total.
+CONCLUSÕES 24/12 12:58:
+1. FAZER MAIS: enredo 9 (traídos descobrem juntos, noiva/casamento, abertura FLAGRA com 2 personagens, final 1/2 com nomes) = melhor vídeo do canal nas 3 redes em 24 h; TT 280 (2x o 2º).
+2. YT é tudo ou nada nas primeiras horas: ou ~1.000 nas 7 primeiras horas, ou trava em ~230 (reality_p2, troca_par). Os 2 que travaram repetiam elenco/par recente (troca_par = Maçã/Coco/Abacaxi já vistos; reality_p2 = mesma Uva/Abacaxi da P1). PARAR: repetir par/protagonista de vídeos dos últimos 3 dias; elenco novo de verdade a cada vídeo.
+3. PARAR: flash-forward (IG 47-55% pulando) e Parte 2 (P2 sempre pior que a P1 em todas as redes). Vídeo fechado com pergunta 1/2.
+4. TT: abertura flagra dá 10-12 s; % até o fim segue 2-4% → cortar miolo, manter 62-67 s.
+5. Comentários ~0 em tudo: testar pergunta "quem errou mais? 1 (nome) ou 2 (nome)" (culpa dividida entre vilão e mocinho).
 ### ANÁLISE 23/12 19:55 (Windsor por vídeo: TT cache, IG, YT, FB alcance)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT (views/h) | IG views / pulou 3 s / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -296,16 +315,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-1. virou_o_jogo_fofoca_foto.mp4 (produção 21/12 17:50) — enredo 7, protagonista Morango (23/12 19:50 perdeu a vez para o troca_par, mais alto no ranking)
-   - Título YT: A fofoqueira espalhou a foto do noivo com OUTRA... mas quem tirou a foto? 😱 #shorts
-   - Duração: 63,9 s
-   - enredo nº 7 (fofoqueira vilã, separa casal e é desmascarada) + virada "a fofoqueira era a EX dele"; teste: abertura OBJETO MISTERIOSO (close da Pera com o celular, na rua), cenário loja/doceria com parede LILÁS (engine.js: loja agora aceita "parede"), história fechada com 3 viradas (a "outra" era sobrinha do vendedor e ele foi buscar a aliança → quem tirou a foto foi a Pera → ela é a ex do noivo) + dúvida final que divide ("por que o Coco escondeu que a ex morava do lado?") e pergunta SIM/NÃO. Pista escondida ("a vitrine da joalheria 👀") aos 13 s.
-   - Capa: virou_o_jogo_fofoca_foto_capa.jpg (Morango brava em close, parede lilás, "A FOFOQUEIRA ERA A EX DELE?", tag "FOFOCA"; já está no 1º quadro do mp4)
-   - Legenda: "Olha essa foto! O noivo da Morango com OUTRA!" 📱😱 Faltando 3 dias pro casamento, a fofoqueira do bairro espalhou a foto no grupo... mas quem tirou a foto pela vitrine? 👀 E por que o Coco escondeu que a ex morava do lado? Você casava com ele mesmo assim? Comenta SIM ou NÃO 👇 Segue pra mais novelinhas 🍓 (vídeo SEM parte: não escrever "parte 2") #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #fofoca #casamento
-   - Legenda TikTok: Você casava com ele mesmo assim? SIM ou NÃO? Comenta 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
-   - Título TikTok: Olha essa foto! O noivo da Morango com OUTRA!
-
-2. virou_o_jogo_tres_namorados.mp4 (produção 23/12 19:50; vídeo FECHADO, final 1/2 com nomes)
+1. virou_o_jogo_tres_namorados.mp4 (produção 23/12 19:50; vídeo FECHADO, final 1/2 com nomes)
    - Título YT: Ele foi tirar satisfação com o "outro"... e ela tinha TRÊS? 😱 Quem devia perdoar? #shorts
    - Duração: 68,2 s (render de 70,5 s acelerado 3,5% para ficar abaixo de 70 s)
    - enredo nº 9 invertido ("a outra era eu" com homens: o traído vai brigar com o "amante" e descobre que o amante é o NOIVO dela; os dois se unem e aparecem juntos no aniversário) + virada final do enredo 1 (chega um 3º com anel: casamento amanhã); por quê: enredo 9 virou o nº 1 da análise 23/12 19:55 (outra_era_eu YT 1019 em 7 h, IG 252 com 37% pulando, TT 12,5 s), então variação nova do campeão com elenco, cenário e virada diferentes; teste: abertura OBJETO MISTERIOSO (close do Coco com o celular no quarto à noite; as 2 anteriores foram flagra), protagonista HOMEM pela 1ª vez, 1ª revelação aos ~8 s ("A Laranja é minha NOIVA há dois anos!"), pista 👀 aos ~25 s ("ela NUNCA fala o nome deles"), pergunta final mais polêmica ("se ela pedisse perdão, quem devia aceitar? 1 Coco ou 2 Abacaxi"); elenco novo (Coco camisa verde, Abacaxi de terno azul, Laranja de vestido roxo com óculos e colar, Pera de bigode e camisa vermelha); cenários quarto noite + café parede verde-escura + sala parede azul-clara; 21 cenas.
