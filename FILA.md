@@ -88,7 +88,7 @@ Uso YouTube 24/12: Windsor (fofoca_foto 12:57, a6BtCXHzpMI). 19:50: Buffer (libe
 5. Enredo 2 TROCA DE PAR (troca_par, flagra piscina): YT 230 em 17 h (TRAVOU), IG 130 (42% pulam, 19,1 s), TT 128 / 10,0 s / 3,1% (bom no TT).
 6. Enredo 3 REALITY: TT bom (130 e 97 / 10,7 s), YT P1 travou (apagado) e P2 240; IG 133-145.
 7. Enredo 7 FOFOQUEIRA (fofoca_foto): postado 24/12 12:53, sem dado.
-Na fila: tres_namorados (9 invertido). Em produção 24/12 12:50: bebe_cha (enredo 8 bebê "de quem é?" + 6 segredo de família/testamento; 1º teste do 8). Não testados: 4 bilionário secreto, 6 segredo de família (puro).
+Na fila: tres_namorados (9 invertido). Na fila desde 24/12 13:25: bebe_cha (enredo 8 bebê "de quem é?" + 6 segredo de família/testamento; 1º teste do 8). Não testados: 4 bilionário secreto, 6 segredo de família (puro).
 ### ANÁLISE 24/12 12:58 (Windsor por vídeo: TT cache, IG, FB alcance; YT pela API via Zapier)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT (views/h) | IG views / pulou 3 s / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -323,6 +323,15 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Legenda: "Fica longe da MINHA namorada!" 😱 O Coco foi tirar satisfação com o cara da foto... e ouviu: "Namorada?! Ela é minha NOIVA há dois anos!" 💍 Os dois se juntaram e apareceram JUNTOS no aniversário da Laranja 🎁 Mas aí a campainha tocou de novo 👀 Quem percebeu que ela nunca falava o nome deles? Se ela pedisse perdão, quem devia aceitar? Comenta 1 (Coco) ou 2 (Abacaxi) 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #traicao #namorada
    - Legenda TikTok: Ela tinha TRÊS namorados 😱 Se pedisse perdão, quem aceitava? 1 Coco ou 2 Abacaxi? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Namorada?! A Laranja é minha NOIVA há dois anos!
+
+2. virou_o_jogo_bebe_cha.mp4 (produção 24/12 12:50; vídeo FECHADO, final 1/2 com nomes "quem errou mais?")
+   - Título YT: A irmã parou o chá revelação: "esse bebê NÃO é dele!" 😱 Quem errou mais? #shorts
+   - Duração: 68,0 s
+   - enredo nº 8 (bebê "de quem é?", 1º teste) + 6 (segredo de família: testamento do vovô) + vilã do 7; por quê: análise 24/12 12:58 = enredo 9/família traição no topo, mas regra de testar enredo não usado 1 a cada 4 (últimos: 5+1, 9, 2, 9) e o 8 estava anotado como próximo teste; mantém tudo o que está no topo do ranking: abertura FLAGRA em dupla (Maçã com o envelope acusando a Uva), festa/família, final "1 (nome) ou 2 (nome)"; teste: pergunta de CULPA DIVIDIDA ("quem errou mais? 1 Maçã que mentiu ou 2 Melancia que acreditou") para puxar comentário; pista 👀 aos ~22 s ("a Maçã gritou o resultado ANTES de abrir o envelope"); 1ª revelação na 1ª fala; elenco/papéis novos (Uva grávida de vestido amarelo-claro com laço, Melancia marido de camisa azul-petróleo, Maçã irmã vilã de vestido preto com óculos e colar, Dr. Limão médico de terno branco); cenário sala com parede SALMÃO (#ffb89a) — nenhum par/protagonista dos 2 vídeos anteriores (fofoca: Morango/Pera/Coco; tres: Coco/Abacaxi/Laranja/Pera); 21 cenas.
+   - Capa: virou_o_jogo_bebe_cha_capa.jpg (Uva x Maçã em confronto, parede salmão, "A IRMÃ FALSIFICOU O DNA?", tag "BEBÊ"; no 1º quadro do mp4)
+   - Legenda: "Esse bebê NÃO é do Melancia! Tá aqui o exame!" 😱 No chá revelação da Uva, a própria irmã parou a festa com um envelope de DNA... mas o médico olhou a assinatura 📄 E o motivo era uma CASA 🏠 Quem percebeu que a Maçã gritou o resultado antes de abrir o envelope? 👀 Quem errou mais? Comenta 1 (Maçã, que mentiu) ou 2 (Melancia, que acreditou na hora) 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #chárevelação #familia
+   - Legenda TikTok: A irmã falsificou o DNA no chá revelação 😱 Quem errou mais? 1 Maçã ou 2 Melancia? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Esse bebê NÃO é do Melancia! Tá aqui o exame!
 
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
