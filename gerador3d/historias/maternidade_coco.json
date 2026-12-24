@@ -1,0 +1,575 @@
+{
+ "titulo_topo": "O BEBÊ NASCEU COCO?! 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#cfeee6"
+  }
+ },
+ "capa": {
+  "cena": 14,
+  "t": 0.6,
+  "texto": "O BEBÊ NASCEU COCO?!",
+  "tag": "MATERNIDADE",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "vestido",
+   "roupa_cor": "#a8dadc",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "pantufa": true,
+   "sapato": "#ffffff",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#8d0801",
+   "calca_cor": "#3d405b",
+   "sobrancelha": true,
+   "sapato": "#2b2b2b",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.03
+  },
+  "bebe": {
+   "nome": "Bebê",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#ffd166",
+   "calca_cor": "#ffd166",
+   "manga_curta": true,
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pf_dora",
+   "vel": 1.2,
+   "tamanho": 0.45
+  },
+  "pera": {
+   "nome": "Vó Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#6d597a",
+   "oculos": true,
+   "colar": true,
+   "lenco": true,
+   "lenco_cor": "#e9c46a",
+   "cilios": true,
+   "sapato": "#3b2a20",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.95
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Esse bebê é um COCO?! Nós dois somos laranja e morango!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "choque"
+    },
+    {
+     "id": "morango",
+     "x": 0.9,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "bebe",
+     "x": 0.45,
+     "z": 0.55,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo",
+     "y": 0.85
+    }
+   ],
+   "fala": "laranja",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "O bebê da Morango nasceu marronzinho... e peludo.",
+   "cenario": "sala",
+   "cam": "close:bebe",
+   "atores": [
+    {
+     "id": "bebe",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "MATERNIDADE",
+   "selo_cor": "#2a9d8f",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "bebe"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, eu juro! Eu não sei como isso aconteceu!",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "O vizinho do 302 não é um COCO?!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "laranja",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Na maternidade, todo mundo começou a cochichar.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -1.6,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "laranja",
+     "x": -0.2,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    },
+    {
+     "id": "morango",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "triste"
+    },
+    {
+     "id": "bebe",
+     "x": 1.05,
+     "z": 0.5,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "neutra",
+     "y": 0.85
+    }
+   ]
+  },
+  {
+   "texto": "Então faz o exame de DNA. Agora!",
+   "cenario": "sala",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "morango",
+   "punch": true
+  },
+  {
+   "texto": "Quem percebeu? A avó Pera não ficou nem um pouco surpresa 👀",
+   "cenario": "sala",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Duas horas depois, saiu o resultado.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -1.6,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "segurar",
+     "expr": "neutra",
+     "x_fim": -0.4,
+     "anda_ini": 0.1,
+     "anda_dur": 1.4
+    },
+    {
+     "id": "morango",
+     "x": 1.1,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "selo": "2 HORAS DEPOIS",
+   "selo_cor": "#e76f51",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "laranja:dir"
+    }
+   ]
+  },
+  {
+   "texto": "O pai sou EU?! Noventa e nove por cento!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "laranja:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Viu? E agora, quem vai me pedir desculpa?",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Mas então... de onde veio esse coco?",
+   "cenario": "sala",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "laranja"
+  },
+  {
+   "texto": "Fui eu. Eu escondi isso por quarenta anos.",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "pera",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe?! Do que a senhora tá falando?",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja"
+  },
+  {
+   "texto": "O seu pai verdadeiro era o Seu Coco, da feira.",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "pera",
+   "punch": true
+  },
+  {
+   "texto": "O QUÊ?! Eu sou meio COCO?!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "O bebê puxou o avô que ninguém conhecia.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "parada",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "laranja",
+     "x": 0.9,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "Então quem me chamou de traidora... era o filho do segredo!",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "morango",
+   "punch": true
+  },
+  {
+   "texto": "Me perdoa, filho. Eu tive medo do que iam falar.",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "Me perdoa, amor. Ele é a nossa cara... e a do vovô.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "bebe",
+     "x": 0.45,
+     "z": 0.5,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo",
+     "y": 0.85
+    }
+   ],
+   "fala": "laranja",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "E o bebê deu a primeira risada no colo do pai.",
+   "cenario": "sala",
+   "cam": "close:bebe",
+   "atores": [
+    {
+     "id": "bebe",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "bebe"
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? 1, o Laranja que desconfiou, ou 2, a avó que escondeu?",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "selo": "COMENTA 1 OU 2",
+   "selo_cor": "#e63946"
+  }
+ ]
+}

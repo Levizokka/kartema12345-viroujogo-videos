@@ -2,6 +2,8 @@
 
 > **NOVO (Levi, 21/12 22h): 2 Reels por dia, às 12:50 e 19:50 (Brasília). VÍDEO LONGO CANCELADO.** Uma única tarefa ("Virou o Jogo - 2 Reels por dia (cria e posta)") posta o 1º de "Próximos" e depois cria o próximo vídeo. As antigas tarefas de postagem (5/dia) e dos longos foram apagadas. YouTube: 12:50 pelo Buffer, 19:50 pela Windsor. Relatório diário na execução das 12:50.
 
+> **NOVO (Levi, 24/12 tarde): "analise conteúdos lá de fora que bombaram, e seja o primeiro a postar aqui".** Ver seção "TENDÊNCIAS DE FORA" (antes de TEMAS): a cada ~3 vídeos, 1 traz primeiro para o Brasil uma tendência de fora; atualizar a pesquisa com WebSearch antes de criar.
+
 > **REGRA MÁXIMA (Levi, 21/12 madrugada): "Aplique tudo para os próximos vídeos, não use a mesma ideia antiga, somente as novas."**
 > A partir de 21/12, TODO vídeo novo (curto e longo) segue SÓ estas seções: "TEMAS QUE MAIS DÃO VIEWS NA INTERNET", "ANÁLISE TIKTOK 21/12", "DIREÇÃO DO LEVI 21/12 PARA OS CURTOS" e "Longos - DIREÇÃO DO LEVI 21/12".
 > PROIBIDO a partir de agora: sogra x nora, Dona Pêssego/Limão, cunhada, presente de Natal, sabotagem de comida, e continuar a série longa "A Sogra Pêssego" (ENCERRADA). As regras antigas ("~70% sogra", "cena 1 = grito em close", alvo 65-80 s etc.) NÃO valem mais; servem só como histórico de métricas.
@@ -200,6 +202,19 @@ MELHORIAS APLICADAS:
 5. Enredos copiados dos que viralizam (seção abaixo) e PARTE 1 / PARTE 2 em sequência para dar motivo de seguir.
 O QUE SÓ O LEVI PODE FAZER (avisado 21/12): no app do TikTok, pôr foto de perfil e bio ("Novelinhas de frutas 🍓 Parte 2 todo dia"), e responder/fixar comentários quando aparecerem.
 Medir: tempo médio assistido no TT dos vídeos com punch (a partir da produção de 21/12) contra 3,4-10 s de antes. Meta: >15 s e >5% até o fim.
+### TENDÊNCIAS DE FORA (pedido do Levi 24/12: "analise conteúdos lá de fora que bombaram, e seja o primeiro a postar aqui, no sentido do que já fazemos")
+REGRA: a cada ~3 vídeos, pelo menos 1 adapta uma tendência de FORA (EUA, Tailândia, França, Espanha, China) que ainda não virou moda no Brasil. Antes de criar, rode 1-2 buscas (WebSearch "AI fruit drama viral", "fruit drama TikTok trend", "microdrama trending plot") para atualizar esta lista. Recontar com nossas frutas, sem copiar falas, personagens ou nomes de conta. Anotar "tendência de fora nº X" na linha do vídeo.
+Pesquisa 24/12 (fontes: slice.video/research/ai-fruit-drama-trend; virlo.ai/agents/ai-fruit-video-3cfgp2; nationthailand.com 40068802; tinselmag.com fruit infidelity; Wikipedia Fruit Love Island; koreatimes 20260911 microdramas):
+- Lá fora (568 roteiros analisados pela Slice, out-nov/2026): traição 35%, comédia 20%, triângulo 16%, traição da melhor amiga 15%, rico x pobre 7%, mansão/villa 6%, gravidez/bebê secreto 5%; 28% em episódios numerados; 71% em 3D de desenho (o nosso estilo). Espanhol e francês são os que mais fazem; inglês pouco.
+- Casos que bombaram: morango traidor Parte 2 com 24 mi de views (12 partes); "L'île de la Skibidi Tentafruit" (França) até 9 mi por episódio; Fruit Love Island 300 mi de views e 3 mi de seguidores em 9 dias (TikTok removeu os episódios em 28/03); @strawbella.ai 3,9 mi no IG (05/12); gancho "Socorro, eu vou estourar!" (fruta em trabalho de parto) com 17,6 mi.
+- Tendências de fora para trazer primeiro (em ordem):
+  F1. BEBÊ QUE NASCE DE OUTRA FRUTA (Tailândia: "morango dá à luz um bebê berinjela"; o público discute se o pai sabia): parto/maternidade + "de quem é?" + revelação. → maternidade_coco (24/12).
+  F2. PARTO COMO GANCHO ("Socorro, vou estourar!"): abrir com a fruta grávida em pânico/chegando na maternidade.
+  F3. QUEDA PARA A POBREZA DE UM DIA PRO OUTRO (rica esnobe perde tudo, cartão recusado, vai morar com quem humilhava) — gancho com acusação ou pobreza.
+  F4. DRAMA DA REALEZA (rei/rainha/princesa fruta, herdeiro trocado, casamento arranjado no palácio).
+  F5. RIVALIDADE ENTRE IRMÃS (a irmã rouba o noivo/a herança/a festa).
+  F6. BEBÊ-FRUTA ASMR/cuidando do bebê (fofo, cresce em 2026; usar como cena final ou série leve).
+  Evitar: o que derrubou a Fruit Love Island (assédio, violência contra mulher, conteúdo sexual).
 ### TEMAS QUE MAIS DÃO VIEWS NA INTERNET (pesquisa 21/12; pedido do Levi: "pegue temas da internet que mais dão views e copie as ideias, não faça invenções, só mude a lógica") — VALE PARA CURTOS E LONGOS
 NÃO INVENTAR tema novo: pegue um destes enredos que já viralizaram e só mude personagens, cenário e a lógica da virada. Não copiar roteiro/falas de ninguém palavra por palavra.
 Base: novelinhas de frutas virais (Fruit Love Island do @ai.cinema021: 300 mi de views, ~10 mi por episódio, 3 mi de seguidores em 9 dias; Moranguete x Abacatudo; contas ia.frutas, historiasdivinhas.ofc, frutinhas.ia12, noveladasfrutass1) e microdramas verticais que bombam no Brasil ("A Vida Secreta do Meu Marido Bilionário": 300 mi de views em menos de 1 mês; TeleKwai, Globo).
@@ -213,6 +228,7 @@ Enredos campeões, em ordem de uso:
 7. FOFOQUEIRA VILÃ (banana fofoqueira): espalha mentira, separa casal, é desmascarada no fim.
 8. GRÁVIDA/BEBÊ-FRUTA: "o bebê é de quem?" (sem nada sexual explícito).
 9. (21/12) "A OUTRA ERA EU": a traída descobre que ela é que era a amante; as duas se unem contra o traidor (variação do nº 1 que divide o público: "quem é a vítima?").
+11. (24/12, tendências de FORA, ver seção acima) F1 bebê que nasce de outra fruta, F2 parto como gancho, F3 queda para a pobreza, F4 realeza, F5 rivalidade entre irmãs.
 10. (21/12) MESMO JANTAR/MESMO DIA: o traidor marca as duas no mesmo lugar e hora sem saber que elas se conhecem (variação do nº 1/5, ótimo para "escolhe o final").
 Formato que viraliza: gancho nos 3 primeiros segundos (entendível sem som, com legenda); apresentação do casal → conflito/traição → barraco → reviravolta → GANCHO "parte 2"; uma virada forte no meio e final rápido; papéis mudam (a banana pode ser galã num vídeo e vilã no outro); legenda "Segue para a parte 2" e "De que casal você é? Comenta 🍓 ou 🍌"; enquete de votação; lição de moral curta no fim (TeleKwai).
 EVITAR (fez a Fruit Love Island ser removida do TikTok): violência contra mulher, assédio, cenas sexuais, racismo. Brigar, gritar, jogar água/bolo, flagrar e humilhar com palavras pode.
@@ -324,7 +340,16 @@ Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o 
    - Legenda TikTok: Ela tinha TRÊS namorados 😱 Se pedisse perdão, quem aceitava? 1 Coco ou 2 Abacaxi? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Namorada?! A Laranja é minha NOIVA há dois anos!
 
-2. virou_o_jogo_bebe_cha.mp4 (produção 24/12 12:50; vídeo FECHADO, final 1/2 com nomes "quem errou mais?")
+2. virou_o_jogo_maternidade_coco.mp4 (produção 24/12 tarde, pedido do Levi; vídeo FECHADO, final 1/2 com nomes) — PRIORIDADE: postar na execução de 25/12 12:50 (tendência de fora, ser o primeiro no Brasil). Só não postar logo depois de outro vídeo com Morango protagonista.
+   - Título YT: O bebê nasceu COCO... mas os pais são Laranja e Morango?! 😱 Quem errou mais? #shorts
+   - Duração: 64,6 s
+   - tendência de fora F1 (Tailândia: fruta dá à luz bebê de OUTRA fruta; o público discute quem sabia) + enredo 8 (bebê "de quem é?") + 6 (segredo de família: a avó escondeu por 40 anos que o pai verdadeiro do Laranja era o Seu Coco); por quê: pesquisa 24/12 = traição/bebê secreto/paternidade entre os formatos que mais bombam lá fora e ainda raros aqui; mantém o topo do nosso ranking (flagra em dupla na 1ª fala, família, final "1 (nome) ou 2 (nome)"); teste: personagem BEBÊ pela 1ª vez (engine.js 24/12: "tamanho" no elenco e "y" no ator para pôr no colo), pergunta de culpa dividida ("quem errou mais? 1 Laranja que desconfiou ou 2 a avó que escondeu"), pista 👀 aos ~20 s ("a avó Pera não ficou nem um pouco surpresa"); elenco: Morango mãe (vestido azul-bebê, laço), Laranja pai (camisa vermelha), bebê Coco (macacão amarelo), Vó Pera (vestido roxo, óculos, lenço); sala parede VERDE-MENTA (maternidade); 21 cenas.
+   - Capa: virou_o_jogo_maternidade_coco_capa.jpg (Laranja em choque em close, parede menta, "O BEBÊ NASCEU COCO?!", tag "MATERNIDADE"; no 1º quadro do mp4)
+   - Legenda: "Esse bebê é um COCO?! Nós dois somos laranja e morango!" 😱 O bebê da Morango nasceu marronzinho... e o Laranja já culpou o vizinho do 302 🥥 Mas o DNA deu 99%... e quem escondia o segredo há 40 anos estava na sala 👀 Quem percebeu que a avó nem se assustou? Quem errou mais? Comenta 1 (Laranja, que desconfiou) ou 2 (a avó, que escondeu) 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #maternidade #dna
+   - Legenda TikTok: O bebê nasceu COCO e os pais são laranja e morango 😱 Quem errou mais? 1 Laranja ou 2 Vó? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
+   - Título TikTok: Esse bebê é um COCO?! Nós dois somos laranja e morango!
+
+3. virou_o_jogo_bebe_cha.mp4 (NÃO postar logo depois do maternidade_coco: os dois são de bebê; deixe 1 vídeo de outro tema entre eles) (produção 24/12 12:50; vídeo FECHADO, final 1/2 com nomes "quem errou mais?")
    - Título YT: A irmã parou o chá revelação: "esse bebê NÃO é dele!" 😱 Quem errou mais? #shorts
    - Duração: 68,0 s
    - enredo nº 8 (bebê "de quem é?", 1º teste) + 6 (segredo de família: testamento do vovô) + vilã do 7; por quê: análise 24/12 12:58 = enredo 9/família traição no topo, mas regra de testar enredo não usado 1 a cada 4 (últimos: 5+1, 9, 2, 9) e o 8 estava anotado como próximo teste; mantém tudo o que está no topo do ranking: abertura FLAGRA em dupla (Maçã com o envelope acusando a Uva), festa/família, final "1 (nome) ou 2 (nome)"; teste: pergunta de CULPA DIVIDIDA ("quem errou mais? 1 Maçã que mentiu ou 2 Melancia que acreditou") para puxar comentário; pista 👀 aos ~22 s ("a Maçã gritou o resultado ANTES de abrir o envelope"); 1ª revelação na 1ª fala; elenco/papéis novos (Uva grávida de vestido amarelo-claro com laço, Melancia marido de camisa azul-petróleo, Maçã irmã vilã de vestido preto com óculos e colar, Dr. Limão médico de terno branco); cenário sala com parede SALMÃO (#ffb89a) — nenhum par/protagonista dos 2 vídeos anteriores (fofoca: Morango/Pera/Coco; tres: Coco/Abacaxi/Laranja/Pera); 21 cenas.

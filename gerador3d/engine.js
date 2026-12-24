@@ -529,8 +529,9 @@ function camFor(shot, t, d) {
   if (c.startsWith('close') || c.startsWith('medio')) {
     const id = c.split(':')[1] || ids[0]; const P = people[id];
     const hp = P ? headWorld(P) : tgt; tgt = hp.clone();
-    if (c.startsWith('close')) { dist = 5.2; h = hp.y + 0.2; tgt.y += 0.0; side = (P && P.root.position.x < 0 ? 0.5 : -0.5); }
-    else { dist = 8.8; h = hp.y + 0.05; tgt.y -= 0.4; side = (P && P.root.position.x < 0 ? 0.8 : -0.8); }
+    const tm = (P && P.o.tamanho) || 1;
+    if (c.startsWith('close')) { dist = 5.2 * Math.max(0.55, tm); h = hp.y + 0.2; tgt.y += 0.0; side = (P && P.root.position.x < 0 ? 0.5 : -0.5); }
+    else { dist = 8.8 * Math.max(0.55, tm); h = hp.y + 0.05; tgt.y -= 0.4; side = (P && P.root.position.x < 0 ? 0.8 : -0.8); }
   } else if (c === 'dupla') { dist = 10.5; h = 2.5; tgt.y = 1.95; }
   else if (c === 'aberta') { dist = 17; h = 3.2; tgt.y = 2.6; }
   else if (c === 'baixo') { dist = 8.5; h = 0.9; tgt.y = 2.3; }
@@ -627,7 +628,7 @@ window.frame = (i, t, d, amp, final) => {
   scene.background = new THREE.Color(S.bg); sun.intensity = S.sunI; sun.position.set(...S.sun); hemi.intensity = S.hemi; scene.environmentIntensity = S.env; gl.toneMappingExposure = S.exp;
   if (S.water) S.water.material.color.setHSL(0.55, 0.7, 0.55 + Math.sin(t * 2) * 0.02);
   for (const P of Object.values(people)) P.root.visible = false;
-  (sh.atores || []).forEach(a => { const P = people[a.id]; if (P) posePerson(P, a, t + i * 3.7, a.id === sh.fala ? amp : 0, t); });
+  (sh.atores || []).forEach(a => { const P = people[a.id]; if (P) { posePerson(P, a, t + i * 3.7, a.id === sh.fala ? amp : 0, t); P.root.scale.setScalar(P.o.tamanho || 1); if (a.y) P.root.position.y += a.y; } }); // 24/12: tamanho (bebê) e y (no colo)
   shotProps.forEach((arr, j) => arr.forEach(({g}) => g.visible = false));
   scene.updateMatrixWorld(true);
   (shotProps[i] || []).forEach(({g, p}) => {
