@@ -1,0 +1,585 @@
+{
+ "titulo_topo": "A ENFERMEIRA FICOU COM TUDO? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 PRA PARTE 2!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "escritorio": {
+   "parede": "#5b8fb9"
+  },
+  "sala": {
+   "parede": "#f4a261"
+  }
+ },
+ "capa": {
+  "cena": 15,
+  "t": 0.6,
+  "texto": "A ENFERMEIRA ERA DA FAMÍLIA?",
+  "tag": "TESTAMENTO",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#f1f1f1",
+   "avental": true,
+   "avental_cor": "#9ad1d4",
+   "lenco": true,
+   "lenco_cor": "#9ad1d4",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#ffffff",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#ff4fa3",
+   "oculos": true,
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#111111",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.98
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "calca",
+   "roupa_cor": "#2b2d42",
+   "terno": true,
+   "gravata": true,
+   "calca_cor": "#2b2d42",
+   "sobrancelha": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.04
+  },
+  "adv": {
+   "nome": "Dr. Laranja",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#5c4033",
+   "terno": true,
+   "gravata": true,
+   "oculos": true,
+   "bigode": true,
+   "calca_cor": "#5c4033",
+   "sapato": "#3b2414",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.02
+  }
+ },
+ "cenas": [
+  {
+   "texto": "E a mansão inteira... fica com a ENFERMEIRA Pera.",
+   "cenario": "escritorio",
+   "cam": "close:adv",
+   "atores": [
+    {
+     "id": "adv",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "adv",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "adv:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Pra ENFERMEIRA?! Ela cuidou do vovô só 6 meses!",
+   "cenario": "escritorio",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Isso é GOLPE! Ela enganou um velhinho!",
+   "cenario": "escritorio",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Eu juro, eu não sabia! Ele só me chamava de 'minha menina'...",
+   "cenario": "escritorio",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "pera",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu como o vovô chamava a Pera? 👀",
+   "cenario": "escritorio",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "Os netos não visitavam o avô havia 3 anos.",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "selo": "3 ANOS SEM VISITA",
+   "selo_cor": "#e76f51"
+  },
+  {
+   "texto": "Vamos na justiça. Você não fica nem com uma colher!",
+   "cenario": "escritorio",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Calma. Tem uma condição na SEGUNDA página.",
+   "cenario": "escritorio",
+   "cam": "medio:adv",
+   "atores": [
+    {
+     "id": "adv",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "adv",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "adv:dir"
+    }
+   ]
+  },
+  {
+   "texto": "'Quem foi no meu aniversário de 90 anos?'",
+   "cenario": "escritorio",
+   "cam": "close:adv",
+   "atores": [
+    {
+     "id": "adv",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "adv",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "adv:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Eu... eu tava viajando, ué!",
+   "cenario": "escritorio",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "E eu tinha uma reunião importante...",
+   "cenario": "escritorio",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Eu fui. Fiz o bolo de laranja que ele amava.",
+   "cenario": "sala",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "triste"
+    }
+   ],
+   "fala": "pera",
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "pera:dir"
+    }
+   ],
+   "selo": "ANIVERSÁRIO DE 90 ANOS",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "Aí o advogado mostrou um vídeo que o avô gravou.",
+   "cenario": "escritorio",
+   "cam": "medio:adv",
+   "atores": [
+    {
+     "id": "adv",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "neutra"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "adv:dir"
+    }
+   ]
+  },
+  {
+   "texto": "'Pera, eu escondi um segredo de você por 30 anos...'",
+   "cenario": "escritorio",
+   "cam": "close:adv",
+   "atores": [
+    {
+     "id": "adv",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "triste"
+    }
+   ],
+   "fala": "adv",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "adv:dir"
+    }
+   ],
+   "selo": "O VÍDEO DO VOVÔ",
+   "selo_cor": "#6d597a"
+  },
+  {
+   "texto": "Que segredo?! Fala logo!",
+   "cenario": "escritorio",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "'Você não é só a minha enfermeira. Você é minha FILHA.'",
+   "cenario": "escritorio",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -1.3,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "morango",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "adv",
+   "punch": true,
+   "tremer": true,
+   "selo": "REVELAÇÃO",
+   "selo_cor": "#c1121f",
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Sua... FILHA?! Minha mãe sempre disse que meu pai tinha morrido!",
+   "cenario": "escritorio",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Peraí... então ela é a nossa TIA?!",
+   "cenario": "escritorio",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Mentira! O vovô tava confuso! Isso não vale!",
+   "cenario": "escritorio",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Vale sim. O exame de DNA veio junto, assinado.",
+   "cenario": "escritorio",
+   "cam": "medio:adv",
+   "atores": [
+    {
+     "id": "adv",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "adv",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "adv:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Agora quem decide o que fazer com vocês... sou EU.",
+   "cenario": "escritorio",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "pera",
+   "punch": true
+  },
+  {
+   "texto": "O que a Pera faz? 1: divide a mansão com os sobrinhos. 2: põe os dois pra fora. Comenta!",
+   "cenario": "escritorio",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -1.3,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    },
+    {
+     "id": "morango",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "PARTE 1",
+   "selo_cor": "#e63946"
+  }
+ ]
+}
