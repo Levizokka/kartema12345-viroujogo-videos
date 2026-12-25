@@ -21,6 +21,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - Antes de apagar no YouTube, confira status com part=status: se publicStatsViewable=false (caso do Make), corrija e espere mais 24 h em vez de apagar.
 - Se a métrica de uma rede falhar ou vier vazia, NÃO apague (sem dado = não apaga).
 - Na linha do vídeo em "Postados", acrescente "APAGADO <rede> <data> (<views> views)". Liste no relatório das 7:50 o que foi apagado.
+- Checagem 25/12 19:55: com 48 h+: troca_par (48 h) YT 325, IG 130, FB 215; outra_era_eu, vinganca_altar e antigos ≥100 → nada apagado. fofoca_foto faz 48 h em 26/12 12:56 (YT 278, IG 650, FB 348).
 - Checagem 25/12 12:55: com 48 h+: outra_era_eu (48 h) YT 1308, IG 435, FB 191; vinganca_altar, reality_noiva_p2 e antigos ≥100 → nada apagado. troca_par (41 h: YT 310, IG 130, FB 215) e fofoca_foto/bebe_cha ainda sem 48 h.
 - Checagem 24/12 19:55: com 48 h+: vinganca_altar (48 h) YT 846, IG 128, FB 203; reality_noiva_p2 (55 h) YT 243, IG 133, FB 204; traicao_dentista(+p2) e antigos ≥100 → nada apagado. troca_par faz 48 h em 25/12 19:54 (YT 262, IG 130, FB 214).
 - Checagem 24/12 12:58: com 48 h+: reality_noiva_p2 (48 h) YT 240, IG 133, FB 204; traicao_dentista(+p2), reality_noiva IG/FB/TT, antigos: todos ≥100 → nada apagado. vinganca_altar faz 48 h às 19:53 (YT 802, IG 128, FB 203: acima de 100).
@@ -88,16 +89,35 @@ Uso YouTube 25/12: Windsor (tres_namorados 12:55, FYKo32CTvd4). Buffer (gemea_no
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (25/12 12:55; do que mais dá views para o que menos)
-1. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1308 em 48 h, IG 435 (22,4 s), TT 290 / 11,0 s. CAMPEÃO. (tres_namorados = 9 invertido, postado 25/12 12:54)
-2. Enredo 8+6 BEBÊ "de quem é?" + SEGREDO DE FAMÍLIA (bebe_cha, provisório 17 h): YT 1262 em 17 h (melhor começo do canal desde o outra_era_eu, 35 curtidas, 1 coment.), IG 279 com só 31% pulando (o melhor do IG desde 19/12), TT 124 / 10,2 s, FB 243.
-3. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista): YT 1216, IG 1344 (+1327 cópia), 4 coment. IG; TT 119 / 9,0 s.
-4. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1170; IG 169; TT 95 / 5,3 s.
-5. Enredo 5+1 VINGANÇA (vinganca_altar): YT 847; IG 128; TT 72 / 9,2 s.
-6. Enredo 7 FOFOQUEIRA (fofoca_foto, 24 h): IG 639 (2º melhor IG desde 21/12) e FB 348 (recorde do FB); mas YT travou (269) e TT 90 / 9,5 s.
-7. Enredo 2 TROCA DE PAR (troca_par): TT 173 / 9,9 s; YT travou (310); IG 130.
-8. Enredo 3 REALITY: TT bom (130 e 97), YT travou; IG 133-145.
-Na fila: noivado_bolo (enredo 4, 1º teste), maternidade_coco (F1 + 8). Não testado ainda: 6 segredo de família puro, F3 queda para a pobreza, F5 irmãs.
+### RANKING ATUAL DE ENREDOS (25/12 19:55; do que mais dá views para o que menos)
+1. Enredo 8+6 BEBÊ "de quem é?" + SEGREDO DE FAMÍLIA (bebe_cha, 24 h): YT 1281 (o melhor das 1as 24 h do canal desde 21/12), IG 755 / 32% pulando (melhor IG em 24 h desde o traicao_dentista), TT 176 / 10,1 s, FB 243, 86 curtidas somadas. NOVO CAMPEÃO.
+2. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1311 em 55 h (1053 nas 1as 24 h), IG 435, TT 290 / 11,0 s (melhor TT).
+3. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista): YT 1216, IG 1344 (+1327 cópia), 4 coment. IG.
+4. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1170; IG 169.
+5. Enredo 5+1 VINGANÇA (vinganca_altar): YT 847; IG 128.
+6. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 650, FB 348; YT travou (278), TT 91.
+7. Enredo 9 invertido (tres_namorados, 7 h, provisório): FB 415 (recorde do FB), YT 227 (travando), IG 118, TT 82 / 7,7 s.
+8. Enredo 2 TROCA DE PAR (troca_par): TT 173; YT 325; IG 130.
+9. Enredo 3 REALITY: TT ok, YT travou; IG 133-145.
+Na fila: maternidade_coco (F1 + 8), noivado_bolo (enredo 4, 1º teste), testamento_p1 (enredo 6 puro, PARTE 1). Não testado ainda: F3 queda para a pobreza, F4 realeza.
+### ANÁLISE 25/12 19:55 (Windsor: TT cache, IG, FB alcance; YT pela API via Zapier)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. | 1as 24 h (YT/IG) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| traicao_dentista (P1 1/2) | 1 | flagra celular | Maçã | 63,7 s | 103 h | 1216 | 1344 / 28% / 24,3 s | 120 / 9,0 s / 3,7% | 211 | 22/51/9 | IG 4 | ~1100/~1300 |
+| vinganca_altar (SIM/NÃO) | 5+1 | flash-forward | Laranja | 67,5 s | 72 h | 847 | 128 / 50% / 14,5 s | 72 / 9,2 s / 3,9% | 203 | 12/1/2 | 0 | 736/~125 |
+| outra_era_eu (1/2 nomes) | 9 | flagra em dupla | Melancia | 69,2 s | 55 h | 1311 | 435 / 36% / 22,4 s | 290 / 11,0 s / 2,0% | 192 | 22/13/12 | 0 | 1053/434 |
+| troca_par (1/2 nomes) | 2 | flagra piscina | Maçã (Coco) | 67,8 s | 48 h | 325 | 130 / 42% / 19,1 s | 173 / 9,9 s / 3,6% | 215 | 6/2/10 | 0 | 262/130 |
+| fofoca_foto (SIM/NÃO) | 7 | objeto (celular na rua) | Morango (Coco) | 63,9 s | 31 h | 278 | 650 / 37% / 17,0 s | 91 / 9,7 s / 3,0% | 348 | 1/28/3 | 0 | 269/639 |
+| bebe_cha (1/2 "quem errou mais?") | 8+6 | flagra em dupla | Uva | 68,0 s | 24 h | 1281 | 755 / 32% / 19,0 s | 176 / 10,1 s / 1,8% | 243 | 35/38/13 | YT 1, IG 1 | 1281/755 |
+| tres_namorados (1/2 nomes) | 9 inv. | objeto (celular no quarto) | Coco | 68,2 s | 7 h (provisório) | 227 (~32/h) | 118 / 36% / 15,3 s | 82 / 7,7 s / 2,0% | 415 | 5/2/3 | 0 | - |
+| gemea_noivo (1/2 nomes) | F5+1+6 | grito/confronto close | Maçã gêmeas | 69,0 s | recém | - | - | - | - | - | - | - |
+Totais 25/12 19:55: YT ~17.000 views no canal | IG ~10.900 views | FB ~2.880 de alcance nos 12 Reels desde 21/12 | TT ~2.200 views (cache), 1 comentário.
+CONCLUSÕES 25/12 19:55:
+1. FAZER MAIS: segredo de família / bebê / quem é parente de quem (enredo 8+6) é o novo nº 1: bebe_cha fez 1281 no YT e 755 no IG em 24 h, as melhores 24 h desde 21/12. Próximo vídeo novo = enredo 6 puro (testamento + filha secreta), elenco sem Coco.
+2. PARAR: COCO em destaque. Os 3 vídeos com Coco protagonista/galã logo depois de outro com Coco travaram no YT (troca_par 325, fofoca_foto 278, tres_namorados 227 em 7 h); os sem Coco passaram de 800-1300. Provisório, mas evitar Coco nos próximos 2-3 vídeos.
+3. ABERTURA OBJETO: boa no FB (fofoca_foto 348, tres_namorados 415 = os 2 maiores alcances do FB) e no IG, fraca no TT (7,7-9,7 s). Flagra em dupla continua a melhor nas 4 redes.
+4. TT: tempo médio ainda 8-11 s; nenhum passou de 11 s. Seguir testando revelação na 1ª fala + cenas de 2 s.
+5. Comentários: "quem errou mais? 1 (nome) ou 2 (nome)" trouxe 1 coment. no YT e 1 no IG (bebe_cha); testar de novo PARTE 1 com "escolhe o final 1 ou 2" (última P1 foi 21/12; traicao_dentista P1 teve 4 coment. no IG = recorde).
 ### ANÁLISE 25/12 12:55 (Windsor: TT cache, IG, FB alcance; YT pela API via Zapier)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
