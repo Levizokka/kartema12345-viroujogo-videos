@@ -1,0 +1,561 @@
+{
+ "titulo_topo": "A GÊMEA ROUBOU O NOIVO DELA 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#e9c46a"
+  }
+ },
+ "capa": {
+  "cena": 9,
+  "t": 0.6,
+  "texto": "QUAL DAS DUAS É A NOIVA?",
+  "tag": "GÊMEAS",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "clara": {
+   "nome": "Clara",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#8ecae6",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#f1f1f1",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "rubi": {
+   "nome": "Rubi",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#c1121f",
+   "oculos": true,
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#111111",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.98
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "calca",
+   "roupa_cor": "#ffffff",
+   "manga_curta": true,
+   "calca_cor": "#c8b48a",
+   "sobrancelha": true,
+   "sapato": "#5a3a22",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.02
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Seu noivo nem percebeu... há 3 meses ele namora EU!",
+   "fala": "rubi",
+   "cenario": "sala",
+   "cam": "close:rubi",
+   "punch": true,
+   "atores": [
+    {
+     "id": "rubi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "rubi"
+    }
+   ]
+  },
+  {
+   "texto": "Rubi?! Você é minha IRMÃ GÊMEA!",
+   "fala": "clara",
+   "cenario": "sala",
+   "cam": "close:clara",
+   "punch": true,
+   "atores": [
+    {
+     "id": "clara",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "clara"
+    }
+   ]
+  },
+  {
+   "texto": "As gêmeas foram separadas quando bebês. A Rubi voltou há 3 meses.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "rubi",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "clara",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "selo": "1 SEMANA ANTES",
+   "selo_cor": "#e76f51"
+  },
+  {
+   "texto": "Toda quinta, ela se vestia igual à Clara e saía com o noivo dela.",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "rubi",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "celular",
+     "expr": "rindo"
+    },
+    {
+     "id": "limao",
+     "x": 0.7,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "apaixonada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "rubi:esq"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "limao"
+    }
+   ],
+   "selo": "QUINTA-FEIRA",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "Ru... quer dizer, Clara! Você tá linda hoje!",
+   "fala": "limao",
+   "cenario": "rua",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu o nome que o Limão quase falou? 👀",
+   "cenario": "rua",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Por quê, Rubi? Eu procurei você a vida inteira!",
+   "fala": "clara",
+   "cenario": "sala",
+   "cam": "close:clara",
+   "atores": [
+    {
+     "id": "clara",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "clara"
+    }
+   ]
+  },
+  {
+   "texto": "Você ficou com a mamãe, a casa e o noivo. Agora é minha vez.",
+   "fala": "rubi",
+   "cenario": "sala",
+   "cam": "medio:rubi",
+   "atores": [
+    {
+     "id": "rubi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, cheguei! Peraí... são DUAS?!",
+   "fala": "limao",
+   "cenario": "sala",
+   "cam": "geral",
+   "punch": true,
+   "atores": [
+    {
+     "id": "limao",
+     "x": -2.0,
+     "z": 0.2,
+     "vira": 0.6,
+     "pose": "surpresa",
+     "expr": "choque",
+     "x_fim": -1.2,
+     "anda_ini": 0.0,
+     "anda_dur": 0.8
+    },
+    {
+     "id": "clara",
+     "x": 0.3,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "triste"
+    },
+    {
+     "id": "rubi",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "O Limão olhou pras duas... e não sabia quem era a noiva.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "clara",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "rubi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, sou eu! Ela é a irmã maluca!",
+   "fala": "rubi",
+   "cenario": "sala",
+   "cam": "medio:rubi",
+   "atores": [
+    {
+     "id": "rubi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ]
+  },
+  {
+   "texto": "Pergunta onde a gente se conheceu!",
+   "fala": "clara",
+   "cenario": "sala",
+   "cam": "medio:clara",
+   "atores": [
+    {
+     "id": "clara",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "Tá bom... onde a gente se conheceu?",
+   "fala": "limao",
+   "cenario": "sala",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ]
+  },
+  {
+   "texto": "Na praia!",
+   "fala": "rubi",
+   "cenario": "sala",
+   "cam": "close:rubi",
+   "atores": [
+    {
+     "id": "rubi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "No hospital. Você era o enfermeiro da mamãe.",
+   "fala": "clara",
+   "cenario": "sala",
+   "cam": "close:clara",
+   "atores": [
+    {
+     "id": "clara",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ]
+  },
+  {
+   "texto": "Foi na praia. Eu escolho a Rubi!",
+   "fala": "limao",
+   "cenario": "sala",
+   "cam": "dupla",
+   "punch": true,
+   "atores": [
+    {
+     "id": "limao",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "convencida"
+    },
+    {
+     "id": "clara",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "clara"
+    }
+   ]
+  },
+  {
+   "texto": "Errou. A gente NUNCA foi à praia. Era um teste.",
+   "fala": "rubi",
+   "cenario": "sala",
+   "cam": "close:rubi",
+   "punch": true,
+   "atores": [
+    {
+     "id": "rubi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "Você sabia que eu era a Rubi... e escolheu mesmo assim.",
+   "fala": "rubi",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "rubi",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Voltei pra te proteger, mana. Ele dava em cima de mim desde o 1º dia.",
+   "fala": "rubi",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "rubi",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "triste"
+    },
+    {
+     "id": "clara",
+     "x": 0.7,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "Amor... foi ela que me enganou!",
+   "fala": "limao",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Tchau, Limão! O casamento acabou!",
+   "fala": "clara",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "clara",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    },
+    {
+     "id": "rubi",
+     "x": 0.7,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "clara"
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? Comenta 1, a Rubi que enganou, ou 2, o Limão que traiu sabendo!",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": -1.3,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "chorar",
+     "expr": "triste"
+    },
+    {
+     "id": "rubi",
+     "x": 0.2,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "clara",
+     "x": 1.4,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ]
+  }
+ ]
+}
