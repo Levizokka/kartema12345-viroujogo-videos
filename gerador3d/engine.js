@@ -408,7 +408,7 @@ function buildSet(name, opts = {}) {
     S.sunI = 2.8; S.hemi = 0.7;
   }
   if (name === 'escritorio') {
-    floorTiles(g, '#c9ced6', '#b8bec8', 1.2); wallP(g, '#dfe7ef');
+    floorTiles(g, '#c9ced6', '#b8bec8', 1.2); wallP(g, opts.parede || '#dfe7ef');
     windowP(g, -2.2, 4.0, -3.12, '#a8d8ff', 3.0, 2.2);
     const d = new THREE.Group(); d.position.set(0.6, 0, -1.9); g.add(d);
     add(RB(3.0, 0.1, 1.3, 0.04), M('#f4f4f4', {roughness: 0.3, clearcoat: 0.8}), 0, 1.25, 0, d);
