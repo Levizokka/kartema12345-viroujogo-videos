@@ -32,6 +32,11 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - Checagem 21/12 12:55: marmita, morango (YT 1549) e uva (YT 1229, IG ~139, FB alcance ~195) já têm 48 h; todos acima de 100 → nada apagado. sogra_gerente (YT 4) chega a 48 h às 19:53 de hoje.
 - Checagem 21/12 00:10: só o marmita (18/12) tinha 48 h; YT 1305, IG 220, FB alcance ~203 → nada a apagar. Primeiros a serem julgados: vídeos de 19/12 a partir de 21/12 07:53 (sogra_gerente está com 4 views no YT).
 
+## COMENTÁRIOS (pedido do Levi 26/12: "responda os comentários feitos pelos seguidores, e entenda quando for sarcasmo")
+Como ler: Windsor get_data instagram (comment_id, comment_parent_id, comment_text, comment_username), tiktok_organic (comment_id, comment_video_id, comment_text), youtube (comment_id, comment_video_id, comment_text, comment_author; ou Zapier commentThreads allThreadsRelatedToChannelId=UCbjsHzPMf7TzGG-V5xelsiA), facebook_organic (comment_id, comment_text). Responder: instagram_reply_to_comment, tiktok_organic_reply_to_comment (account _000UZN5Lq8h_xnIv5jLHyB34EL2BVbMc1UM), youtube_reply_to_comment (account 226030). FACEBOOK NÃO DÁ: Windsor sem permissão pages_manage_engagement (erro #200) → Levi responde no app.
+Tom: curto, divertido, no clima da novelinha, puxando o voto (1/2, SIM/NÃO) ou a Parte 2. Sarcasmo/ironia/zoeira: responder na mesma brincadeira, sem levar a sério nem se defender; crítica de verdade: agradecer curto; ofensa/spam: não responder.
+Respondidos 26/12: IG batata_zoiudinhaa ("As duas ficam juntass", zoeira → brincadeira + Parte 2) e olivia_dmarcelino23 ("A maçaaaa" = voto 1); TT samntaizadorastrp ("não" = voto NÃO); YT "Oi. FRUTA" (ironia seca → "Oi, humano 🍇👋" + pergunta) e reddit.entre2destinos (sogra_pudim). Já respondido antes: IG cf_milishi. Sem texto: YT aPZy2UW925A (comentário vazio). FB: 1 comentário no reality_noiva (122105354547585538_2357875381661441) NÃO respondido (sem permissão).
+
 ## PARTE 1 / PARTE 2 (reclamação do Levi 21/12 18h: "postou parte 2 sendo que nem existe parte 1")
 A Parte 1 existia (12:53), mas quem via a Parte 2 no feed não tinha como achar a Parte 1, e a legenda da P2 ainda dizia "Segue pra parte 2". Corrigido 21/12 18:10: descrição do YT da P2 com link da P1 e da P1 com link da P2; comentário no IG nas duas; texto do FB da P2 editado. TikTok não dá para editar.
 REGRAS (produção e postagem):
