@@ -1,0 +1,641 @@
+{
+ "titulo_topo": "ELA EXPULSOU OS NETOS? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA SIM OU NÃO!",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#c97b63"
+  },
+  "fachada": {
+   "placa": "CASA DO VOVÔ"
+  }
+ },
+ "capa": {
+  "cena": 21,
+  "t": 0.6,
+  "texto": "A NETA VIROU EMPREGADA?",
+  "tag": "PARTE 2",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#f1f1f1",
+   "avental": true,
+   "avental_cor": "#9ad1d4",
+   "lenco": true,
+   "lenco_cor": "#9ad1d4",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#ffffff",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#ff4fa3",
+   "oculos": true,
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#111111",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.98
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "calca",
+   "roupa_cor": "#2b2d42",
+   "terno": true,
+   "gravata": true,
+   "calca_cor": "#2b2d42",
+   "sobrancelha": true,
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.04
+  },
+  "adv": {
+   "nome": "Dr. Laranja",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#5c4033",
+   "terno": true,
+   "gravata": true,
+   "oculos": true,
+   "bigode": true,
+   "calca_cor": "#5c4033",
+   "sapato": "#3b2414",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.02
+  },
+  "uvab": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#b07cc6",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#111111",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 0.98,
+   "avental": true,
+   "avental_cor": "#ffffff"
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Agora quem decide sou EU! Os dois, FORA da minha casa!",
+   "cenario": "sala",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "pera",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Na parte 1: o avô deixou a mansão pra enfermeira Pera...",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "selo": "NA PARTE 1",
+   "selo_cor": "#6d597a"
+  },
+  {
+   "texto": "...e o vídeo dele revelou: ela era FILHA dele.",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "triste"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Você não pode! Eu CRESCI nessa casa!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Cresceu e esqueceu o caminho. Três anos sem visitar!",
+   "cenario": "sala",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "Tia... por favor, me dá uma chance.",
+   "cenario": "sala",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "E ela escolheu: os dois pra fora, com as malas.",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "segurar",
+     "expr": "brava"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "segurar",
+     "expr": "triste"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "uva:dir"
+    },
+    {
+     "tipo": "sacola",
+     "mao": "morango:dir"
+    }
+   ],
+   "selo": "FINAL 2",
+   "selo_cor": "#c1121f"
+  },
+  {
+   "texto": "Você vai se arrepender, ENFERMEIRA!",
+   "cenario": "rua",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Seis meses depois, a mansão virou outra coisa.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "6 MESES DEPOIS",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "Uma casa de repouso com o nome do pai dela.",
+   "cenario": "fachada",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Até que a campainha tocou...",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "morango:dir"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Tia... aprendi a fazer o bolo de laranja do vovô.",
+   "cenario": "fachada",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "morango",
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "morango:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Você fez... o bolo DELE?",
+   "cenario": "fachada",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Ele me ligava todo domingo. E eu nunca atendia.",
+   "cenario": "fachada",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Mas o maior choque ainda estava por vir.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Bom dia... eu vim pela vaga de ENFERMEIRA.",
+   "cenario": "sala",
+   "cam": "close:uvab",
+   "atores": [
+    {
+     "id": "uvab",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "uvab",
+   "punch": true,
+   "tremer": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "uvab:dir"
+    }
+   ],
+   "selo": "A VAGA",
+   "selo_cor": "#e76f51"
+  },
+  {
+   "texto": "VOCÊ? A que disse que eu enganei um velhinho?!",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "pera",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu o que ela segura na mão? 👀",
+   "cenario": "sala",
+   "cam": "medio:uvab",
+   "atores": [
+    {
+     "id": "uvab",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "triste"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "uvab:dir"
+    }
+   ]
+  },
+  {
+   "texto": "A última carta do vovô. Eu nunca tinha aberto.",
+   "cenario": "sala",
+   "cam": "medio:uvab",
+   "atores": [
+    {
+     "id": "uvab",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "uvab",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "uvab:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "uvab"
+    }
+   ]
+  },
+  {
+   "texto": "'Uvinha, um dia cuida da sua tia por mim.'",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "segurar",
+     "expr": "choque"
+    },
+    {
+     "id": "uvab",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "uvab",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "pera:dir"
+    }
+   ],
+   "punch": true,
+   "selo": "A CARTA DO VOVÔ",
+   "selo_cor": "#6d597a"
+  },
+  {
+   "texto": "Então começa amanhã. Seis da manhã. Limpando o chão.",
+   "cenario": "sala",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "SEIS da manhã?! Eu nunca acordei antes das dez!",
+   "cenario": "sala",
+   "cam": "close:uvab",
+   "atores": [
+    {
+     "id": "uvab",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uvab",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uvab"
+    }
+   ]
+  },
+  {
+   "texto": "E aí: a Pera devia aceitar a Uva de volta? Comenta SIM ou NÃO!",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uvab",
+     "x": -1.1,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "morango",
+     "x": 1.1,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "bolo",
+     "mao": "morango:dir"
+    }
+   ]
+  }
+ ]
+}
