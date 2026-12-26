@@ -98,18 +98,37 @@ Uso YouTube 26/12: Windsor (testamento_p1 12:54, t8WuPZMD5kc). Buffer (testament
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (26/12 12:55; do que mais dá views para o que menos)
-1. F5 IRMÃS GÊMEAS + 1 TRAIÇÃO + 6 SEGREDO (gemea_noivo, 17 h, provisório): IG 1149 em 17 h (melhor IG desde o traicao_dentista, 32% pulando), YT 895 em 17 h, FB 280, TT 11,4 s de tempo médio (MELHOR do canal), 72 curtidas. NOVO CAMPEÃO.
-2. Enredo 8+6 BEBÊ "de quem é?" + SEGREDO DE FAMÍLIA (bebe_cha): YT 1294, IG 773, TT 183, FB 243; 2 coment. YT + 2 IG.
+### RANKING ATUAL DE ENREDOS (26/12 19:55; do que mais dá views para o que menos)
+1. F5 IRMÃS GÊMEAS + 1 TRAIÇÃO + 6 SEGREDO (gemea_noivo, 24 h): IG 1169 (melhor IG desde o traicao_dentista), YT 901, FB 286, TT 87 / 10,7 s, 72 curtidas.
+2. Enredo 8+6 BEBÊ "de quem é?" + SEGREDO (bebe_cha): YT 1294, IG 773, TT 184, FB 243; 4 coment.
 3. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1311, IG 436, TT 290 (maior TT).
 4. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista P1): YT 1217, IG 1346 (+1327 cópia), 5 coment. IG.
 5. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1171; IG 173.
 6. Enredo 5+1 VINGANÇA (vinganca_altar): YT 848; IG 129.
-7. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 651, FB 348; YT 311, TT 91.
-8. Enredo 9 invertido com COCO protagonista (tres_namorados): FB 608 (recorde do FB), mas YT 259, IG 122, TT 144 / 6,5 s.
+7. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 651, FB 348; YT 310.
+8. Enredo 9 invertido com COCO (tres_namorados): FB 608; YT 260, IG 122, TT 146 / 6,4 s.
 9. Enredo 2 TROCA DE PAR (troca_par): TT 173; YT 338; IG 135.
-10. Enredo 3 REALITY: YT travou; IG 135-146.
-Em teste: enredo 6 puro PARTE 1 (testamento_p1, 26/12 12:54) e sua PARTE 2 (19:50). Na fila: noivado_bolo (enredo 4, 1º teste), maternidade_coco (F1 + 8). Não testado ainda: F3 queda para a pobreza, F4 realeza.
+10. Enredo 6 PURO PARTE 1 com abertura OBJETO (testamento_p1, 7 h, provisório): YT 86 (travou), IG 169 / 42% pulando, TT 66 / 6,8 s, FB 483.
+11. Enredo 3 REALITY: YT travou; IG 135-146.
+Em teste: testamento_p2 (19:53) e irma_falida (F3 queda pra pobreza + F5 irmãs + 1, produzido 26/12 19:50). Na fila: noivado_bolo (enredo 4), maternidade_coco (F1+8). Não testado: F4 realeza.
+### ANÁLISE 26/12 19:55 (Windsor: TT cache, IG, FB alcance (cache 7 h); YT pela API via Zapier)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| outra_era_eu (1/2 nomes) | 9 | flagra em dupla | Melancia | 69,2 s | 79 h | 1311 | 436 / 36% / 22,3 s | 290 / 11,0 s / 2,0% | 192 | 22/13/12 | 0 |
+| troca_par | 2 | flagra piscina | Maçã (Coco) | 67,8 s | 72 h | 338 | 135 / 43% / 18,6 s | 173 / 9,9 s / 3,6% | 215 | 4/2/10 | 0 |
+| fofoca_foto (SIM/NÃO) | 7 | OBJETO | Morango (Coco) | 63,9 s | 55 h | 310 | 651 / 37% / 17,0 s | 91 / 9,7 s / 3,0% | 348 | 1/28/3 | 0 |
+| bebe_cha (1/2) | 8+6 | flagra em dupla | Uva | 68,0 s | 48 h | 1294 | 773 / 33% / 18,7 s | 184 / 9,8 s / 2,0% | 243 | 35/37/13 | 4 |
+| tres_namorados (1/2) | 9 inv. | OBJETO | Coco | 68,2 s | 31 h | 260 | 122 / 38% / 14,7 s | 146 / 6,4 s / 1,1% | 608 | 5/2/4 | 0 |
+| gemea_noivo (1/2) | F5+1+6 | confronto close | Maçã gêmeas | 69,0 s | 24 h | 901 | 1169 / 34% / 17,3 s | 87 / 10,7 s / 1,8% | 286 | 21/51/3 | 0 |
+| testamento_p1 (P1 1/2) | 6 | OBJETO (testamento) | Pera | 69,0 s | 7 h (provisório) | 86 (~12/h) | 169 / 42% / 14,6 s | 66 / 6,8 s / 2,1% | 483 | 1/4/0 | 0 |
+| testamento_p2 (SIM/NÃO) | 6 | gancho grito + resumo | Pera | 69,9 s | recém | 0 | 0 | 0 | 0 | - | - |
+Views nas 1as 24 h (YT/IG): gemea_noivo ~900/~1150; bebe_cha 1281/755; tres_namorados 259/122.
+CONCLUSÕES 26/12 19:55:
+1. PARAR: abertura OBJETO sozinho (carta/celular/testamento). Os 3 vídeos que abriram com objeto travaram no YT: fofoca_foto 310, tres_namorados 260, testamento_p1 86 em 7 h; e têm os piores tempos no TT (6,4-6,8 s). Só o FB gosta (348-608).
+2. FAZER MAIS: 1ª cena = 2 personagens da MESMA FAMÍLIA se enfrentando (flagra em dupla ou confronto): outra_era_eu 1311, bebe_cha 1294, traicao 1217, gemea 901/IG 1169. Próximo: irma_falida (irmãs, confronto na porta).
+3. PARTE 1 não trouxe comentários (testamento_p1: 0 até agora) e caiu: preferir vídeo FECHADO com "quem errou mais? 1 (nome) ou 2 (nome)" até a P2 provar o contrário.
+4. Sem Coco em destaque (mantido).
+LIMPEZA 26/12 19:55: com 48 h+: bebe_cha (48 h) YT 1294, IG 773, FB 243; demais antigos ≥100 → nada apagado. tres_namorados faz 48 h em 27/12 12:54 (YT 260, IG 122, FB 608).
 ### ANÁLISE 26/12 12:55 (Windsor: TT, IG, FB alcance; YT pela API via Zapier)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. | 1as 24 h (YT/IG) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
