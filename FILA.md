@@ -420,6 +420,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
+NOTA 26/12 19:52: postando testamento_p2: IG ok 17976516177197364, FB ok 1465540023315570_122108337951585538 (TT/YT em andamento).
 NOTA 26/12 12:55: testamento_p1 (PARTE 1) postado 12:54. 26/12 19:50 = testamento_p2 (feito nesta execução; P2 primeiro). Depois: maternidade_coco (tem Morango/Laranja/Pera como o testamento: deixe o noivado_bolo entre eles) → noivado_bolo pode ir 27/12 12:50 e maternidade_coco 19:50.
 1. virou_o_jogo_testamento_p2.mp4 (produção 26/12 12:50; PARTE 2 do testamento_p1, FECHADO SIM/NÃO) — POSTAR 26/12 19:50 (Parte 2 primeiro; P1 saiu 26/12 12:54 nas 4 redes). Seguir "PARTE 1 / PARTE 2": YT com "▶️ PARTE 1: https://www.youtube.com/shorts/t8WuPZMD5kc" na 1ª linha e editar a descrição da P1 com o link da P2; IG comentário nas duas (P1 IG 17981966868170337); FB 1ª linha "PARTE 2 — a Parte 1 é o Reel anterior na página".
    - Título YT: Ela expulsou os netos... 6 meses depois a neta voltou pedindo EMPREGO 😱 (Parte 2) #shorts
