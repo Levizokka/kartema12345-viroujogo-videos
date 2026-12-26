@@ -21,6 +21,7 @@ Em toda execução da postagem, depois de postar e coletar métricas:
 - Antes de apagar no YouTube, confira status com part=status: se publicStatsViewable=false (caso do Make), corrija e espere mais 24 h em vez de apagar.
 - Se a métrica de uma rede falhar ou vier vazia, NÃO apague (sem dado = não apaga).
 - Na linha do vídeo em "Postados", acrescente "APAGADO <rede> <data> (<views> views)". Liste no relatório das 7:50 o que foi apagado.
+- Checagem 26/12 12:55: com 48 h+: fofoca_foto (48 h) YT 311, IG 651, FB 348; troca_par YT 338, IG 135, FB 215; demais ≥100 em YT/IG/FB → nada apagado. bebe_cha faz 48 h em 26/12 19:54 (YT 1294, IG 773, FB 243).
 - Checagem 25/12 19:55: com 48 h+: troca_par (48 h) YT 325, IG 130, FB 215; outra_era_eu, vinganca_altar e antigos ≥100 → nada apagado. fofoca_foto faz 48 h em 26/12 12:56 (YT 278, IG 650, FB 348).
 - Checagem 25/12 12:55: com 48 h+: outra_era_eu (48 h) YT 1308, IG 435, FB 191; vinganca_altar, reality_noiva_p2 e antigos ≥100 → nada apagado. troca_par (41 h: YT 310, IG 130, FB 215) e fofoca_foto/bebe_cha ainda sem 48 h.
 - Checagem 24/12 19:55: com 48 h+: vinganca_altar (48 h) YT 846, IG 128, FB 203; reality_noiva_p2 (55 h) YT 243, IG 133, FB 204; traicao_dentista(+p2) e antigos ≥100 → nada apagado. troca_par faz 48 h em 25/12 19:54 (YT 262, IG 130, FB 214).
@@ -68,6 +69,7 @@ REGRAS (produção e postagem):
 - 2026-12-24 19:54 virou_o_jogo_bebe_cha.mp4 (3D frutas, enredo 8 bebê "de quem é?" + 6 segredo de família, FECHADO 1/2 "quem errou mais?", abertura FLAGRA em dupla no chá revelação, Uva protagonista, 68,0 s, COM capa própria) | motivo: o tres_namorados (enredo 9 = nº 1) repete Coco e Pera do último vídeo (fofoca_foto), e os 2 vídeos que tinham Coco repetido travaram no YT (troca_par 262, fofoca_foto 242 em 7 h); maternidade_coco tem Morango protagonista igual ao último. bebe_cha tem elenco 100% diferente do último (Uva/Melancia/Maçã/Limão), parede salmão nova, abertura flagra (topo do ranking) e testa o enredo 8 | IG 18164065036518981 (cover_url capa) | FB 1465540023315570_122107685571585538 (vídeo 1518116594721429) | TT Buffer 6b2da29d7d6a8c0c229d18dc (shareNow 19:54, thumbnailOffset 0) | YT unYuAxx9r1E via Buffer 19:54 (post 6b2da2a7855b5306311615bd; https://www.youtube.com/shorts/unYuAxx9r1E) | TT 7723007655912066325. Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
 - 2026-12-25 12:54 virou_o_jogo_tres_namorados.mp4 (3D frutas, enredo 9 invertido + 1, FECHADO 1/2 com nomes "quem devia perdoar?", abertura OBJETO (Coco com celular no quarto à noite), Coco protagonista HOMEM, 68,2 s, COM capa própria) | motivo: enredo 9 = nº 1 do ranking 25/12 12:55 (outra_era_eu YT 1308/IG 435/TT 290); elenco (Coco/Abacaxi/Laranja/Pera) sem nenhuma fruta do último postado (bebe_cha: Uva/Melancia/Maçã/Limão); maternidade_coco seria 2º bebê seguido e noivado_bolo repete Melancia/Limão | IG 17974780787962850 (cover_url capa) | FB 1465540023315570_122107925583585538 (vídeo 4534751803446198) | TT Buffer 6b2e91ce73b72b98a4baefc9 (shareNow 12:54, thumbnailOffset 0) | YT FYKo32CTvd4 via Windsor 12:55 (https://www.youtube.com/shorts/FYKo32CTvd4; Buffer só libera ~19:55). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
 - 2026-12-25 19:53 virou_o_jogo_gemea_noivo.mp4 (3D frutas, tendência F5 irmãs + enredo 1 traição + 6 segredo de família, FECHADO 1/2 com nomes "quem errou mais?", abertura GRITO/CONFRONTO EM CLOSE, gêmeas Maçã + Limão, parede mostarda, 69,0 s, COM capa própria) | motivo: único da fila SEM nenhuma fruta do último postado (tres_namorados: Coco/Abacaxi/Laranja/Pera); noivado_bolo repete Abacaxi e maternidade_coco repete Coco/Laranja/Pera; traição + família = topo do ranking 25/12 19:55 (bebe_cha 1281 YT/755 IG em 24 h; outra_era_eu 1311) | IG 18093535667538835 (cover_url capa) | FB 1465540023315570_122108013801585538 (vídeo 1231370172899787) | TT Buffer 6b2ef3ee6a8dfd2bf7f6fb39 (shareNow 19:53, thumbnailOffset 0) | YT _cxTH29c5to via Buffer 19:53 (post 6b2ef3f93b7750b7eabcb2ff; https://www.youtube.com/shorts/_cxTH29c5to). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
+- 2026-12-26 12:54 virou_o_jogo_testamento_p1.mp4 (3D frutas, enredo 6 SEGREDO DE FAMÍLIA puro (testamento + filha secreta), PARTE 1 'comenta 1 ou 2', abertura OBJETO (advogado lendo o testamento), Pera protagonista, 69,0 s, COM capa própria) | motivo: família/segredo é o componente dos 2 primeiros do ranking 26/12 12:55 (gemea_noivo F5+1+6: IG 1149 em 17 h = melhor IG desde 21/12; bebe_cha 8+6: YT 1294); elenco (Pera/Uva/Morango/Laranja) sem nenhuma fruta do último (gemea_noivo: Maçã gêmeas/Limão) e SEM Coco (tres_namorados com Coco travou de novo: YT 259, IG 122); maternidade_coco tem Coco no título/elenco e noivado_bolo tem Limão do último | IG 17981966868170337 (cover_url capa) | FB 1465540023315570_122108244825585538 (vídeo 1460159636106734) | TT Buffer 6b2fe3532b0a87107452d42d (shareNow 12:55, thumbnailOffset 0) | YT t8WuPZMD5kc via Windsor 12:54 (https://www.youtube.com/shorts/t8WuPZMD5kc; Buffer só libera ~19:54). Anti-duplicata conferida antes (Windsor + Buffer: nada saído). PARTE 2 (testamento_p2) feita nesta execução para 19:50.
 ## CAPA (postagem, desde 20/12 21h)
 Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
 - Instagram: instagram_create_video_post com cover_url = https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/virou_o_jogo_NOME_capa.jpg (confira 200 com curl antes).
@@ -91,20 +93,40 @@ Uso YouTube 22/12: Buffer deu limite (24 h desde 21/12 17:53) → Windsor (reali
 Uso YouTube 23/12: Windsor (outra_era_eu 12:55, Axr-U-QOpUQ). Buffer (troca_par 19:54, OK). 24/12: 12:50 Windsor (zera 05:00 BRT); 19:50 Buffer (24 h desde 23/12 19:54 → liberado ~19:55).
 Uso YouTube 24/12: Windsor (fofoca_foto 12:57, a6BtCXHzpMI). Buffer (bebe_cha 19:54, OK). 25/12: 12:50 Windsor (zera 05:00 BRT); 19:50 Buffer (liberado ~19:55).
 Uso YouTube 25/12: Windsor (tres_namorados 12:55, FYKo32CTvd4). Buffer (gemea_noivo 19:53, OK). 26/12: 12:50 Windsor (zera 05:00 BRT); 19:50 Buffer (liberado ~19:54).
+Uso YouTube 26/12: Windsor (testamento_p1 12:54, t8WuPZMD5kc). 19:50 Buffer (liberado ~19:54). 27/12: 12:50 Windsor; 19:50 Buffer.
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (25/12 19:55; do que mais dá views para o que menos)
-1. Enredo 8+6 BEBÊ "de quem é?" + SEGREDO DE FAMÍLIA (bebe_cha, 24 h): YT 1281 (o melhor das 1as 24 h do canal desde 21/12), IG 755 / 32% pulando (melhor IG em 24 h desde o traicao_dentista), TT 176 / 10,1 s, FB 243, 86 curtidas somadas. NOVO CAMPEÃO.
-2. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1311 em 55 h (1053 nas 1as 24 h), IG 435, TT 290 / 11,0 s (melhor TT).
-3. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista): YT 1216, IG 1344 (+1327 cópia), 4 coment. IG.
-4. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1170; IG 169.
-5. Enredo 5+1 VINGANÇA (vinganca_altar): YT 847; IG 128.
-6. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 650, FB 348; YT travou (278), TT 91.
-7. Enredo 9 invertido (tres_namorados, 7 h, provisório): FB 415 (recorde do FB), YT 227 (travando), IG 118, TT 82 / 7,7 s.
-8. Enredo 2 TROCA DE PAR (troca_par): TT 173; YT 325; IG 130.
-9. Enredo 3 REALITY: TT ok, YT travou; IG 133-145.
-Na fila: maternidade_coco (F1 + 8), noivado_bolo (enredo 4, 1º teste), testamento_p1 (enredo 6 puro, PARTE 1). Não testado ainda: F3 queda para a pobreza, F4 realeza.
+### RANKING ATUAL DE ENREDOS (26/12 12:55; do que mais dá views para o que menos)
+1. F5 IRMÃS GÊMEAS + 1 TRAIÇÃO + 6 SEGREDO (gemea_noivo, 17 h, provisório): IG 1149 em 17 h (melhor IG desde o traicao_dentista, 32% pulando), YT 895 em 17 h, FB 280, TT 11,4 s de tempo médio (MELHOR do canal), 72 curtidas. NOVO CAMPEÃO.
+2. Enredo 8+6 BEBÊ "de quem é?" + SEGREDO DE FAMÍLIA (bebe_cha): YT 1294, IG 773, TT 183, FB 243; 2 coment. YT + 2 IG.
+3. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1311, IG 436, TT 290 (maior TT).
+4. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista P1): YT 1217, IG 1346 (+1327 cópia), 5 coment. IG.
+5. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1171; IG 173.
+6. Enredo 5+1 VINGANÇA (vinganca_altar): YT 848; IG 129.
+7. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 651, FB 348; YT 311, TT 91.
+8. Enredo 9 invertido com COCO protagonista (tres_namorados): FB 608 (recorde do FB), mas YT 259, IG 122, TT 144 / 6,5 s.
+9. Enredo 2 TROCA DE PAR (troca_par): TT 173; YT 338; IG 135.
+10. Enredo 3 REALITY: YT travou; IG 135-146.
+Em teste: enredo 6 puro PARTE 1 (testamento_p1, 26/12 12:54) e sua PARTE 2 (19:50). Na fila: noivado_bolo (enredo 4, 1º teste), maternidade_coco (F1 + 8). Não testado ainda: F3 queda para a pobreza, F4 realeza.
+### ANÁLISE 26/12 12:55 (Windsor: TT, IG, FB alcance; YT pela API via Zapier)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. | 1as 24 h (YT/IG) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| traicao_dentista (P1 1/2) | 1 | flagra celular | Maçã | 63,7 s | 120 h | 1217 | 1346 / 28% / 24,3 s | 120 / 9,0 s / 3,7% | 212 | 22/51/9 | IG 5 | ~1100/~1300 |
+| outra_era_eu (1/2 nomes) | 9 | flagra em dupla | Melancia | 69,2 s | 72 h | 1311 | 436 / 36% / 22,3 s | 290 / 11,0 s / 2,0% | 192 | 22/13/12 | 0 | 1053/434 |
+| troca_par (1/2 nomes) | 2 | flagra piscina | Maçã (Coco) | 67,8 s | 65 h | 338 | 135 / 42% / 18,8 s | 173 / 9,9 s / 3,6% | 215 | 4/2/10 | 0 | 262/130 |
+| fofoca_foto (SIM/NÃO) | 7 | objeto | Morango (Coco) | 63,9 s | 48 h | 311 | 651 / 37% / 17,0 s | 91 / 9,7 s / 3,0% | 348 | 1/28/3 | 0 | 269/639 |
+| bebe_cha (1/2 "quem errou mais?") | 8+6 | flagra em dupla | Uva | 68,0 s | 41 h | 1294 | 773 / 33% / 18,7 s | 183 / 9,8 s / 2,0% | 243 | 35/37/13 | YT 2, IG 2 | 1281/755 |
+| tres_namorados (1/2 nomes) | 9 inv. | objeto (celular) | Coco | 68,2 s | 24 h | 259 (travou) | 122 / 38% / 14,7 s | 144 / 6,5 s / 1,1% | 608 | 5/2/4 | 0 | 259/122 |
+| gemea_noivo (1/2 nomes) | F5+1+6 | grito/confronto close | Maçã gêmeas | 69,0 s | 17 h (provisório) | 895 (~53/h) | 1149 / 32% / 17,7 s | 75 / 11,4 s / 2,1% | 280 | 21/49/2 | 0 | - |
+| testamento_p1 (P1 1/2) | 6 | objeto (testamento) | Pera | 69,0 s | recém | - | - | - | - | - | - | - |
+Totais 26/12 12:55: YT 17.265 views no canal, 40 inscritos | IG ~6.650 views só nos 13 Reels desde 21/12 (~11.900 no total) | FB 3.341 de alcance nos 13 Reels desde 21/12 | TT 1.470 views nos 12 vídeos desde 21/12, 2 comentários.
+CONCLUSÕES 26/12 12:55:
+1. FAZER MAIS: família/irmãs/segredo + traição com 2 personagens se enfrentando logo na 1ª fala (gemea_noivo: IG 1149 em 17 h, TT 11,4 s = melhor tempo médio). Próximo vídeo novo depois da P2 = F5 rivalidade entre irmãs de novo (outra virada) ou F3 queda para a pobreza (não testado).
+2. PARAR: COCO em destaque (confirmado pela 4ª vez: tres_namorados YT 259 / IG 122 com Coco protagonista; todos os sem Coco passam de 800 no YT). Coco só como figurante ou bebê.
+3. Abertura GRITO/CONFRONTO em close voltou a funcionar no IG e no TT quando é entre 2 parentes (gemea); objeto sozinho (tres_namorados) é o pior no TT (6,5 s). Flagra em dupla continua a mais segura.
+4. FB: alcance subiu (tres_namorados 608, fofoca 348): abertura objeto/celular puxa no FB, mas o FB não decide.
+5. Comentários seguem baixos (bebe_cha 4 no total): testando PARTE 1 "comenta 1 ou 2" com o testamento.
 ### ANÁLISE 25/12 19:55 (Windsor: TT cache, IG, FB alcance; YT pela API via Zapier)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. | 1as 24 h (YT/IG) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -398,7 +420,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
-NOTA 25/12 19:55: gemea_noivo postado 19:53. Ordem sugerida: 26/12 12:50 = maternidade_coco (nenhuma fruta do gemea_noivo; ATENÇÃO: os 3 vídeos com Coco em destaque travaram no YT) ; 19:50 = noivado_bolo (tem Limão: não logo depois do gemea) ; depois testamento_p1 e a sua PARTE 2.
+NOTA 26/12 12:55: testamento_p1 (PARTE 1) postado 12:54. 26/12 19:50 = testamento_p2 (feito nesta execução; P2 primeiro). Depois: maternidade_coco (tem Morango/Laranja/Pera como o testamento: deixe o noivado_bolo entre eles) → noivado_bolo pode ir 27/12 12:50 e maternidade_coco 19:50.
 1. virou_o_jogo_maternidade_coco.mp4 (produção 24/12 tarde, pedido do Levi; vídeo FECHADO, final 1/2 com nomes) — PRIORIDADE: postar na execução de 25/12 12:50 (tendência de fora, ser o primeiro no Brasil). Só não postar logo depois de outro vídeo com Morango protagonista.
    - Título YT: O bebê nasceu COCO... mas os pais são Laranja e Morango?! 😱 Quem errou mais? #shorts
    - Duração: 64,6 s
@@ -416,16 +438,6 @@ NOTA 25/12 19:55: gemea_noivo postado 19:53. Ordem sugerida: 26/12 12:50 = mater
    - Legenda: "Amor?! Esse noivado... é o SEU?!" 😱 O Pêssego foi entregar um bolo de noivado... e a noiva era a namorada dele de 3 anos 🎂💍 Ela fingiu que nem conhecia e trocou ele por um "empresário"... até o gerente do restaurante chegar 👀 Quem percebeu que o Limão nunca falou o nome da empresa dele? Quem errou mais? Comenta 1 (Melancia, que trocou por dinheiro) ou 2 (Limão, que mentiu que era rico) 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #noivado #milionario
    - Legenda TikTok: Trocou o entregador por um rico... mas ele era o DONO 😱 Quem errou mais? 1 Melancia ou 2 Limão? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Amor?! Esse noivado... é o SEU?!
-3. virou_o_jogo_testamento_p1.mp4 (produção 25/12 19:50; PARTE 1 "escolhe o final 1 ou 2") — depois do noivado_bolo; a PARTE 2 tem que ser feita na próxima produção (26/12 12:50) e sair no máximo ~1 dia depois da P1.
-   - Título YT: O avô deixou a MANSÃO pra enfermeira... e os netos descobriram por quê 😱 (Parte 1) #shorts
-   - Duração: 69,0 s (render 72,0 s acelerado 4,5%)
-   - enredo nº 6 SEGREDO DE FAMÍLIA puro (testamento surpresa + filha secreta; trama de filme "herança com testamento surpresa"); por quê: análise 25/12 19:55 = enredo 8+6 família/segredo virou nº 1 (bebe_cha YT 1281 e IG 755 nas 1as 24 h) e o 6 puro nunca tinha sido testado; teste: PARTE 1 com "escolhe o final 1 ou 2" (a última P1 foi 21/12 e o traicao_dentista P1 teve 4 coment. = recorde), abertura OBJETO (advogado lendo o testamento em close: revelação na 1ª fala, 0 s), elenco SEM COCO (Coco travou 3 vídeos no YT), protagonista PERA (enfermeira, 1ª vez protagonista), vilã Uva (neta esnobe), pista 👀 ("ele só me chamava de 'minha menina'", ~9 s); elenco: Pera (vestido branco + avental e lenço azul-claro), Uva neta (vestido pink, óculos, colar), Morango neto (terno azul-marinho), Dr. Laranja advogado (terno marrom, óculos, bigode); escritório parede AZUL-AÇO (#5b8fb9, nova) + sala laranja; 22 cenas. Ordem: não logo depois de vídeo com Uva/Morango/Laranja/Pera em destaque (maternidade_coco tem Morango/Laranja/Pera: deixe o noivado_bolo entre eles).
-   - PARTE 2 (anotar): final 1 = ela divide a mansão, mas com condição (os netos têm que trabalhar 1 mês como cuidadores no asilo onde o avô ficou) e a Uva tenta sabotar e é pega; final 2 = põe os dois pra fora, e 6 meses depois o Morango volta arrependido e a Uva aparece pedindo emprego de enfermeira. Padrão sem comentários: 2. Abrir com "Agora quem decide sou EU!" + resumo "Na parte 1: o avô deixou a mansão pra enfermeira Pera... e ela era filha dele".
-   - Capa: virou_o_jogo_testamento_p1_capa.jpg (Pera em choque em close, parede azul-aço, "A ENFERMEIRA ERA FILHA DELE?", tag "TESTAMENTO"; no 1º quadro do mp4)
-   - Legenda: "E a mansão inteira... fica com a ENFERMEIRA." 😱 Os netos não visitavam o avô havia 3 anos e acharam que ia sobrar tudo pra eles... até o advogado ler a segunda página e mostrar o vídeo que o vovô gravou 📜 Quem percebeu como ele chamava a Pera? 👀 Agora ela decide: comenta 1 (divide a mansão com os sobrinhos) ou 2 (põe os dois pra fora) 👇 O mais comentado vira a PARTE 2! Segue pra não perder 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #heranca #segredodefamilia
-   - Legenda TikTok: O avô deixou a mansão pra enfermeira 😱 1 divide com os netos ou 2 expulsa? Parte 2? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
-   - Título TikTok: E a mansão inteira... fica com a ENFERMEIRA.
-
 ## VÍDEOS LONGOS (pedido do Levi 20/12: 1 por dia, 3-6 min, separado dos 5 Reels)
 Feitos pela tarefa "Virou o Jogo - longo produção" (6:10, 10 h antes) e postados pela "Virou o Jogo - longo postagem" (16:10: melhor horário do Metricool = pico do YouTube 15-17 h; Facebook 10-13 h e 17-18 h). A tarefa dos Reels/Shorts NÃO mexe nesta seção.
 Formato: vertical 1080x1920 (mesmo gerador3d), 3-6 min, arquivo < 90 MB (limite do GitHub e do Buffer = 100 MB). Histórias longas em série/episódios ("Ep. 1", "Ep. 2"...), com personagens fixos, cada episódio fechando com gancho pro próximo.
