@@ -1,0 +1,610 @@
+{
+ "titulo_topo": "A IRMÃ RICA FICOU POBRE 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "fachada": {
+   "placa": "VILA ESPERANÇA"
+  },
+  "loja": {
+   "placa": "BOUTIQUE LUXO",
+   "parede": "#e6d3a3"
+  },
+  "cozinha": {
+   "parede": "#a8dadc"
+  },
+  "sala": {
+   "parede": "#457b9d"
+  }
+ },
+ "capa": {
+  "cena": 16,
+  "t": 0.6,
+  "texto": "O MARIDO FUGIU COM QUEM?",
+  "tag": "IRMÃS",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "melancia": {
+   "nome": "Melancia",
+   "fruta": "melancia",
+   "roupa": "vestido",
+   "roupa_cor": "#d4a017",
+   "oculos": true,
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#111111",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.0
+  },
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "vestido",
+   "roupa_cor": "#6a994e",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#5a3a22",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.1
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#7b2d26",
+   "manga_curta": true,
+   "calca_cor": "#c8b48a",
+   "sobrancelha": true,
+   "sapato": "#3b2414",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.02
+  },
+  "coco": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#ffffff",
+   "avental": true,
+   "avental_cor": "#1d3557",
+   "bigode": true,
+   "calca_cor": "#1d3557",
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.02
+  }
+ },
+ "cenas": [
+  {
+   "texto": "VOCÊ? A irmã que me chamou de POBRE no meu casamento?!",
+   "fala": "laranja",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "punch": true,
+   "tremer": true,
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "melancia:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Eu perdi TUDO, Laranja. A mansão, os cartões... tudo!",
+   "fala": "melancia",
+   "cenario": "fachada",
+   "cam": "close:melancia",
+   "punch": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Uma semana antes, a Melancia era a irmã rica da família.",
+   "cenario": "loja",
+   "cam": "medio:melancia",
+   "selo": "1 SEMANA ANTES",
+   "selo_cor": "#e76f51",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Embrulha tudo, querido. Passa no cartão black.",
+   "fala": "melancia",
+   "cenario": "loja",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "convencida"
+    },
+    {
+     "id": "coco",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ]
+  },
+  {
+   "texto": "Senhora... RECUSADO. Os cinco cartões.",
+   "fala": "coco",
+   "cenario": "loja",
+   "cam": "close:coco",
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "coco"
+    }
+   ]
+  },
+  {
+   "texto": "Impossível! Meu marido é MILIONÁRIO!",
+   "fala": "melancia",
+   "cenario": "loja",
+   "cam": "close:melancia",
+   "punch": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Ela ligou pro Abacaxi dez vezes. Ninguém atendeu.",
+   "cenario": "quarto",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "triste"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "melancia:dir"
+    }
+   ]
+  },
+  {
+   "texto": "No travesseiro, um bilhete: 'Levei tudo. Não me procure.'",
+   "cenario": "quarto",
+   "cam": "close:melancia",
+   "punch": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "melancia:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Em três dias, a mansão foi a leilão. Sobrou uma porta só.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -1.8,
+     "z": 0.2,
+     "vira": 0.6,
+     "pose": "segurar",
+     "expr": "triste",
+     "x_fim": -0.4,
+     "anda_ini": 0.0,
+     "anda_dur": 1.6
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "melancia:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Você disse que eu ia morrer pobre. Lembra?",
+   "fala": "laranja",
+   "cenario": "fachada",
+   "cam": "medio:laranja",
+   "selo": "HOJE",
+   "selo_cor": "#2a9d8f",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Pode entrar. Mas aqui, quem lava a louça é VOCÊ.",
+   "fala": "laranja",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "apontar",
+     "expr": "convencida"
+    },
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ]
+  },
+  {
+   "texto": "Eu nunca lavei um prato na VIDA!",
+   "fala": "melancia",
+   "cenario": "cozinha",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "misturar",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "tigela",
+     "mao": "melancia:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu? Ela NUNCA perguntou pelo marido da irmã 👀",
+   "cenario": "cozinha",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "rindo"
+    }
+   ]
+  },
+  {
+   "texto": "Fiz um bolo pra você. Ficou feio... mas é de coração.",
+   "fala": "melancia",
+   "cenario": "cozinha",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "bracos_cruzados",
+     "expr": "neutra"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "bolo_feio",
+     "mao": "melancia:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Até que a porta abriu.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -2.0,
+     "z": 0.2,
+     "vira": 0.6,
+     "pose": "segurar",
+     "expr": "feliz",
+     "x_fim": -1.0,
+     "anda_ini": 0.0,
+     "anda_dur": 1.0
+    },
+    {
+     "id": "laranja",
+     "x": 1.0,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "apaixonada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Amor, cheguei! Os papéis da mansão nova saíram!",
+   "fala": "abacaxi",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ]
+  },
+  {
+   "texto": "ABACAXI?! Na casa da minha IRMÃ?!",
+   "fala": "melancia",
+   "cenario": "sala",
+   "cam": "close:melancia",
+   "punch": true,
+   "tremer": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Melancia?! Você... não devia estar aqui!",
+   "fala": "abacaxi",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "punch": true,
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Quem comprou sua mansão no leilão? EU. Com o dinheiro dele.",
+   "fala": "laranja",
+   "cenario": "sala",
+   "cam": "medio:laranja",
+   "punch": true,
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Você me humilhou a vida inteira. Agora lava a louça da MINHA casa.",
+   "fala": "laranja",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? 1 Melancia ou 2 Laranja?",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -1.2,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "chorar",
+     "expr": "triste"
+    },
+    {
+     "id": "laranja",
+     "x": 0.2,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.4,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ]
+  }
+ ]
+}
