@@ -1,0 +1,584 @@
+{
+ "titulo_topo": "ELE É FILHO DO MEU EX 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "fachada": {
+   "placa": "RUA DAS FLORES"
+  },
+  "sala": {
+   "parede": "#e07a5f"
+  },
+  "quarto": {}
+ },
+ "capa": {
+  "cena": 11,
+  "t": 0.6,
+  "texto": "QUEM MENTIU SOBRE O ALTAR?",
+  "tag": "ALTAR",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#f2cc8f",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#5a3a22",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.0
+  },
+  "maca": {
+   "nome": "Maçã",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#48cae4",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#ffffff",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "calca",
+   "roupa_cor": "#e76f51",
+   "manga_curta": true,
+   "calca_cor": "#264653",
+   "sobrancelha": true,
+   "sapato": "#3b2414",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "pessego": {
+   "nome": "Seu Pêssego",
+   "fruta": "pessego",
+   "roupa": "calca",
+   "roupa_cor": "#3d405b",
+   "terno": true,
+   "gravata": true,
+   "bigode": true,
+   "calca_cor": "#3d405b",
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 0.98
+  }
+ },
+ "cenas": [
+  {
+   "texto": "VOCÊ?! Você tem a cara do homem que me largou no ALTAR!",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe! Esse é o Limão. O meu NOIVO!",
+   "cenario": "fachada",
+   "cam": "medio:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "maca",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Há 25 anos, a Uva esperou duas horas no altar. O noivo nunca apareceu.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "selo": "25 ANOS ANTES",
+   "selo_cor": "#6d597a",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "O nome dele era Pêssego. E você tem o MESMO sorriso.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "selo": "HOJE",
+   "selo_cor": "#2a9d8f"
+  },
+  {
+   "texto": "Pêssego?! Esse é o nome do meu PAI.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Sai da minha casa! Esse casamento NÃO vai acontecer!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe, a culpa não é dele! Ele nem tinha nascido!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "chorar",
+     "expr": "chorando"
+    },
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "maca",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "A carta que a mãe dela entregou no dia: 'Não te amo mais. Pêssego.'",
+   "cenario": "quarto",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "chorando"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "uva:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "No domingo, o Limão voltou. E não veio sozinho.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": -1.8,
+     "z": 0.2,
+     "vira": 0.6,
+     "pose": "parada",
+     "expr": "determinada",
+     "x_fim": -0.6,
+     "anda_ini": 0.0,
+     "anda_dur": 1.6
+    },
+    {
+     "id": "pessego",
+     "x": -2.4,
+     "z": -0.2,
+     "vira": 0.6,
+     "pose": "parada",
+     "expr": "neutra",
+     "x_fim": -1.3,
+     "anda_ini": 0.2,
+     "anda_dur": 1.6
+    }
+   ]
+  },
+  {
+   "texto": "VOCÊ teve coragem de pisar aqui?!",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "pessego",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Uva... EU esperei você no altar. Foi VOCÊ que não apareceu!",
+   "cenario": "fachada",
+   "cam": "close:pessego",
+   "atores": [
+    {
+     "id": "pessego",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pessego",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pessego"
+    }
+   ]
+  },
+  {
+   "texto": "Mentira! Você me mandou esta carta!",
+   "cenario": "fachada",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "uva:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Eu nunca escrevi carta nenhuma. Sua mãe disse que você tinha fugido.",
+   "cenario": "fachada",
+   "cam": "close:pessego",
+   "atores": [
+    {
+     "id": "pessego",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "triste"
+    }
+   ],
+   "fala": "pessego"
+  },
+  {
+   "texto": "A letra da carta era da mãe da Uva. Ela nunca aceitou um noivo pobre.",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "chorar",
+     "expr": "chorando"
+    },
+    {
+     "id": "pessego",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Mas quem percebeu que a Maçã não ficou nem um pouco surpresa? 👀",
+   "cenario": "sala",
+   "cam": "medio:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe... fui EU que achei a carta. E procurei a família do Pêssego.",
+   "cenario": "sala",
+   "cam": "close:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "maca",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "25 anos atrasado... Uva, você ainda casa comigo?",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pessego",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "surpresa",
+     "expr": "apaixonada"
+    }
+   ],
+   "fala": "pessego",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Peraí... então a gente vai virar IRMÃO?!",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? Comenta 1, a Maçã que armou tudo, ou 2, a avó que mentiu!",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.5,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "comemorar",
+     "expr": "rindo"
+    },
+    {
+     "id": "limao",
+     "x": -0.5,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "uva",
+     "x": 0.5,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "pessego",
+     "x": 1.5,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "uva"
+    }
+   ]
+  }
+ ]
+}
