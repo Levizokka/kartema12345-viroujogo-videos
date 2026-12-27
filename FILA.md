@@ -440,6 +440,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
+POSTANDO 27/12 12:52 irma_falida: IG ok 18109806794391133
 NOTA 26/12 19:55: testamento_p2 postado 19:53. Sugestão pelo ranking 26/12 19:55 (confronto em família na 1ª cena = topo; abertura OBJETO travou 3x): 27/12 12:50 = irma_falida → 19:50 maternidade_coco (só o Laranja se repete, em outro papel) → 28/12 12:50 noivado_bolo (NÃO logo depois do irma_falida: repete Melancia e Abacaxi).
 1. virou_o_jogo_irma_falida.mp4 (produção 26/12 19:50; vídeo FECHADO, final 1/2 com nomes "quem errou mais?")
    - Título YT: A irmã rica perdeu TUDO e foi morar com a irmã pobre... mas o marido estava LÁ 😱 Quem errou mais? #shorts
