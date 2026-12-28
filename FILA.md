@@ -103,19 +103,42 @@ Uso YouTube 28/12: Windsor (maternidade_coco 12:55, Ehm8ml62GBE). 19:50 Buffer (
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (27/12 19:55; do que mais dá views para o que menos)
-1. F5 IRMÃS GÊMEAS + 1 TRAIÇÃO + 6 SEGREDO (gemea_noivo, 41 h): IG 1172, YT 1036, FB 286, TT 90 / 10,6 s, 51 curtidas IG.
-2. Enredo 8+6 BEBÊ "de quem é?" + SEGREDO (bebe_cha): YT 1298, IG 776, TT 186, FB 243; 4 coment.
-3. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1311, IG 436, TT 290 (maior TT).
-4. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista P1): YT 1219, IG 1346 (+1327 cópia), 5 coment. IG.
-5. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1172; IG 173.
-6. Enredo 5+1 VINGANÇA (vinganca_altar): YT 848; IG 129.
-7. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 654, FB 348; YT 311.
-8. Enredo 6 PURO em PARTE 1/PARTE 2 com abertura OBJETO (testamento_p1 24 h: YT 284, IG 194, FB 515, TT 79 / 5,9 s; testamento_p2 17 h: YT 192, IG 153 / 47% pulando, TT 56 / 3,4 s = pior tempo do canal).
-9. Enredo 9 invertido com COCO (tres_namorados): FB 608; YT 263, IG 122, TT 146 / 6,4 s.
-10. Enredo 2 TROCA DE PAR (troca_par): TT 173; YT 338; IG 135.
-11. Enredo 3 REALITY: YT travou; IG 135-146.
-Em teste: irma_falida (F3+F5+1, 7 h: YT 311 travando, IG 133, FB 411, TT 98 com 11,4 s = melhor retenção TT); mae_altar (6 + altar, postado 27/12 19:52); realeza (F4, produção 27/12 19:50). Na fila: maternidade_coco (F1+8), noivado_bolo (4+1). Não testado: F2 parto.
+### RANKING ATUAL DE ENREDOS (28/12 12:55; do que mais dá views para o que menos)
+1. F5 IRMÃS GÊMEAS + 1 TRAIÇÃO + 6 SEGREDO (gemea_noivo, 65 h): IG 1172, YT 1037, FB 290, TT 90 / 10,6 s.
+2. Enredo 8+6 BEBÊ "de quem é?" + SEGREDO (bebe_cha): YT 1298, IG 777, TT 187, FB 245; 4 coment.
+3. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1311, IG 436, TT 290.
+4. Enredo 6 + NOIVA LARGADA NO ALTAR (filme) com CONFRONTO EM DUPLA NA PORTA (mae_altar, 17 h, provisório): YT 945 (~56/h, melhor ritmo desde gemea), IG 248 / 23,2 s, TT 79 / 11,5 s (melhor tempo médio do canal), FB 288.
+5. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista P1): YT 1219, IG 1350 (+1328 cópia), 5 coment. IG.
+6. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1173; IG 173.
+7. F3 QUEDA PRA POBREZA + F5 IRMÃS (irma_falida, 24 h): YT 622 (destravou depois de 311 em 7 h), FB 700 (maior FB do canal), TT 187 / 8,3 s, IG 141.
+8. Enredo 5+1 VINGANÇA (vinganca_altar): YT 848; IG 129.
+9. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 654, FB 348; YT 312.
+10. Enredo 6 PURO em PARTE 1/PARTE 2 (testamento): P1 YT 286 / IG 195 / FB 518; P2 YT 204, TT 528 views mas 3,5 s (o TT testou e o público saiu).
+11. Enredo 9 invertido com COCO (tres_namorados): FB 608; YT 263, IG 122.
+12. Enredo 2 TROCA DE PAR (troca_par): YT 338; IG 137; TT 173.
+13. Enredo 3 REALITY: YT travou; IG 135-146.
+Em teste: maternidade_coco (F1+8, postado 28/12 12:54); princesa_trocada (F4 realeza, na fila p/ 19:50); noivado_bolo (4+1, na fila). Não testado: F2 parto.
+### ANÁLISE 28/12 12:55 (Windsor: TT, IG, FB alcance; YT pela API via Zapier)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| traicao_dentista (P1 1/2) | 1 | flagra celular | Maçã | 63,7 s | 165 h | 1219 | 1350 / 28% / 24,3 s | 120 / 8,9 s / 3,7% | 213 | 22/51/9 | IG 5 |
+| outra_era_eu (1/2 nomes) | 9 | flagra em dupla | Melancia | 69,2 s | 117 h | 1311 | 436 / 36% / 22,3 s | 290 / 11,0 s / 2,0% | 193 | 22/13/12 | 0 |
+| bebe_cha (1/2) | 8+6 | flagra em dupla | Uva | 68,0 s | 89 h | 1298 | 777 / 34% / 18,7 s | 187 / 9,5 s / 2,0% | 245 | 35/37/13 | YT 2, IG 2 |
+| gemea_noivo (1/2) | F5+1+6 | confronto close | Maçã gêmeas | 69,0 s | 65 h | 1037 | 1172 / 34% / 17,4 s | 90 / 10,6 s / 1,7% | 290 | 22/51/3 | 0 |
+| testamento_p1 (P1 1/2) | 6 | OBJETO | Pera | 69,0 s | 48 h | 286 | 195 / 41% / 15,7 s | 81 / 5,8 s / 1,7% | 518 | 2/6/0 | IG 1 |
+| testamento_p2 (SIM/NÃO) | 6 | gancho + resumo | Pera | 69,9 s | 41 h | 204 | 157 / 47% / 9,7 s | 528 / 3,5 s / 0,5% | 207 | 2/4/3 | IG 1 |
+| irma_falida (1/2 nomes) | F3+F5+1 | confronto em dupla na porta | Melancia | 67,8 s | 24 h | 622 (~26/h) | 141 / 37% / 13,6 s | 187 / 8,3 s / 3,0% | 700 | 18/5/10 | 0 |
+| mae_altar (1/2 nomes) | 6 + altar | confronto em dupla na porta | Uva | 68,6 s | 17 h (provisório) | 945 (~56/h) | 248 / 36% / 23,2 s | 79 / 11,5 s / 3,5% | 288 | 28/11/2 | 0 |
+| maternidade_coco (1/2 nomes) | F1+8+6 | flagra/confronto em dupla | Morango | 64,6 s | recém | - | - | - | - | - | - |
+Views nas 1as 24 h (YT/IG): irma_falida 622/141 (12:50); mae_altar ≥945/≥248 em 17 h (19:50); testamento_p2 204/157; testamento_p1 284/194; gemea_noivo ~900/~1150; bebe_cha 1281/755.
+Totais 28/12 12:55: YT 20.349 views no canal, 46 inscritos (+5 em 1 dia) | IG 35 seguidores, ~7.400 views nos 17 Reels desde 21/12 | FB 7 seguidores, ~4.900 de alcance nos 17 Reels desde 21/12 | TT ~2.500 views nos 16 vídeos desde 21/12, 2 comentários.
+CONCLUSÕES 28/12 12:55:
+1. FAZER MAIS: abertura CONFRONTO EM DUPLA NA PORTA (a 1ª fala é uma acusação cara a cara: "VOCÊ?! ..."). mae_altar = melhor tempo médio do TT (11,5 s) e 2º melhor do IG (23,2 s); irma_falida destravou no YT (311 → 622). Manter em todos os próximos, variando lugar (porta, igreja, salão).
+2. FAZER MAIS: trama de FILME com noiva/casamento + segredo de família (mae_altar 945 em 17 h no YT). Produção 28/12 = 2 noivas no mesmo dia com o mesmo noivo (enredo 10 + 9), elenco sem nenhuma fruta da princesa_trocada.
+3. HORÁRIO (provisório, 8 dias): 19:50 pelo Buffer destravou no YT 5 de 7 (vinganca, bebe_cha, gemea, traicao_p2, mae_altar); 12:50 pela Windsor 2 de 8. Pode ser horário ou serviço: em ~6 dias (regra das 2 semanas) testar 1 upload 12:50 pelo Buffer se a janela de 24 h deixar.
+4. PARAR: PARTE 1/PARTE 2 (testamento_p2: o TT mostrou para 528 pessoas e o tempo médio foi 3,5 s, o pior do canal).
+5. FB: queda pra pobreza/irmãs deu o maior alcance do FB (700), mas o FB não decide.
+LIMPEZA 28/12 12:55: com 48 h+: testamento_p1 (48 h) YT 286, IG 195, FB 518; todos os antigos ≥100 em YT/IG/FB → nada apagado. testamento_p2 faz 48 h em 28/12 19:53 (YT 204, IG 157, FB 207).
 ### ANÁLISE 27/12 19:55 (Windsor: TT, IG, FB alcance; YT pela API via Zapier)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
