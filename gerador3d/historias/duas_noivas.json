@@ -1,0 +1,534 @@
+{
+ "titulo_topo": "DUAS NOIVAS, UM NOIVO 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "rua": {
+   "placa": "SALÃO DOS SONHOS"
+  },
+  "restaurante": {
+   "placa": "CASAMENTO",
+   "parede": "#386641"
+  },
+  "piscina": {}
+ },
+ "capa": {
+  "cena": 12,
+  "t": 0.6,
+  "texto": "DUAS NOIVAS, UM NOIVO?!",
+  "tag": "CASAMENTO",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#fdfcf7",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#ffffff",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#fff1d6",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#f2e2c4",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.14
+  },
+  "pessego": {
+   "nome": "Pêssego",
+   "fruta": "pessego",
+   "roupa": "calca",
+   "roupa_cor": "#6c757d",
+   "terno": true,
+   "gravata": true,
+   "calca_cor": "#6c757d",
+   "sapato": "#111111",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.06
+  }
+ },
+ "cenas": [
+  {
+   "texto": "VOCÊ?! Vestida de noiva... na porta do MEU casamento?!",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "SEU casamento? Hoje quem casa com o Pêssego sou EU!",
+   "cenario": "rua",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Mesmo salão. Mesmo sábado. Mesmo noivo.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "uva",
+     "x": 0.9,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "selo": "SÁBADO, 13H50",
+   "selo_cor": "#386641"
+  },
+  {
+   "texto": "Ele me pediu em casamento no Natal! De joelhos!",
+   "cenario": "rua",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "brava"
+    }
+   ],
+   "fala": "pera",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "No Natal?! Ele me pediu no Natal também... no MESMO restaurante!",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "celular",
+     "expr": "choque"
+    },
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "uva:dir"
+    }
+   ]
+  },
+  {
+   "texto": "A cerimonialista confirmou: ele reservou o salão DUAS vezes. Às 14h... e às 16h.",
+   "cenario": "rua",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "choque"
+    }
+   ],
+   "selo": "14H E 16H",
+   "selo_cor": "#d62828"
+  },
+  {
+   "texto": "Ele ia casar comigo às 14h... e com VOCÊ às 16h?!",
+   "cenario": "rua",
+   "cam": "close:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "pera",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "Eu achei que a outra das mensagens era só uma EX...",
+   "cenario": "rua",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "uva",
+   "selo": "👀",
+   "selo_cor": "#6d597a"
+  },
+  {
+   "texto": "Você SABIA que tinha outra? E não falou nada?!",
+   "cenario": "rua",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "bracos_cruzados",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "pera",
+   "tremer": true
+  },
+  {
+   "texto": "Então as duas fizeram um plano. Uma ficou na frente do altar. A outra se escondeu.",
+   "cenario": "restaurante",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "determinada"
+    },
+    {
+     "id": "uva",
+     "x": 1.7,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Meu amor... você tá LINDA! Vamos casar?",
+   "cenario": "restaurante",
+   "cam": "medio:pessego",
+   "atores": [
+    {
+     "id": "pessego",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "apaixonada"
+    }
+   ],
+   "fala": "pessego",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "pessego"
+    }
+   ]
+  },
+  {
+   "texto": "Qual de nós duas você chama de amor, Pêssego?",
+   "cenario": "restaurante",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Vocês duas?! Juntas?! Eu... eu posso explicar!",
+   "cenario": "restaurante",
+   "cam": "close:pessego",
+   "atores": [
+    {
+     "id": "pessego",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pessego",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "pessego"
+    }
+   ]
+  },
+  {
+   "texto": "Explica então: quem pagou o salão das 14h?",
+   "cenario": "restaurante",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "pera"
+  },
+  {
+   "texto": "E quem pagou o das 16h? Foi EU. Com o meu 13º!",
+   "cenario": "restaurante",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "x": 0.6,
+     "y": 1.0,
+     "z": 0.4
+    }
+   ]
+  },
+  {
+   "texto": "Ele nunca pagou nada. Até o bolo... estava no nome delas.",
+   "cenario": "restaurante",
+   "cam": "close:pessego",
+   "atores": [
+    {
+     "id": "pessego",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "bolo",
+     "x": 0.9,
+     "y": 0.0,
+     "z": 0.3
+    }
+   ]
+  },
+  {
+   "texto": "Fica com os DOIS bolos, Pêssego. A lua de mel... é nossa!",
+   "cenario": "restaurante",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "pera",
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "pera"
+    }
+   ]
+  },
+  {
+   "texto": "E as duas noivas foram juntas pra lua de mel... sem o noivo.",
+   "cenario": "piscina",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.5,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "uva",
+     "x": 0.5,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "LUA DE MEL",
+   "selo_cor": "#386641",
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? Comenta 1, a Pera, que viu as mensagens e ignorou... ou 2, a Uva, que sabia da outra e calou!",
+   "cenario": "piscina",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "pensar",
+     "expr": "neutra"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.6,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ]
+  }
+ ]
+}
