@@ -1,0 +1,606 @@
+{
+ "titulo_topo": "UM BEBÊ NA PORTA 1 DIA ANTES 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#c5d86d"
+  },
+  "fachada": {
+   "placa": "CASAMENTO AMANHÃ"
+  }
+ },
+ "capa": {
+  "cena": 7,
+  "t": 0.6,
+  "texto": "O BEBÊ ERA DO NOIVO?!",
+  "tag": "BEBÊ NA PORTA",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#fffaf0",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#ffffff",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "laranja": {
+   "nome": "Laranjo",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#adb5bd",
+   "calca_cor": "#6c757d",
+   "terno": true,
+   "gravata": true,
+   "sobrancelha": true,
+   "sapato": "#3b2a20",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "vestido",
+   "roupa_cor": "#2a9d8f",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "oculos": true,
+   "sapato": "#264653",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.14
+  },
+  "pera": {
+   "nome": "Seu Pera",
+   "fruta": "pera",
+   "roupa": "calca",
+   "roupa_cor": "#8d6e63",
+   "calca_cor": "#4e342e",
+   "bigode": true,
+   "oculos": true,
+   "chapeu": "bone",
+   "chapeu_cor": "#4e342e",
+   "sapato": "#3b2a20",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 0.98
+  },
+  "bebe": {
+   "nome": "Bebê",
+   "fruta": "morango",
+   "roupa": "calca",
+   "roupa_cor": "#a8dadc",
+   "calca_cor": "#a8dadc",
+   "manga_curta": true,
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pf_dora",
+   "vel": 1.2,
+   "tamanho": 0.45
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Um BEBÊ na nossa porta... com um bilhete pra VOCÊ?!",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "choque"
+    },
+    {
+     "id": "laranja",
+     "x": 0.9,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "bebe",
+     "x": 0,
+     "z": 0.5,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "tremer": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "uva:esq"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Tá escrito: 'Laranjo, esse bebê é SEU. Cuida dele.'",
+   "cenario": "fachada",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "uva:dir"
+    }
+   ],
+   "selo": "O BILHETE",
+   "selo_cor": "#e76f51"
+  },
+  {
+   "texto": "Eu juro! Nunca vi esse bebê na minha vida!",
+   "cenario": "fachada",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Era a véspera do casamento. E o bebê... era um morango.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    },
+    {
+     "id": "laranja",
+     "x": 1.0,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "bebe",
+     "x": 0,
+     "z": 0.5,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "selo": "1 DIA ANTES",
+   "selo_cor": "#6d597a"
+  },
+  {
+   "texto": "Amiga, cheguei pra prova do vestido! Que barulho é esse?",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "acenar",
+     "expr": "feliz",
+     "x_fim": -0.6,
+     "anda_ini": 0.1,
+     "anda_dur": 1.6
+    },
+    {
+     "id": "uva",
+     "x": 1.0,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Moranguinho?! O que ele tá fazendo AQUI?!",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Moranguinho?! Você sabe o NOME desse bebê?!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Ele é meu filho... e o pai é o Laranjo.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Meu?! Você sumiu há dois anos sem falar NADA!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Eles namoraram antes da Uva. Ela foi embora grávida e nunca contou.",
+   "cenario": "sala",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "selo": "2 ANOS ANTES",
+   "selo_cor": "#457b9d"
+  },
+  {
+   "texto": "Então quem deixou esse cesto na MINHA porta?!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Não fui eu! Ele tava com o meu pai!",
+   "cenario": "sala",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Fui eu que deixei. Mas a ideia... foi DELA.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "determinada"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "pera",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Tá bom! Eu queria ele de volta... antes do SIM!",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu? Ela chegou duas horas antes da prova do vestido 👀",
+   "cenario": "sala",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Laranjo... você vai ser pai desse bebê. De verdade.",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "E o nosso casamento?",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "triste"
+    }
+   ],
+   "fala": "laranja"
+  },
+  {
+   "texto": "Tá de pé. Mas a madrinha... agora é OUTRA!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "convencida"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "No dia seguinte, o Moranguinho levou as alianças. E a Morango ficou do lado de FORA.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "bebe",
+     "x": 0,
+     "z": 0.5,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "NO DIA SEGUINTE",
+   "selo_cor": "#f4a261",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "bebe"
+    },
+    {
+     "tipo": "confete",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? Comenta 1, o Laranjo, ou 2, a Morango 👇",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ]
+  }
+ ]
+}
