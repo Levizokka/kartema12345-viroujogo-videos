@@ -171,6 +171,7 @@ function makePerson(id, o) {
   const torso = add(CAP(0.44, 0.48), top, 0, 0.5, 0, body); torso.scale.set(1, 1, 0.8); P.torso = torso;
   if (o.roupa === 'vestido') { const sk = add(CYL(0.4, 0.66, 0.75, 40), top, 0, 0.05, 0, body); sk.scale.z = 0.8; }
   else add(CYL(0.43, 0.42, 0.3, 32), bottom, 0, 0.08, 0, body).scale.z = 0.8;
+  if (o.gravida) { const bz = add(SPH(0.36, 32, 24), top, 0, 0.22, 0.24, body); bz.scale.set(1, 0.95, 0.85); } // 29/12: barriga de grávida
   if (o.avental) { const ap = add(RB(0.66, 0.95, 0.05, 0.05), M(o.avental_cor || '#ffffff', {roughness: 0.8, clearcoat: 0}), 0, 0.3, 0.37, body); ap.rotation.x = -0.05; add(RB(0.3, 0.18, 0.03, 0.03), M('#f2a3a3'), 0, 0.15, 0.4, body); }
   if (o.terno) { add(RB(0.13, 0.48, 0.05, 0.03), M(o.gravata || '#c0392b'), 0, 0.62, 0.35, body).rotation.x = -0.1;
     for (const s of [-1, 1]) { const lp = add(RB(0.2, 0.6, 0.05, 0.04), top, s * 0.17, 0.65, 0.34, body); lp.rotation.z = s * 0.35; lp.material = M(shade(o.roupa_cor || '#2d3142', -0.2)); }
