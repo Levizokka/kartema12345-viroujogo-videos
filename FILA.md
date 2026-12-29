@@ -46,7 +46,6 @@ REGRAS (produção e postagem):
 - Parte 2 deve sair no máximo ~1 dia depois da Parte 1 (ideal: na postagem seguinte), para o público ainda lembrar.
 
 ## Postados
-- (postando 29/12 19:54 gemeo_secreto: IG 18368401627223271 ok, FB 1465540023315570_122109362463585538 ok, TT Buffer 6b343a19131484acae361b1c ok, YT Metricool 493088537 agendado 19:58)
 - 2026-12-18 virou_o_jogo_marmita.mp4 (2D, demitida/marmita) | IG 17918655741565315 | FB 1784576522608163 | YT FGSziPMS1GM | TT 7720900297349975302 (19/12 ~03:36)
 - 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
 - 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT h46sIe35ZzM via Buffer 19/12 14:34 (post 6b26c017ba690c34a1ea7b74; atrasado pelo limite do Windsor) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
@@ -77,6 +76,7 @@ REGRAS (produção e postagem):
 - 2026-12-28 12:54 virou_o_jogo_maternidade_coco.mp4 (3D frutas, tendência F1 bebê de outra fruta + enredo 8 bebê "de quem é?" + 6 segredo de família, FECHADO 1/2 com nomes "quem errou mais?", abertura FLAGRA/CONFRONTO em dupla na sala, Morango/Laranja, bebê Coco, 64,6 s, COM capa própria) | motivo: bebê + segredo de família = nº 2 do ranking 28/12 12:55 (bebe_cha YT 1298/IG 777) e abertura em dupla = topo (mae_altar YT 945 em 17 h, TT 11,5 s = melhor do canal); único da fila SEM nenhuma fruta do último postado (mae_altar: Uva/Maçã/Limão/Pêssego); princesa_trocada repete Maçã e Limão | IG 18023672246960889 (cover_url capa) | FB 1465540023315570_122108899881585538 (vídeo 1180890348277123) | TT Buffer 6b32865bb3ada3398669876b (shareNow 12:55, thumbnailOffset 0) | YT Ehm8ml62GBE via Windsor 12:55 (https://www.youtube.com/shorts/Ehm8ml62GBE). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
 - 2026-12-28 19:54 virou_o_jogo_princesa_trocada.mp4 (3D frutas, tendência F4 REALEZA (1º teste) + 6 segredo de família (bebês trocadas) + 1 triângulo, FECHADO 1/2 com nomes "quem errou mais?", abertura FLAGRA/CONFRONTO em dupla na sala do trono, Maçã camareira protagonista, parede azul-real, 66,9 s, COM capa própria) | motivo: era a sugestão da fila e é o único SEM nenhuma fruta do último postado (maternidade_coco: Morango/Laranja/Coco/Pera); segredo de família = componente do topo do ranking 28/12 19:55 (maternidade_coco YT 614 + IG 377 em 7 h; bebe_cha 1298); duas_noivas repete Pera | IG 18095489375696171 (cover_url capa) | FB 1465540023315570_122109013503585538 (vídeo 4560963994219565) | TT Buffer 6b32e8b41d477da4c74c9e5c (shareNow 19:54, sent 19:55, thumbnailOffset 0) | YT HDJxa02yYqE via METRICOOL 19:59 (https://www.youtube.com/shorts/HDJxa02yYqE; Buffer deu limite (o upload da Windsor 12:55 entrou na janela do Buffer como post 'via network'), Zapier deu 429). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
 - 2026-12-29 12:54 virou_o_jogo_duas_noivas.mp4 (3D frutas, enredo 10 MESMO DIA + 9 + 1 traição, FECHADO 1/2 com nomes "quem errou mais?", abertura CONFRONTO EM DUPLA (2 noivas na porta do salão), Pera protagonista, 68,7 s, COM capa própria) | motivo: era a sugestão da fila e é o único SEM nenhuma fruta do último postado (princesa_trocada: Maçã/Limão/Abacaxi/Melancia); gemeo_secreto repete Limão/Melancia e noivado_bolo repete Melancia/Limão/Abacaxi; noiva/casamento + confronto em dupla = topo do ranking 29/12 12:55 (mae_altar 1050, princesa 906 em 17 h) | IG 18130643042513575 (cover_url capa) | FB 1465540023315570_122109261963585538 (vídeo 1536610291663557) | TT Buffer 6b33d7d2f825697b224e4368 (shareNow 12:54, thumbnailOffset 0) | YT lSNascLI5Ns via Windsor 12:55 (https://www.youtube.com/shorts/lSNascLI5Ns). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
+- 2026-12-29 19:54 virou_o_jogo_gemeo_secreto.mp4 (3D frutas, tendência F5 GÊMEOS + 6 segredo de família + 1 mentira do noivo, FECHADO 1/2 com nomes "quem errou mais?", abertura FLAGRA/CONFRONTO em dupla no restaurante, Limão protagonista, parede azul-petróleo, 64,4 s, COM capa própria) | motivo: era a sugestão da fila e é o único SEM nenhuma fruta do último postado (duas_noivas: Pera/Uva/Pêssego); plantao_secreto repete Pera/Uva e noivado_bolo repete Pêssego; gêmeas/segredo = nº 2 do ranking (gemea_noivo IG 1172/YT 1040) | IG 18368401627223271 (cover_url capa) | FB 1465540023315570_122109362463585538 (vídeo 1752419496475502) | TT Buffer 6b343a19131484acae361b1c (shareNow 19:54, thumbnailOffset 0) | YT N5ZZ6w1ymvc via ZAPIER 20:05 (https://www.youtube.com/shorts/N5ZZ6w1ymvc; Buffer recusou: 'YouTube automático não disponível no plano Free'; Metricool deu ERRO de cota do Google 'Video Uploads per day' (post 493088537)). Anti-duplicata conferida antes (Windsor + Buffer: nada saído).
 ## CAPA (postagem, desde 20/12 21h)
 Todo vídeo tem capa própria: videos/virou_o_jogo_NOME_capa.jpg (e a mesma capa nos 3 primeiros quadros do mp4). Na postagem:
 - Instagram: instagram_create_video_post com cover_url = https://raw.githubusercontent.com/Levizokka/kartema12345-viroujogo-videos/videos/videos/virou_o_jogo_NOME_capa.jpg (confira 200 com curl antes).
@@ -103,26 +103,47 @@ Uso YouTube 25/12: Windsor (tres_namorados 12:55, FYKo32CTvd4). Buffer (gemea_no
 Uso YouTube 26/12: Windsor (testamento_p1 12:54, t8WuPZMD5kc). Buffer (testamento_p2 19:54, idPXcsc6t_M). 27/12: 12:50 Windsor; 19:50 Buffer.
 Uso YouTube 27/12: Windsor (irma_falida 12:55, CDOtuzGKFZM). Buffer (mae_altar 19:54, rylAjwBYBIA). 28/12: 12:50 Windsor; 19:50 Buffer.
 Uso YouTube 28/12: Windsor (maternidade_coco 12:55, Ehm8ml62GBE). 19:54 Buffer RECUSOU ("maximum ... in a day (0)": o Buffer conta o upload da Windsor no canal como post 'via network'); Zapier 429; Metricool OK (princesa_trocada 19:59, HDJxa02yYqE). 29/12: 12:50 Windsor (zera 05:00 BRT); 19:50 tentar Buffer → se recusar, Metricool (grátis: 20 publicados/mês).
-Uso YouTube 29/12: Windsor (duas_noivas 12:55, lSNascLI5Ns). 19:54 Buffer RECUSOU (novo erro: "Automatic publishing to YouTube is not available on the Free plan") → Metricool (gemeo_secreto, agendado 19:58, post 493088537). 30/12: 12:50 Windsor; 19:50 Metricool direto (Buffer não publica mais YT no plano grátis).
+Uso YouTube 29/12: Windsor (duas_noivas 12:55, lSNascLI5Ns). 19:54 Buffer RECUSOU (novo erro: "Automatic publishing to YouTube is not available on the Free plan") → Metricool ERRO (cota diária de upload do projeto Google do Metricool) → Zapier OK 20:05 (gemeo_secreto, N5ZZ6w1ymvc). 30/12: 12:50 Windsor; 19:50 Zapier (Buffer não publica mais YT no plano grátis; Metricool como 3ª opção, Make 4ª).
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (29/12 12:55; do que mais dá views para o que menos)
-1. BEBÊ "de quem é?" + SEGREDO DE FAMÍLIA: maternidade_coco (F1+8+6, 24 h) YT 1088, IG 610 / 27,1 s e 27% pulando (MELHOR IG do canal), TT 69 / 10,8 s; bebe_cha (8+6) YT 1298, IG 777.
+### RANKING ATUAL DE ENREDOS (29/12 19:55; do que mais dá views para o que menos)
+1. BEBÊ "de quem é?" + SEGREDO DE FAMÍLIA: maternidade_coco (F1+8+6, 31 h) YT 1093, IG 611 / 27,1 s e 27% pulando (MELHOR IG do canal), TT 74 / 10,8 s; bebe_cha (8+6) YT 1298, IG 777.
 2. F5 IRMÃS GÊMEAS + 1 TRAIÇÃO + 6 SEGREDO (gemea_noivo): IG 1172, YT 1040, FB 290, TT 90 / 10,6 s.
 3. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1313, IG 436, TT 290 / 11,0 s.
 4. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista P1): YT 1219, IG 1350 (+1328 cópia), 5 coment. IG.
-5. Enredo 6 + NOIVA LARGADA NO ALTAR com confronto em dupla (mae_altar, 41 h): YT 1050 (voltou a subir: 950→1050), IG 274 / 23,9 s, TT 112 / 10,6 s, FB 293.
-6. F4 REALEZA + 6 + 1 (princesa_trocada, 17 h, provisório): YT 906 (~53/h, bom), mas TT 82 / 4,9 s (2º pior do canal) e IG 16 (cache/entrega lenta), FB 208.
-7. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1176; IG 173.
-8. F3 QUEDA PRA POBREZA + F5 IRMÃS (irma_falida, 48 h): YT 999, FB 704 (maior FB), TT 192 / 7,9 s, IG 142.
+5. F3 QUEDA PRA POBREZA + F5 IRMÃS (irma_falida, 55 h): YT 1083 (seguiu subindo: 999→1083), FB 704 (maior FB), TT 192 / 7,9 s, IG 142.
+6. Enredo 6 + NOIVA LARGADA NO ALTAR (mae_altar, 48 h): YT 1052, IG 274 / 23,9 s, TT 112 / 10,6 s, FB 293.
+7. F4 REALEZA + 6 + 1 (princesa_trocada, 24 h): YT 912, mas TT 93 / 5,2 s e IG só 20 (o IG quase não entregou), FB 208.
+8. Enredo 10 MESMO JANTAR (traicao_dentista_p2): YT 1176; IG 173.
 9. Enredo 5+1 VINGANÇA (vinganca_altar): YT 848; IG 130.
-10. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 654, FB 348; YT 312.
-11. Enredo 6 PURO em PARTE 1/PARTE 2 (testamento): P1 YT 286 / IG 195 / FB 518; P2 YT 220, TT 591 views mas 3,6 s.
-12. Enredo 9 invertido com COCO (tres_namorados): FB 608; YT 263, IG 122.
-13. Enredo 2 TROCA DE PAR (troca_par): YT 340; IG 137; TT 173.
-14. Enredo 3 REALITY: YT travou; IG 135-146.
-Em teste: duas_noivas (10+9+1, postado 29/12 12:54); gemeo_secreto (F5 gêmeos + 6, fila p/ 29/12 19:50); noivado_bolo (4+1, fila); plantao_secreto (F2 PARTO como gancho + 8 + 7 fofoqueira + mentira boa, produção 29/12 12:50). Não testado: nenhum da lista (F2 entra agora).
+10. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 654, FB 348; YT 313.
+11. Enredo 10 MESMO DIA + 9 + 1 (duas_noivas, 7 h, provisório): YT 135 (TRAVOU), IG 139 / 36% / 15,3 s, TT 58 / 10,0 s, FB 254.
+12. Enredo 6 PURO em PARTE 1/PARTE 2 (testamento): P1 YT 286 / IG 195 / FB 518; P2 YT 220, TT 601 views mas 3,6 s.
+13. Enredo 9 invertido com COCO (tres_namorados): FB 608; YT 263, IG 122.
+14. Enredo 2 TROCA DE PAR (troca_par): YT 340; IG 137; TT 173.
+15. Enredo 3 REALITY: YT travou; IG 135-146.
+Em teste: gemeo_secreto (F5 gêmeos + 6, postado 29/12 19:54); plantao_secreto (F2 parto + 8 + 7, fila 30/12 12:50); noivado_bolo (4+1, fila); bebe_porta (8 bebê na porta + 1 + 7 madrinha vilã, produção 29/12 19:50). Não testado: F6 (bebê ASMR).
+### ANÁLISE 29/12 19:55 (Windsor: TT, IG, FB alcance (cache); YT pela API via Zapier)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| outra_era_eu | 9 | flagra em dupla | Melancia | 69,2 s | 148 h | 1313 | 436 / 36% / 22,3 s | 290 / 11,0 s / 2,0% | 193 | 22/13/12 | 0 |
+| bebe_cha | 8+6 | flagra em dupla | Uva | 68,0 s | 120 h | 1298 | 777 / 34% / 18,7 s | 190 / 9,4 s / 1,9% | 245 | 35/37/13 | YT 2, IG 2 |
+| gemea_noivo | F5+1+6 | confronto close | Maçã | 69,0 s | 96 h | 1040 | 1172 / 34% / 17,4 s | 90 / 10,6 s / 1,7% | 290 | 22/51/3 | 0 |
+| irma_falida | F3+F5+1 | confronto porta | Melancia | 67,8 s | 55 h | 1083 (~20/h) | 142 / 37% / 13,5 s | 192 / 7,9 s / 2,8% | 704 | 21/5/10 | 0 |
+| mae_altar | 6+altar | confronto porta | Uva | 68,6 s | 48 h | 1052 (~22/h) | 274 / 36% / 23,9 s | 112 / 10,6 s / 3,3% | 293 | 30/13/4 | 0 |
+| maternidade_coco | F1+8+6 | flagra em dupla | Morango | 64,6 s | 31 h | 1093 (~35/h) | 611 / 27% / 27,1 s | 74 / 10,8 s / 2,5% | 312 | 24/28/5 | 0 |
+| princesa_trocada | F4+6+1 | confronto trono | Maçã | 66,9 s | 24 h | 912 (~38/h) | 20 / 44% / 25,2 s | 93 / 5,2 s / 1,6% | 208 | 14/1/2 | 0 |
+| duas_noivas | 10+9+1 | confronto 2 noivas | Pera | 68,7 s | 7 h (provisório) | 135 (~19/h, TRAVOU) | 139 / 36% / 15,3 s | 58 / 10,0 s / 2,5% | 254 | 3/2/0 | 0 |
+| gemeo_secreto | F5+6+1 | flagra restaurante | Limão | 64,4 s | recém | - | - | - | - | - | - |
+Views nas 1as 24 h (YT/IG): princesa_trocada 912/20 (19:50); maternidade_coco 1088/610 (12:50); mae_altar 950/274 (19:50); irma_falida 622/141 (12:50).
+CONCLUSÕES 29/12 19:55:
+1. YT: duas_noivas TRAVOU (135 em 7 h), depois de 3 vídeos seguidos de noiva/casamento (mae_altar, princesa, duas_noivas). PARAR: casamento/noiva como tema principal em vídeos seguidos; alternar com bebê/gêmeos/irmãs.
+2. FAZER MAIS: bebê + segredo de família (maternidade_coco segue o melhor IG; bebe_cha 1298). Produção 29/12 19:50 = bebê deixado na porta com bilhete pro noivo (enredo 8 + 1 + madrinha vilã), centrado no BEBÊ, não no casamento.
+3. TT: realeza segue a pior retenção recente (5,2 s); bebê/flagra seguem 10-11 s. Comentários continuam ~0 em tudo.
+4. IG: princesa_trocada recebeu só 20 views em 24 h (entrega travada no IG); maternidade 611. Não repetir realeza.
+5. YOUTUBE: Buffer não publica mais YouTube automático no plano grátis; Metricool bateu cota; Zapier funcionou. Ordem nova: 12:50 Windsor, 19:50 Zapier.
+LIMPEZA 29/12 19:55: com 48 h+: mae_altar (48 h) YT 1052, IG 274, FB 293; antigos ≥100 → nada apagado. maternidade_coco faz 48 h em 30/12 12:54 (YT 1093, IG 611, FB 312).
 ### ANÁLISE 29/12 12:55 (Windsor: TT (cache), IG, FB alcance (cache ~24 h); YT pela API via Zapier)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -558,6 +579,7 @@ Views nas primeiras 24 h, por horário de postagem (BRT):
 Atualização 20/12 07:55 (~24 h): 07:53 morango = melhor em YT/IG/FB (mas é o único de 33 s; TT 0). 12:52 uva = melhor no TT (107). 17:51 heranca e 19:53 sogra_gerente no meio. 22:52 chefe mais fraco (9 h no ar e abertura ruim). Ainda pouco dado para mudar horário (regra: ~2 semanas).
 
 ## Próximos (em ordem)
+NOTA 29/12 19:55: gemeo_secreto postado 19:54 (YT pelo Zapier). Sugestão: 30/12 12:50 = plantao_secreto (Maçã/Pera/Uva/Coco: nenhuma fruta do gemeo_secreto) → 19:50 noivado_bolo (Pêssego/Melancia/Limão/Abacaxi: nenhuma fruta do plantao) → 31/12 12:50 bebe_porta (Uva/Laranja/Morango/Pera: nenhuma fruta do noivado_bolo).
 NOTA 29/12 12:55: duas_noivas postado 12:54 (YT Windsor). Sugestão: 19:50 = gemeo_secreto (Limão/Laranja/Morango/Melancia: nenhuma fruta do duas_noivas) → 30/12 12:50 plantao_secreto (Maçã/Pera/Uva/Coco: nenhuma fruta do gemeo_secreto) → noivado_bolo depois (repete Limão/Melancia do gemeo: deixar 1 vídeo entre).
 NOTA 28/12 19:55: princesa_trocada postado 19:54 (YT pelo Metricool). Sugestão: 29/12 12:50 = duas_noivas (Pera/Uva/Pêssego: nenhuma fruta da princesa) → 19:50 gemeo_secreto (Limão/Laranja/Morango/Melancia: nenhuma fruta do duas_noivas) → noivado_bolo depois (NÃO logo após duas_noivas: Pêssego; nem após gemeo_secreto: Limão/Melancia → deixar 1 vídeo entre).
 NOTA 28/12 12:55: maternidade_coco postado 12:54. Sugestão: 19:50 = princesa_trocada (Maçã/Limão/Abacaxi/Melancia: nenhuma fruta do maternidade_coco) → 29/12 12:50 = vídeo novo da produção 28/12 (elenco sem nenhuma fruta da princesa) → noivado_bolo depois (repete Melancia/Limão/Abacaxi da princesa: deixar 1 vídeo entre eles).
@@ -570,15 +592,7 @@ NOTA 27/12 19:55: mae_altar postado 19:52 (elenco sem nenhuma fruta do irma_fali
    - Legenda: "Amor?! Esse noivado... é o SEU?!" 😱 O Pêssego foi entregar um bolo de noivado... e a noiva era a namorada dele de 3 anos 🎂💍 Ela fingiu que nem conhecia e trocou ele por um "empresário"... até o gerente do restaurante chegar 👀 Quem percebeu que o Limão nunca falou o nome da empresa dele? Quem errou mais? Comenta 1 (Melancia, que trocou por dinheiro) ou 2 (Limão, que mentiu que era rico) 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #noivado #milionario
    - Legenda TikTok: Trocou o entregador por um rico... mas ele era o DONO 😱 Quem errou mais? 1 Melancia ou 2 Limão? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
    - Título TikTok: Amor?! Esse noivado... é o SEU?!
-2. virou_o_jogo_gemeo_secreto.mp4 (produção 28/12 19:50; vídeo FECHADO, final 1/2 com nomes "quem errou mais?")
-   - Título YT: Ela flagrou o noivo jantando com OUTRA... mas ele tinha um GÊMEO 😱 Quem errou mais? #shorts
-   - Duração: 64,4 s
-   - tendência F5 IRMÃOS/GÊMEOS (variação nova do campeão gemea_noivo, agora com GÊMEOS HOMENS separados ao nascer = trama clássica de filme) + enredo 6 segredo de família (a mãe só pôde ficar com um) + 1 mentira do noivo; por quê: análise 28/12 19:55 = gêmeas (gemea_noivo IG 1172/YT 1040) e segredo de família (maternidade_coco 614 YT em 7 h) são os 2 primeiros do ranking; teste: virada INVERTIDA (o "traidor" flagrado é o gêmeo inocente e o noivo de verdade é que mentia: "aeroporto" com piscina atrás), abertura FLAGRA/CONFRONTO em dupla no RESTAURANTE (lugar novo para a abertura em dupla: "Você disse que tava VIAJANDO... e tá jantando com OUTRA?!"), 1ª revelação aos ~8 s ("Ele é MEU namorado há dois anos!"), 2ª aos ~30 s (a mãe: "Léo?! Meu filho... você me ACHOU?"), 3ª aos ~45 s (os gêmeos cara a cara), pista 👀 ("aeroporto... com uma PISCINA atrás dele"), final com virada boa (a Morango fica com o gêmeo honesto), capa com os 2 gêmeos em confronto; elenco: Limão noiva protagonista (vestido rosa, colar), Léo gêmeo honesto (Laranja, óculos, camisa verde-água), Lucas noivo (Laranja, terno azul-marinho), Morango namorada do Léo (vestido amarelo, laço pink), Dona Melancia mãe (vestido azul-escuro, óculos, lenço); restaurante "JANTAR" parede AZUL-PETRÓLEO #1f5f7a (nova), piscina; 19 cenas. Ordem: postar depois do duas_noivas (nenhuma fruta em comum); NÃO logo antes/depois do noivado_bolo (Limão/Melancia).
-   - Capa: virou_o_jogo_gemeo_secreto_capa.jpg (os 2 gêmeos Laranja cara a cara no restaurante azul-petróleo, "O NOIVO TINHA UM GÊMEO?!", tag "GÊMEOS"; no 1º quadro do mp4)
-   - Legenda: "Você disse que tava VIAJANDO... e tá jantando com OUTRA?!" 😱 A Limão pegou o noivo num jantar com a Morango, 3 dias antes do casamento... mas ele jurou que nunca tinha visto ela na vida 🍽️ Aí a mãe do noivo chegou e começou a chorar: ela teve GÊMEOS e só pôde ficar com um 👯‍♂️ E o noivo de verdade? Tava no "aeroporto"... 👀 Quem percebeu a piscina atrás dele na ligação? Quem errou mais? Comenta 1 (a mãe, que escondeu o filho) ou 2 (o noivo, que mentiu pra noiva) 👇 Segue pra mais novelinhas 🍓 #novelinha #novelinhadefrutas #frutasfalantes #historias #virouojogo #gemeos #segredodefamilia
-   - Legenda TikTok: Flagrou o noivo com outra... mas era o GÊMEO dele 😱 Quem errou mais? 1 Mãe ou 2 Noivo? 👇 #novelinha #novelinhadefrutas #frutasfalantes #fyp
-   - Título TikTok: Você disse que tava VIAJANDO... e tá jantando com OUTRA?!
-3. virou_o_jogo_plantao_secreto.mp4 (produção 29/12 12:50; vídeo FECHADO, final 1/2 com nomes "quem errou mais?")
+2. virou_o_jogo_plantao_secreto.mp4 (produção 29/12 12:50; vídeo FECHADO, final 1/2 com nomes "quem errou mais?")
    - Título YT: Ela foi parir... e achou o marido com OUTRA grávida na maternidade 😱 Quem errou mais? #shorts
    - Duração: 65,6 s
    - tendência F2 PARTO COMO GANCHO (único da lista ainda não testado) + enredo 8 bebê/maternidade + 7 FOFOQUEIRA VILÃ (a amiga Uva) + 1 traição suspeita com virada de mentira boa (o marido fazia plantão escondido de enfermeiro pra pagar o quarto do bebê); por quê: análise 29/12 12:55 = bebê/maternidade + segredo é o nº 1 (maternidade_coco YT 1088 em 24 h, IG 610 / 27,1 s = melhor IG do canal) e confronto em dupla segue o mais seguro no YT; teste: abertura GRITO em close da grávida em pânico ("Socorro! A bolsa estourou... e meu marido tá com OUTRA na maternidade?!": nenhum dos 3 anteriores abriu com grito), 1ª revelação na 1ª fala e 2ª aos ~5 s (mensagem da Uva), flagra em dupla aos ~16 s, pista 👀 ("a Uva sabia até o número do quarto"), vilã que dá raiva ("ela nunca mereceu um marido desses"), barriga de grávida nova no engine.js ("gravida": true); elenco: Maçã grávida protagonista (vestido rosa-claro, laço branco, pantufa), Pera marido HOMEM enfermeiro (azul-hospital + avental), Uva amiga vilã (vestido preto, óculos, colar), Dona Coco grávida figurante, bebê Maçãzinha; rua, fachada "MATERNIDADE", sala parede AZUL-HOSPITAL #d6e9f8 (nova); 18 cenas. Ordem: postar depois do gemeo_secreto (nenhuma fruta em comum); pode vir antes ou depois do noivado_bolo (só o Pêssego não aparece aqui; nenhuma fruta em comum).
