@@ -46,6 +46,7 @@ REGRAS (produção e postagem):
 - Parte 2 deve sair no máximo ~1 dia depois da Parte 1 (ideal: na postagem seguinte), para o público ainda lembrar.
 
 ## Postados
+- (postando 29/12 19:54 gemeo_secreto: IG 18368401627223271 ok, FB 1465540023315570_122109362463585538 ok, TT Buffer 6b343a19131484acae361b1c ok, YT Metricool 493088537 agendado 19:58)
 - 2026-12-18 virou_o_jogo_marmita.mp4 (2D, demitida/marmita) | IG 17918655741565315 | FB 1784576522608163 | YT FGSziPMS1GM | TT 7720900297349975302 (19/12 ~03:36)
 - 2026-12-19 07:53 virou_o_jogo_morango_sogra.mp4 (3D frutas, sogra/bolo, 33 s) | IG 17922736143550865 | FB 1465540023315570_122102507565585538 (vídeo 1180700684436404) | YT aPZy2UW925A | TT 7720966478987660564 (Buffer 6b26621ea35e6e409dbad6ae)
 - 2026-12-19 12:52 virou_o_jogo_uva_garconete.mp4 (3D frutas, ex/garçonete/café, 66 s) | IG 17956314273349777 | FB 1465540023315570_122102751303585538 (vídeo 29487748954252324) | YT h46sIe35ZzM via Buffer 19/12 14:34 (post 6b26c017ba690c34a1ea7b74; atrasado pelo limite do Windsor) | TT 7721043698183638290 (Buffer 6b26a8577e60991f2d5e0703)
@@ -102,7 +103,7 @@ Uso YouTube 25/12: Windsor (tres_namorados 12:55, FYKo32CTvd4). Buffer (gemea_no
 Uso YouTube 26/12: Windsor (testamento_p1 12:54, t8WuPZMD5kc). Buffer (testamento_p2 19:54, idPXcsc6t_M). 27/12: 12:50 Windsor; 19:50 Buffer.
 Uso YouTube 27/12: Windsor (irma_falida 12:55, CDOtuzGKFZM). Buffer (mae_altar 19:54, rylAjwBYBIA). 28/12: 12:50 Windsor; 19:50 Buffer.
 Uso YouTube 28/12: Windsor (maternidade_coco 12:55, Ehm8ml62GBE). 19:54 Buffer RECUSOU ("maximum ... in a day (0)": o Buffer conta o upload da Windsor no canal como post 'via network'); Zapier 429; Metricool OK (princesa_trocada 19:59, HDJxa02yYqE). 29/12: 12:50 Windsor (zera 05:00 BRT); 19:50 tentar Buffer → se recusar, Metricool (grátis: 20 publicados/mês).
-Uso YouTube 29/12: Windsor (duas_noivas 12:55, lSNascLI5Ns). 19:50: tentar Buffer → se recusar (conta o upload da Windsor), Metricool.
+Uso YouTube 29/12: Windsor (duas_noivas 12:55, lSNascLI5Ns). 19:54 Buffer RECUSOU (novo erro: "Automatic publishing to YouTube is not available on the Free plan") → Metricool (gemeo_secreto, agendado 19:58, post 493088537). 30/12: 12:50 Windsor; 19:50 Metricool direto (Buffer não publica mais YT no plano grátis).
 (nenhum)
 
 ## O que o público gosta
