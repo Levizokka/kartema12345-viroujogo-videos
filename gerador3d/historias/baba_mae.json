@@ -1,0 +1,584 @@
+{
+ "titulo_topo": "A BABÁ ERA A MÃE? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.15
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#cfe1ff"
+  }
+ },
+ "capa": {
+  "cena": 5,
+  "t": 0.6,
+  "texto": "A BABÁ ERA A MÃE DE VERDADE?!",
+  "tag": "EXAME DE DNA",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "vestido",
+   "roupa_cor": "#90caf9",
+   "avental": true,
+   "avental_cor": "#ffffff",
+   "laco": true,
+   "laco_cor": "#1565c0",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#5d4037",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.06
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "vestido",
+   "roupa_cor": "#6a1b9a",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#2b1a33",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.13
+  },
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "calca",
+   "roupa_cor": "#1d3557",
+   "calca_cor": "#14213d",
+   "terno": true,
+   "gravata": true,
+   "sobrancelha": true,
+   "sapato": "#3b2a20",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "bebe": {
+   "nome": "Bebê",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#fff3b0",
+   "calca_cor": "#fff3b0",
+   "manga_curta": true,
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pf_dora",
+   "vel": 1.2,
+   "tamanho": 0.45
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Exame de DNA?! Você é a MÃE de verdade do meu filho?!",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "choque"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "bebe",
+     "x": 1.4,
+     "z": 0.45,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "triste"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "tremer": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "morango:esq"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Não é o que parece, Dona Morango! Eu posso explicar!",
+   "cenario": "quarto",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "laranja",
+   "punch": true
+  },
+  {
+   "texto": "Seis meses antes, a Morango adotou o Laranjinha... e contratou uma babá baratinha.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -1.0,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "bebe",
+     "x": 1.4,
+     "z": 0.45,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "6 MESES ANTES",
+   "selo_cor": "#457b9d"
+  },
+  {
+   "texto": "Pode pagar o que quiser. Eu só quero cuidar dele.",
+   "cenario": "sala",
+   "cam": "medio:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "apaixonada"
+    },
+    {
+     "id": "bebe",
+     "x": 0.7,
+     "z": 0.45,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "laranja",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Ela cantava uma música... que eu nunca ensinei pra ninguém.",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Sim. Eu sou a mãe dele. Entreguei ele... e me arrependi no mesmo dia.",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Você entrou na minha casa pra ROUBAR o meu filho?!",
+   "cenario": "quarto",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Ela não roubou nada. Fui EU que trouxe ela pra cá.",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "parada",
+     "expr": "determinada",
+     "x_fim": -0.7,
+     "anda_ini": 0.0,
+     "anda_dur": 1.2
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "VOCÊ sabia?! Seis meses mentindo pra mim?!",
+   "cenario": "quarto",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "morango",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Achei ela chorando na porta do abrigo. Eu tive pena.",
+   "cenario": "quarto",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "uva"
+  },
+  {
+   "texto": "Eu só queria ver ele crescer. Agora eu vou embora.",
+   "cenario": "quarto",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "laranja",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "laranja"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "laranja:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Espera. Eu também escondi uma coisa de vocês.",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "parada",
+     "expr": "determinada"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Eu SEMPRE soube quem você era. Foi por isso que eu te contratei.",
+   "cenario": "quarto",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "O QUÊ?! Então pra que esse exame?!",
+   "cenario": "quarto",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Eu queria ter certeza... antes de pedir uma coisa pra ela.",
+   "cenario": "quarto",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ],
+   "fala": "morango"
+  },
+  {
+   "texto": "Fica, Laranja. Esse menino merece DUAS mães.",
+   "cenario": "quarto",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "bebe",
+     "x": 0,
+     "z": 0.5,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "rindo"
+    }
+   ],
+   "fala": "morango",
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "laranja"
+    },
+    {
+     "tipo": "brilhos",
+     "ator": "bebe"
+    }
+   ]
+  },
+  {
+   "texto": "E o marido que mentiu seis meses? Vai dormir no sofá. 😂",
+   "cenario": "sala",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "zzz",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu? A Morango nunca perguntou o sobrenome da babá 👀",
+   "cenario": "sala",
+   "cam": "medio:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? 1 Laranja, que escondeu ser a mãe, ou 2 Uva, que mentiu?",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -1.0,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "bebe",
+     "x": -0.4,
+     "z": 0.45,
+     "vira": 0,
+     "pose": "parada",
+     "expr": "feliz"
+    },
+    {
+     "id": "morango",
+     "x": 0.3,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "uva",
+     "x": 1.0,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ]
+  }
+ ]
+}
