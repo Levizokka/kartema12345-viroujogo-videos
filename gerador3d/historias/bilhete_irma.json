@@ -1,0 +1,602 @@
+{
+ "titulo_topo": "GANHOU 10 MILHÕES... E A IRMÃ VOLTOU 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA SIM OU NÃO 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.12
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#a0e7e5"
+  },
+  "loja": {
+   "placa": "LOTÉRICA"
+  }
+ },
+ "capa": {
+  "cena": 8,
+  "t": 0.6,
+  "texto": "ELA QUERIA METADE DOS 10 MILHÕES?!",
+  "tag": "BILHETE PREMIADO",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "vestido",
+   "roupa_cor": "#219ebc",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#023047",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.08
+  },
+  "melancia": {
+   "nome": "Melancia",
+   "fruta": "melancia",
+   "roupa": "vestido",
+   "roupa_cor": "#9d0208",
+   "colar": true,
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#370617",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.15
+  },
+  "maca": {
+   "nome": "Dona Maçã",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#7b2cbf",
+   "oculos": true,
+   "lenco": true,
+   "lenco_cor": "#e0aaff",
+   "sapato": "#3c096c",
+   "olho": "#1e140e",
+   "voz": "pf_dora",
+   "vel": 0.95
+  },
+  "coco": {
+   "nome": "Seu Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#343a40",
+   "calca_cor": "#212529",
+   "terno": true,
+   "gravata": true,
+   "bigode": true,
+   "sapato": "#1b1b1b",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.0
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Esse bilhete de 10 MILHÕES... é METADE MEU, irmã!",
+   "fala": "melancia",
+   "cenario": "loja",
+   "cam": "dupla",
+   "punch": true,
+   "tremer": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.9,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Metade? Você me EXPULSOU de casa, Melancia!",
+   "fala": "abacaxi",
+   "cenario": "loja",
+   "cam": "close:abacaxi",
+   "punch": true,
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ]
+  },
+  {
+   "texto": "Três anos antes, a Melancia mandou a irmã embora da casa da mãe.",
+   "cenario": "sala",
+   "cam": "geral",
+   "selo": "3 ANOS ANTES",
+   "selo_cor": "#6d597a",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.9,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "abacaxi:esq"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Some daqui! Você é a vergonha da família!",
+   "fala": "melancia",
+   "cenario": "sala",
+   "cam": "medio:melancia",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ]
+  },
+  {
+   "texto": "Ela foi morar sozinha... mas toda sexta visitava a mãe escondida.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -1.8,
+     "z": 0.1,
+     "vira": 0.8,
+     "pose": "parada",
+     "expr": "triste",
+     "x_fim": 0.8,
+     "anda_ini": 0.1,
+     "anda_dur": 2.2
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "abacaxi:esq"
+    }
+   ]
+  },
+  {
+   "texto": "Filha, toma. Esse bilhete é seu. Não conta pra NINGUÉM.",
+   "fala": "maca",
+   "cenario": "sala",
+   "cam": "dupla",
+   "selo": "TODA SEXTA",
+   "selo_cor": "#7b2cbf",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "oferecer",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "maca:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Até que, numa sexta... o bilhete saiu.",
+   "cenario": "loja",
+   "cam": "geral",
+   "punch": true,
+   "selo": "10 MILHÕES!",
+   "selo_cor": "#2a9d8f",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "comemorar",
+     "expr": "rindo",
+     "pulo": true
+    }
+   ],
+   "props": [
+    {
+     "tipo": "dinheiro",
+     "x": 0.9,
+     "y": 0.6,
+     "z": 0.3,
+     "escala": 1.2
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "A mamãe sempre disse: na família, tudo se DIVIDE!",
+   "fala": "melancia",
+   "cenario": "sala",
+   "cam": "medio:melancia",
+   "selo": "NA CASA DA MÃE",
+   "selo_cor": "#e76f51",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Então divide também a DÍVIDA que você fez no nome dela.",
+   "fala": "abacaxi",
+   "cenario": "sala",
+   "cam": "dupla",
+   "punch": true,
+   "tremer": true,
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.2,
+     "vira": -0.5,
+     "pose": "apontar",
+     "expr": "determinada"
+    },
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Que dívida?! Quem te contou isso?!",
+   "fala": "melancia",
+   "cenario": "sala",
+   "cam": "close:melancia",
+   "punch": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ]
+  },
+  {
+   "texto": "Dona Melancia? Sou do banco. A senhora vai querer sentar.",
+   "fala": "coco",
+   "cenario": "sala",
+   "cam": "geral",
+   "selo": "O GERENTE",
+   "selo_cor": "#264653",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "segurar",
+     "expr": "neutra",
+     "x_fim": -0.9,
+     "anda_ini": 0.1,
+     "anda_dur": 1.4
+    },
+    {
+     "id": "melancia",
+     "x": 0.3,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "abacaxi",
+     "x": 1.4,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "São 2 milhões em empréstimos no nome da sua mãe. Todos assinados... pela senhora.",
+   "fala": "coco",
+   "cenario": "sala",
+   "cam": "medio:coco",
+   "punch": true,
+   "atores": [
+    {
+     "id": "coco",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "neutra"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "livro",
+     "mao": "coco:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Ela gastou tudo da mãe. Mas como soube do prêmio... se ninguém contou? 👀",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ]
+  },
+  {
+   "texto": "Mãe! Fala alguma coisa! Eu também sou sua filha!",
+   "fala": "melancia",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "parada",
+     "expr": "determinada",
+     "x_fim": -1.0,
+     "anda_ini": 0.3,
+     "anda_dur": 1.6
+    },
+    {
+     "id": "melancia",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Fui EU que comprei o bilhete. Toda sexta, por três anos.",
+   "fala": "maca",
+   "cenario": "sala",
+   "cam": "medio:maca",
+   "punch": true,
+   "selo": "A MÃE",
+   "selo_cor": "#7b2cbf",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "No nome da filha que cuidou de mim quando você me deixou sozinha.",
+   "fala": "maca",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.8,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "melancia",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ]
+  },
+  {
+   "texto": "Você... sabia de TUDO esse tempo todo?!",
+   "fala": "melancia",
+   "cenario": "sala",
+   "cam": "close:melancia",
+   "punch": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Eu pago a dívida da mamãe. Mas metade pra você? NÃO.",
+   "fala": "abacaxi",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "punch": true,
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "E agora? A Abacaxi devia dividir o prêmio com a irmã? Comenta SIM ou NÃO!",
+   "cenario": "sala",
+   "cam": "geral",
+   "selo": "E VOCÊ?",
+   "selo_cor": "#e63946",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.0,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": -0.1,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "melancia",
+     "x": 1.3,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "abacaxi"
+    },
+    {
+     "tipo": "lagrimas",
+     "ator": "melancia"
+    }
+   ]
+  }
+ ]
+}
