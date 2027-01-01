@@ -117,8 +117,8 @@ Uso YouTube 01/01: Windsor (baba_mae 12:55, yU9Eeldlc3I). Zapier (chave_dupla 19
 (nenhum)
 
 ## O que o público gosta
-### RANKING ATUAL DE ENREDOS (01/01 12:55; do que mais dá views para o que menos)
-1. BEBÊ / MATERNIDADE + SEGREDO: bebe_cha (8+6) YT 1299, IG 777; maternidade_coco (F1+8+6) YT 1227, IG 611 / 27,1 s (melhor IG); plantao_secreto (F2+8+7) YT 1074; bebe_porta (8+1+7) YT 1073 em 24 h (melhor 24 h desde 28/12).
+### RANKING ATUAL DE ENREDOS (01/01 19:55; do que mais dá views para o que menos)
+1. BEBÊ / MATERNIDADE + SEGREDO: bebe_cha (8+6) YT 1299, IG 777; maternidade_coco (F1+8+6) YT 1227, IG 611 / 27,1 s (melhor IG); plantao_secreto (F2+8+7) YT 1074; bebe_porta (8+1+7) YT 1073 em 24 h (parou); baba_mae (8+6) YT 733 em 7 h, IG 198 (melhor IG dos últimos 10).
 2. Enredo 9 "A OUTRA ERA EU" (outra_era_eu): YT 1314 (melhor do canal), IG 436, TT 290 / 11,0 s.
 3. Enredo 1 TRAIÇÃO/triângulo (traicao_dentista P1): YT 1219, IG 1350 (+cópia), 5 coment. IG.
 4. F5 IRMÃS GÊMEAS + 1 + 6 (gemea_noivo): IG 1172, YT 1042, TT 90 / 10,6 s.
@@ -129,13 +129,39 @@ Uso YouTube 01/01: Windsor (baba_mae 12:55, yU9Eeldlc3I). Zapier (chave_dupla 19
 9. Enredo 4 BILIONÁRIO SECRETO (noivado_bolo, 41 h): YT 782, IG 144 / 12,0 s, TT 88 / 7,0 s.
 10. F5 GÊMEOS + 6 + 1 (gemeo_secreto): YT 679, IG 136, TT 95 / 10,5 s.
 11. Enredo 5+1 VINGANÇA (vinganca_altar): YT 848; IG 130.
-12. F5 IRMÃS + 6 SIM/NÃO flash-forward (bilhete_irma, 17 h provisório): YT 341 (~20/h, travando), IG 123 / 13,2 s, TT 69 / 5,7 s, 1 coment. TT.
+12. F5 IRMÃS + 6 SIM/NÃO flash-forward (bilhete_irma, 24 h): YT 368, IG 127 / 12,9 s, TT 78 / 5,7 s, FB 455, 1 coment. TT.
 13. Enredo 7 FOFOQUEIRA (fofoca_foto): IG 654; YT 313.
 14. Enredo 6 PURO em PARTE 1/PARTE 2 (testamento): P1 YT 288; P2 YT 221, TT 621 / 3,5 s.
 15. Enredo 10 MESMO DIA (duas_noivas): YT 207, IG 146.
 16. Enredo 9 invertido com COCO (tres_namorados): YT 263, IG 122.
 17. Enredo 2 TROCA DE PAR: YT 340. 18. Enredo 3 REALITY: YT travou.
-Em teste: baba_mae (8+6, postado 01/01 12:54); chave_dupla (9+6, fila); barriga_falsa P1 (8+1+7, fila) e P2 (produção 01/01 12:50). Não testado: F6 (bebê ASMR).
+Em teste: chave_dupla (9+6, postado 01/01 19:53); barriga_falsa P1 (8+1+7, fila) e P2 (produção 01/01 12:50). Não testado: F6 (bebê ASMR).
+### ANÁLISE 01/01 19:55 (Windsor: TT, IG views/pulou/tempo médio, FB alcance (cache 7 h); YT pela API via Zapier)
+| Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| bebe_cha | 8+6 | flagra em dupla | Uva | 68,0 s | 192 h | 1299 | 777 / 34% / 18,7 s | 202 / 9,2 s / 1,9% | - | 35/37/13 | YT 2, IG 2 |
+| outra_era_eu | 9 | flagra loja noivas | Melancia | 69,2 s | 223 h | 1314 | - | - | - | 22/-/- | 0 |
+| gemea_noivo | F5+1+6 | confronto close | Maçã | 69,0 s | 168 h | 1042 | 1172 / 34% / 17,4 s | 90 / 10,6 s / 1,7% | - | 22/51/3 | 0 |
+| irma_falida | F3+F5+1 | confronto porta | Melancia | 67,8 s | 127 h | 1087 | 142 / 37% / 13,5 s | 192 / 7,9 s / 2,8% | 706 | 21/5/10 | 0 |
+| mae_altar | 6+altar | confronto porta | Uva | 68,6 s | 120 h | 1054 | 274 / 36% / 23,9 s | 113 / 10,6 s / 3,3% | 293 | 30/13/4 | 0 |
+| maternidade_coco | F1+8+6 | flagra em dupla | Morango | 64,6 s | 103 h | 1227 | 611 / 27% / 27,1 s | 77 / 10,8 s / 2,4% | 315 | 28/28/5 | 0 |
+| princesa_trocada | F4+6+1 | confronto trono | Maçã | 66,9 s | 96 h | 1036 | 21 / 47% / 23,9 s | 93 / 5,2 s / 1,5% | 209 | 18/1/2 | 0 |
+| duas_noivas | 10+9+1 | confronto 2 noivas | Pera | 68,7 s | 79 h | 207 | 146 / 36% / 15,4 s | 72 / 9,8 s / 3,9% | 254 | 4/2/1 | 0 |
+| gemeo_secreto | F5+6+1 | flagra restaurante | Limão | 64,4 s | 72 h | 679 | 136 / 40% / 18,9 s | 95 / 10,5 s / 1,4% | 228 | 16/3/7 | YT 1 |
+| plantao_secreto | F2+8+7 | grito close grávida | Maçã | 65,6 s | 55 h | 1077 | 130 / 40% / 17,1 s | 85 / 7,9 s / 3,4% | 275 | 31/1/4 | 0 |
+| noivado_bolo | 4+1 | flagra com objeto (bolo) | Pêssego (H) | 67,9 s | 48 h | 839 (~17/h) | 147 / 35% / 12,0 s | 88 / 7,0 s / 2,3% | 323 | 16/1/1 | 0 |
+| bebe_porta | 8+1+7 | flagra objeto em dupla | Uva | 66,1 s | 31 h | 1073 (parou desde 24 h) | 127 / 36% / 18,3 s | 84 / 7,6 s / 0% | 202 | 27/1/5 | 0 |
+| bilhete_irma | F5+6 SIM/NÃO | flash-forward lotérica | Abacaxi | 68,5 s | 24 h | 368 (~15/h) | 127 / 35% / 12,9 s | 78 / 5,7 s / 1,7% | 455 | 9/0/1 | TT 1 |
+| baba_mae | 8+6 | flagra DNA em dupla | Laranja | 68,6 s | 7 h (provisório) | 733 (~105/h) | 198 / 39% / 12,0 s | 69 / 5,0 s / 1,2% | 239 | 11/3/3 | 0 |
+| chave_dupla | 9+6+10 | acusação na porta do prédio | Pera | 68,4 s | recém | - | - | - | - | - | - |
+Views nas 1as 24 h (YT): bilhete_irma 368 (19:50, pior desde 29/12); bebe_porta 1073 (12:50). baba_mae 733 em 7 h = igual ao bebe_porta em 7 h (735) e abaixo do plantao (941 em 7 h).
+CONCLUSÕES 01/01 19:55:
+1. FAZER MAIS: BEBÊ segue nº 1: baba_mae 733 em 7 h no YT e melhor IG dos últimos 10 Reels (198). Próximos da fila = barriga_falsa P1/P2 (bebê).
+2. TETO DO YT: quase todo vídeo bom para entre ~1.050 e ~1.300 views (bebe_porta parou em 1073 com 24 h). Mais views agora vêm de MAIS vídeos bons seguidos, não de um só.
+3. PARAR: SIM/NÃO sem bebê e flash-forward (bilhete_irma 368 em 24 h, TT 5,7 s).
+4. TT: baba_mae 5,0 s (abertura com objeto/DNA) contra 10-11 s de quem abre com 2 personagens se acusando em plano médio. Próxima produção: abrir com ACUSAÇÃO EM DUPLA sem objeto na mão.
+5. FB: alcance do bilhete_irma subiu para 455 (FB não acompanha YT); não decide.
+LIMPEZA 01/01 19:55: noivado_bolo (48 h) YT 839, IG 147, FB 323 → nada apagado; demais com 48 h+ ≥100 em YT/IG/FB. princesa_trocada IG 21 segue pendente (só pelo app).
 ### ANÁLISE 01/01 12:55 (Windsor: TT, IG views/pulou/tempo médio, FB alcance; YT pela API via Zapier)
 | Vídeo | enredo | abertura | protag. | dur. | idade | YT | IG views / pulou / tempo médio | TT views / tempo médio / até o fim | FB alcance | curt. (YT/IG/TT) | coment. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
