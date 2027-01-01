@@ -1,0 +1,654 @@
+{
+ "titulo_topo": "ELE VOLTOU 1 ANO DEPOIS 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "SIM OU NÃO? ELA DEIXA ELE VER O FILHO?",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.15
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#fff1a8"
+  },
+  "fachada": {
+   "placa": "FESTA DO LIMÃOZINHO"
+  }
+ },
+ "capa": {
+  "cena": 11,
+  "t": 0.6,
+  "texto": "O BEBÊ NÃO ERA DELE?!",
+  "tag": "PARTE 2",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "limao": {
+   "nome": "Limão",
+   "fruta": "limao",
+   "roupa": "vestido",
+   "roupa_cor": "#1a237e",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "cilios": true,
+   "batom": true,
+   "sapato": "#212121",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.06
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "vestido",
+   "roupa_cor": "#ec407a",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#ad1457",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.14
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#fafafa",
+   "calca_cor": "#37474f",
+   "gravata": true,
+   "sobrancelha": true,
+   "sapato": "#3b2a20",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.02
+  },
+  "coco": {
+   "nome": "Doutor Coco",
+   "fruta": "coco",
+   "roupa": "calca",
+   "roupa_cor": "#eceff1",
+   "calca_cor": "#eceff1",
+   "terno": true,
+   "oculos": true,
+   "bigode": true,
+   "sapato": "#212121",
+   "olho": "#1e140e",
+   "voz": "pm_santa",
+   "vel": 1.0
+  },
+  "bebe": {
+   "nome": "Limãozinho",
+   "fruta": "limao",
+   "roupa": "calca",
+   "roupa_cor": "#bbdefb",
+   "calca_cor": "#bbdefb",
+   "manga_curta": true,
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pf_dora",
+   "vel": 1.2,
+   "tamanho": 0.45
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Um ANO escondendo o MEU filho de mim, Limão?!",
+   "cenario": "fachada",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "punch": true,
+   "tremer": true,
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "abacaxi:esq"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Escondendo? Você me largou no dia do NOSSO noivado!",
+   "cenario": "fachada",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "brava"
+    }
+   ],
+   "fala": "limao",
+   "punch": true
+  },
+  {
+   "texto": "Na parte 1: a Morango fingiu a gravidez pra roubar o Abacaxi da Limão...",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "NA PARTE 1",
+   "selo_cor": "#33691e",
+   "props": [
+    {
+     "tipo": "presente",
+     "x": -1.6,
+     "y": 0,
+     "z": -0.6,
+     "escala": 1.2
+    },
+    {
+     "tipo": "bolo",
+     "x": 1.7,
+     "y": 0,
+     "z": -0.7,
+     "escala": 1.0
+    }
+   ]
+  },
+  {
+   "texto": "...e quem estava grávida de verdade era a Limão. Ela foi embora sem olhar pra trás.",
+   "cenario": "sala",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Um ano depois, a festa de um aninho do Limãozinho.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "limao",
+     "x": -0.5,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "bebe",
+     "x": 0.6,
+     "z": 0.45,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "rindo"
+    }
+   ],
+   "selo": "1 ANO DEPOIS",
+   "selo_cor": "#f57f17",
+   "props": [
+    {
+     "tipo": "presente",
+     "x": -1.6,
+     "y": 0,
+     "z": -0.6,
+     "escala": 1.2
+    },
+    {
+     "tipo": "bolo",
+     "x": 1.7,
+     "y": 0,
+     "z": -0.7,
+     "escala": 1.0
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "E o Abacaxi apareceu na porta, com um presente na mão.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "segurar",
+     "expr": "envergonhada",
+     "x_fim": -0.7,
+     "anda_ini": 0.0,
+     "anda_dur": 1.2
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Eu só quero conhecer ele. Cinco minutos. Por favor.",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi",
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu a fita do presente dele? 👀",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "envergonhada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Ele NÃO vai chegar perto desse bebê!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "morango",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "apontar",
+     "expr": "brava",
+     "x_fim": -0.7,
+     "anda_ini": 0.0,
+     "anda_dur": 1.0
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Morango?! O que você tá fazendo aqui?!",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "punch": true
+  },
+  {
+   "texto": "Vim salvar o Abacaxi de novo. Esse bebê nem é dele! Tá aqui o exame!",
+   "cenario": "sala",
+   "cam": "close:morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "morango",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "morango:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Não é meu?! Limão... você também mentiu pra mim?",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    },
+    {
+     "id": "limao",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Me chamaram de novo? Esse exame tem o carimbo da MINHA clínica.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.6,
+     "pose": "acenar",
+     "expr": "neutra",
+     "x_fim": -0.7,
+     "anda_ini": 0.0,
+     "anda_dur": 1.2
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "coco",
+   "punch": true
+  },
+  {
+   "texto": "E a minha clínica fechou há seis meses. Esse papel é FALSO.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "coco",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "determinada"
+    },
+    {
+     "id": "morango",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "coco",
+   "punch": true,
+   "tremer": true,
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "coco:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "De novo, Morango?! Sai da festa do MEU filho! AGORA!",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "limao",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "limao"
+    }
+   ]
+  },
+  {
+   "texto": "Mas aí a Limão olhou pra fita do presente... e travou.",
+   "cenario": "sala",
+   "cam": "medio:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Essa fita roxa... é a mesma das fraldas que chegavam aqui TODO mês, sem nome.",
+   "cenario": "sala",
+   "cam": "close:limao",
+   "atores": [
+    {
+     "id": "limao",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "segurar",
+     "expr": "choque"
+    }
+   ],
+   "fala": "limao",
+   "punch": true,
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "limao:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Era eu. Um ano inteiro. Eu só não tinha coragem de bater na porta.",
+   "cenario": "sala",
+   "cam": "close:abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "chorar",
+     "expr": "triste"
+    }
+   ],
+   "fala": "abacaxi",
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "O Limãozinho engatinhou... direto pro colo do Abacaxi.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -0.5,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "surpresa",
+     "expr": "feliz"
+    },
+    {
+     "id": "bebe",
+     "x": 0.3,
+     "z": 0.45,
+     "vira": -0.3,
+     "pose": "parada",
+     "expr": "rindo"
+    },
+    {
+     "id": "limao",
+     "x": 1.2,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "E agora? Ela devia deixar o Abacaxi ver o filho? Comenta SIM ou NÃO!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "limao",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "determinada"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "parada",
+     "expr": "envergonhada"
+    }
+   ]
+  }
+ ]
+}
