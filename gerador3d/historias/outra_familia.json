@@ -1,0 +1,654 @@
+{
+ "titulo_topo": "ELE TINHA OUTRA FAMÍLIA? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.15
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#bdf0dc"
+  },
+  "fachada": {
+   "placa": "CASA DA UVA"
+  }
+ },
+ "capa": {
+  "cena": 5,
+  "t": 0.9,
+  "texto": "ELE TINHA OUTRA FAMÍLIA?!",
+  "tag": "FESTA DE 10 ANOS",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "uva": {
+   "nome": "Uva",
+   "fruta": "uva",
+   "roupa": "vestido",
+   "roupa_cor": "#f4a261",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "sapato": "#6d3b1f",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.1
+  },
+  "laranja": {
+   "nome": "Laranja",
+   "fruta": "laranja",
+   "roupa": "calca",
+   "roupa_cor": "#264653",
+   "calca_cor": "#1b2f38",
+   "gravata": true,
+   "sobrancelha": true,
+   "sapato": "#3b2a20",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.08
+  },
+  "maca": {
+   "nome": "Maçã",
+   "fruta": "maca",
+   "roupa": "vestido",
+   "roupa_cor": "#8e44ad",
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#2b1a33",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "pessego": {
+   "nome": "Pesseguinho",
+   "fruta": "pessego",
+   "roupa": "calca",
+   "roupa_cor": "#e9c46a",
+   "calca_cor": "#1d3557",
+   "manga_curta": true,
+   "chapeu": "bone",
+   "chapeu_cor": "#e63946",
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pf_dora",
+   "vel": 1.22,
+   "tamanho": 0.6
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Por que esse menino chamou você de PAPAI?!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.45,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "choque"
+    },
+    {
+     "id": "laranja",
+     "x": 0.55,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "pessego",
+     "x": 1.25,
+     "z": 0.45,
+     "vira": -0.4,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "tremer": true,
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "pessego:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Criança fala qualquer coisa, amor! Eu nem conheço ele!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "laranja",
+   "punch": true
+  },
+  {
+   "texto": "Era a festa de 10 anos de casamento da Uva... até um menino tocar a campainha.",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -1.0,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "laranja",
+     "x": -0.2,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "pessego",
+     "x": 1.3,
+     "z": 0.45,
+     "vira": -0.5,
+     "pose": "segurar",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "NA FESTA",
+   "selo_cor": "#2a9d8f",
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "pessego:dir"
+    },
+    {
+     "tipo": "sacola",
+     "x": 0.5,
+     "y": 1.0,
+     "z": -0.5,
+     "escala": 2.2
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Feliz aniversário, papai! A mamãe mandou esse presente!",
+   "cenario": "sala",
+   "cam": "medio:pessego",
+   "atores": [
+    {
+     "id": "pessego",
+     "x": 0,
+     "z": 0.45,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "feliz"
+    }
+   ],
+   "fala": "pessego",
+   "props": [
+    {
+     "tipo": "presente",
+     "mao": "pessego:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "pessego"
+    }
+   ]
+  },
+  {
+   "texto": "A MAMÃE?! Que mamãe?!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "uva",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "A mãe dele sou EU. E ele me jurou que era SOLTEIRO.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "maos_cintura",
+     "expr": "brava",
+     "x_fim": -0.7,
+     "anda_ini": 0.0,
+     "anda_dur": 1.1
+    },
+    {
+     "id": "uva",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "maca",
+   "punch": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Solteiro?! Ele é meu marido há DEZ anos!",
+   "cenario": "sala",
+   "cam": "close:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "brava"
+    }
+   ],
+   "fala": "uva",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Dez anos? O Pesseguinho tem OITO.",
+   "cenario": "sala",
+   "cam": "close:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "choque"
+    }
+   ],
+   "fala": "maca",
+   "punch": true
+  },
+  {
+   "texto": "Ele tinha duas casas no mesmo bairro. Dizia que fazia plantão toda terça e quinta.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "celular",
+     "expr": "convencida"
+    },
+    {
+     "id": "pessego",
+     "x": 0.9,
+     "z": 0.45,
+     "vira": -0.5,
+     "pose": "acenar",
+     "expr": "feliz"
+    }
+   ],
+   "selo": "A VERDADE",
+   "selo_cor": "#e76f51",
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "laranja:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Eu ia contar pras duas... no momento certo!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "laranja"
+  },
+  {
+   "texto": "Momento certo?! Oito ANOS de mentira!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "maca",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    }
+   ],
+   "fala": "maca",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "maca"
+    }
+   ]
+  },
+  {
+   "texto": "Mas a Uva não gritou. Ela sorriu... e apontou pra porta.",
+   "cenario": "sala",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "apontar",
+     "expr": "convencida"
+    }
+   ],
+   "punch": true
+  },
+  {
+   "texto": "Tá vendo aquela mala? Arrumei ela ONTEM.",
+   "cenario": "sala",
+   "cam": "medio:uva",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "fala": "uva",
+   "props": [
+    {
+     "tipo": "sacola",
+     "x": 0.85,
+     "y": 1.2,
+     "z": 0.3,
+     "escala": 2.4
+    }
+   ]
+  },
+  {
+   "texto": "Ontem?! Então você... já SABIA?!",
+   "cenario": "sala",
+   "cam": "close:laranja",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "fala": "laranja",
+   "punch": true,
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "Achei as fotos há um mês. Fui EU que chamei a Maçã pra festa.",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    },
+    {
+     "id": "maca",
+     "x": 0.7,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "uva",
+   "punch": true
+  },
+  {
+   "texto": "E eu aceitei na hora. Ele mentiu pra nós duas.",
+   "cenario": "sala",
+   "cam": "close:maca",
+   "atores": [
+    {
+     "id": "maca",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ],
+   "fala": "maca"
+  },
+  {
+   "texto": "Dez anos de casamento. Dez minutos pra sair da MINHA casa!",
+   "cenario": "sala",
+   "cam": "dupla",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "laranja",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "fala": "uva",
+   "tremer": true,
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "laranja"
+    }
+   ]
+  },
+  {
+   "texto": "O Laranja saiu com a mala... e o Pesseguinho ficou pro bolo com a tia Uva.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -0.9,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "chorar",
+     "expr": "chorando"
+    },
+    {
+     "id": "uva",
+     "x": 0.5,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "pessego",
+     "x": 1.2,
+     "z": 0.45,
+     "vira": -0.5,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "mao": "laranja:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "uva"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu? A mala já estava na sala ANTES do menino chegar 👀",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "uva",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "pensar",
+     "expr": "convencida"
+    },
+    {
+     "id": "maca",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "sacola",
+     "x": 1.35,
+     "y": 1.2,
+     "z": 0.1,
+     "escala": 2.4
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? 1 Laranja, com duas famílias, ou 2 Uva, que expôs tudo na festa?",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "laranja",
+     "x": -1.1,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "uva",
+     "x": -0.3,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    },
+    {
+     "id": "maca",
+     "x": 0.5,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    },
+    {
+     "id": "pessego",
+     "x": 1.2,
+     "z": 0.45,
+     "vira": -0.5,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ]
+  }
+ ]
+}
