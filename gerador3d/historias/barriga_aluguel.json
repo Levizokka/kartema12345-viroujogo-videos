@@ -1,0 +1,654 @@
+{
+ "titulo_topo": "A IRMÃ FUGIU COM O BEBÊ? 😱",
+ "canal": "@viroujogo.historias",
+ "fim_texto": "COMENTA 1 OU 2 👇",
+ "narrador": {
+  "voz": "pf_dora",
+  "vel": 1.15
+ },
+ "cenarios": {
+  "sala": {
+   "parede": "#e0d4ff"
+  },
+  "fachada": {
+   "placa": "MATERNIDADE"
+  }
+ },
+ "capa": {
+  "cena": 5,
+  "t": 0.8,
+  "texto": "A IRMÃ FUGIU COM O BEBÊ?!",
+  "tag": "BARRIGA DE ALUGUEL",
+  "zoom": 1.0
+ },
+ "elenco": {
+  "melancia": {
+   "nome": "Melancia",
+   "fruta": "melancia",
+   "roupa": "vestido",
+   "roupa_cor": "#e9b949",
+   "colar": true,
+   "cilios": true,
+   "batom": true,
+   "sapato": "#5a3e1b",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.05
+  },
+  "pera": {
+   "nome": "Pera",
+   "fruta": "pera",
+   "roupa": "vestido",
+   "roupa_cor": "#3a86ff",
+   "laco": true,
+   "laco_cor": "#ffffff",
+   "cilios": true,
+   "sapato": "#1d3557",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.15
+  },
+  "abacaxi": {
+   "nome": "Abacaxi",
+   "fruta": "abacaxi",
+   "roupa": "calca",
+   "roupa_cor": "#495057",
+   "calca_cor": "#212529",
+   "terno": true,
+   "gravata": true,
+   "sobrancelha": true,
+   "sapato": "#1a1a1a",
+   "olho": "#1e140e",
+   "voz": "pm_alex",
+   "vel": 1.05
+  },
+  "morango": {
+   "nome": "Morango",
+   "fruta": "morango",
+   "roupa": "vestido",
+   "roupa_cor": "#222222",
+   "oculos": true,
+   "cilios": true,
+   "batom": true,
+   "colar": true,
+   "sapato": "#000000",
+   "olho": "#2a1a14",
+   "voz": "pf_dora",
+   "vel": 1.12
+  },
+  "bebe": {
+   "nome": "Bebê",
+   "fruta": "melancia",
+   "roupa": "calca",
+   "roupa_cor": "#fff3b0",
+   "calca_cor": "#fff3b0",
+   "manga_curta": true,
+   "sapato": "#ffffff",
+   "olho": "#1e140e",
+   "voz": "pf_dora",
+   "vel": 1.2,
+   "tamanho": 0.45
+  }
+ },
+ "cenas": [
+  {
+   "texto": "Pera?! Cadê o MEU bebê?!",
+   "cenario": "rua",
+   "cam": "dupla",
+   "fala": "melancia",
+   "punch": true,
+   "tremer": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.7,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "choque"
+    },
+    {
+     "id": "pera",
+     "x": 0.6,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    },
+    {
+     "id": "bebe",
+     "x": 1.25,
+     "z": 0.45,
+     "vira": -0.4,
+     "pose": "parada",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Hoje ele NÃO vai pra sua casa, irmã.",
+   "cenario": "rua",
+   "cam": "close:pera",
+   "fala": "pera",
+   "punch": true,
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "Nove meses antes, a Pera aceitou ser barriga de aluguel da irmã mais velha.",
+   "cenario": "sala",
+   "cam": "geral",
+   "selo": "9 MESES ANTES",
+   "selo_cor": "#7b2cbf",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -1.0,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "abacaxi",
+     "x": -0.1,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "pera",
+     "x": 1.0,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "coracoes",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Pera, você é um anjo! Só assina aqui, rapidinho.",
+   "cenario": "sala",
+   "cam": "medio:abacaxi",
+   "fala": "abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Mas a Pera leu o contrato duas vezes... e viu que só tinha o nome DELE.",
+   "cenario": "sala",
+   "cam": "close:pera",
+   "punch": true,
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Você fugiu da maternidade com o meu filho!",
+   "cenario": "rua",
+   "cam": "dupla",
+   "fala": "melancia",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "pera",
+     "x": 0.7,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "raiva",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Fugi pra te SALVAR! Escuta esse áudio.",
+   "cenario": "rua",
+   "cam": "close:pera",
+   "fala": "pera",
+   "punch": true,
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "determinada"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "No áudio, o Abacaxi falava com alguém às 3 da manhã.",
+   "cenario": "quarto",
+   "cam": "geral",
+   "selo": "O ÁUDIO",
+   "selo_cor": "#e63946",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0.2,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Quando o bebê nascer, ela tá FORA. Ele fica comigo e com você, Morango.",
+   "cenario": "quarto",
+   "cam": "close:abacaxi",
+   "fala": "abacaxi",
+   "punch": true,
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "celular",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "celular",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Morango?! A minha MELHOR AMIGA?!",
+   "cenario": "rua",
+   "cam": "close:melancia",
+   "fala": "melancia",
+   "punch": true,
+   "tremer": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Nessa hora, o Abacaxi chegou... com a Morango e um papel na mão.",
+   "cenario": "rua",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -1.9,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "segurar",
+     "expr": "convencida",
+     "x_fim": -0.45,
+     "anda_ini": 0.0,
+     "anda_dur": 1.2
+    },
+    {
+     "id": "morango",
+     "x": -2.4,
+     "z": -0.4,
+     "vira": 0.5,
+     "pose": "bracos_cruzados",
+     "expr": "convencida",
+     "x_fim": -1.55,
+     "anda_ini": 0.0,
+     "anda_dur": 1.2
+    },
+    {
+     "id": "melancia",
+     "x": 0.55,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "surpresa",
+     "expr": "choque"
+    },
+    {
+     "id": "pera",
+     "x": 1.45,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "O contrato diz: o bebê é MEU. Pode entregar.",
+   "cenario": "rua",
+   "cam": "medio:abacaxi",
+   "fala": "abacaxi",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "oferecer",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "abacaxi:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Aceita, Melancia. Você PERDEU.",
+   "cenario": "rua",
+   "cam": "close:morango",
+   "fala": "morango",
+   "atores": [
+    {
+     "id": "morango",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "brilhos",
+     "ator": "morango"
+    }
+   ]
+  },
+  {
+   "texto": "Lê a ÚLTIMA página, Abacaxi.",
+   "cenario": "rua",
+   "cam": "close:pera",
+   "fala": "pera",
+   "punch": true,
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "bracos_cruzados",
+     "expr": "convencida"
+    }
+   ]
+  },
+  {
+   "texto": "Guarda só da MELANCIA?! Quem trocou isso?!",
+   "cenario": "rua",
+   "cam": "close:abacaxi",
+   "fala": "abacaxi",
+   "punch": true,
+   "tremer": true,
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "surpresa",
+     "expr": "choque"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "abacaxi:dir"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "exclamacao",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "Eu. Na hora de assinar. Você nem leu.",
+   "cenario": "rua",
+   "cam": "dupla",
+   "fala": "pera",
+   "punch": true,
+   "atores": [
+    {
+     "id": "pera",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "maos_cintura",
+     "expr": "convencida"
+    },
+    {
+     "id": "melancia",
+     "x": 0.7,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    }
+   ]
+  },
+  {
+   "texto": "Pega a Morango e some da minha vida!",
+   "cenario": "rua",
+   "cam": "dupla",
+   "fala": "melancia",
+   "tremer": true,
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.5,
+     "pose": "apontar",
+     "expr": "brava"
+    },
+    {
+     "id": "abacaxi",
+     "x": 0.7,
+     "z": 0.1,
+     "vira": -0.5,
+     "pose": "chorar",
+     "expr": "chorando"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "lagrimas",
+     "ator": "abacaxi"
+    }
+   ]
+  },
+  {
+   "texto": "A Melancia voltou pra casa com o filho... e com a irmã que arriscou tudo.",
+   "cenario": "fachada",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "melancia",
+     "x": -0.6,
+     "z": 0.1,
+     "vira": 0.3,
+     "pose": "comemorar",
+     "expr": "feliz"
+    },
+    {
+     "id": "bebe",
+     "x": 0.1,
+     "z": 0.45,
+     "vira": 0,
+     "pose": "acenar",
+     "expr": "feliz"
+    },
+    {
+     "id": "pera",
+     "x": 0.8,
+     "z": 0.1,
+     "vira": -0.3,
+     "pose": "comemorar",
+     "expr": "feliz"
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "confete",
+     "ator": "melancia"
+    }
+   ]
+  },
+  {
+   "texto": "Quem percebeu? A Pera leu o contrato DUAS vezes antes de assinar 👀",
+   "cenario": "sala",
+   "cam": "medio:pera",
+   "atores": [
+    {
+     "id": "pera",
+     "x": 0,
+     "z": 0.1,
+     "vira": 0,
+     "pose": "pensar",
+     "expr": "convencida"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "carta",
+     "mao": "pera:dir"
+    }
+   ]
+  },
+  {
+   "texto": "Quem errou mais? 1 Pera, que fugiu com o bebê, ou 2 Melancia, que confiou no Abacaxi?",
+   "cenario": "sala",
+   "cam": "geral",
+   "atores": [
+    {
+     "id": "abacaxi",
+     "x": -1.45,
+     "z": 0.1,
+     "vira": 0.4,
+     "pose": "chorar",
+     "expr": "envergonhada"
+    },
+    {
+     "id": "morango",
+     "x": -0.55,
+     "z": 0.0,
+     "vira": 0.3,
+     "pose": "bracos_cruzados",
+     "expr": "brava"
+    },
+    {
+     "id": "melancia",
+     "x": 0.4,
+     "z": 0.1,
+     "vira": -0.2,
+     "pose": "bracos_cruzados",
+     "expr": "determinada"
+    },
+    {
+     "id": "pera",
+     "x": 1.35,
+     "z": 0.1,
+     "vira": -0.4,
+     "pose": "pensar",
+     "expr": "neutra"
+    }
+   ]
+  }
+ ]
+}
